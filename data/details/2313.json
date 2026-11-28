@@ -1,17 +1,17 @@
 {
   "symbol": "2313",
   "name": "華通",
-  "updated_at": "2026-11-28 01:15（行情日 2026-11-26）",
+  "updated_at": "2026-11-29 04:39（行情日 2026-11-27）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
-  "total_score": 11,
+  "total_score": 13,
   "max_score": 30,
   "badge": "中性觀望",
   "trading_note": "資料齊全，請結合進場位置、量價結構、大盤環境與停損紀律綜合判斷。",
   "scores": {
     "fundamental": 8,
-    "technical": 3,
+    "technical": 5,
     "chip": 0
   },
   "metrics_6": {
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": true,
-        "value": "+8.74%"
+        "value": "+8.85%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -93,33 +93,33 @@
       },
       {
         "label": "KD 黃金交叉",
-        "passed": false,
-        "value": "K:30.9 / D:32.4"
+        "passed": true,
+        "value": "K:47.9 / D:37.6"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": true,
-        "value": "RSI14:52.9"
+        "value": "RSI14:53.2"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-14.53"
+        "value": "DIF:-12.51"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:159.50"
+        "value": "5MA:165.90"
       },
       {
         "label": "收盤價大於月線",
-        "passed": false,
-        "value": "20MA:179.12"
+        "passed": true,
+        "value": "20MA:178.25"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:179.1/215.3"
+        "value": "20MA/60MA:178.2/214.3"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

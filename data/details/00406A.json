@@ -2,7 +2,7 @@
   "symbol": "00406A",
   "name": "主動中信台灣收益",
   "asset_type": "ETF",
-  "updated_at": "2026-11-28 01:15（行情日 2026-11-26）",
+  "updated_at": "2026-11-29 04:39（行情日 2026-11-27）",
   "excluded": false,
   "exclude_reason": "ETF 獨立追蹤模式（不適用個股財報與估值評分）",
   "notice": "ETF 獨立追蹤模式：目前技術架構為「空頭排列」，RSI(14)=24.6，近 20 日報酬 -35.21%。ETF 不適用個股財報(EPS/ROE)與本益比評分。",
@@ -24,13 +24,13 @@
     "updated_at": "2026-11-22 15:33（行情日 2026-11-20）"
   },
   "partial_missing": "",
-  "total_score": 2,
+  "total_score": 1,
   "max_score": 30,
   "badge": "中性觀望",
   "trading_note": "資料齊全，請結合進場位置、量價結構、大盤環境與停損紀律綜合判斷。",
   "scores": {
     "fundamental": 0,
-    "technical": 2,
+    "technical": 1,
     "chip": 0
   },
   "metrics_6": {
@@ -102,8 +102,8 @@
       },
       {
         "label": "3 日漲幅大於 5%",
-        "passed": true,
-        "value": "+9.25%"
+        "passed": false,
+        "value": "-0.75%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -113,32 +113,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:32.9 / D:25.7"
+        "value": "K:43.5 / D:31.7"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:48.9"
+        "value": "RSI14:42.9"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-0.68"
+        "value": "DIF:-0.64"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:6.34"
+        "value": "5MA:6.49"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:7.22"
+        "value": "20MA:7.12"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:7.2/8.8"
+        "value": "20MA/60MA:7.1/8.8"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

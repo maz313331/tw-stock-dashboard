@@ -1,17 +1,17 @@
 {
   "symbol": "2383",
   "name": "台光電",
-  "updated_at": "2026-11-28 01:15（行情日 2026-11-26）",
+  "updated_at": "2026-11-29 04:39（行情日 2026-11-27）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
-  "total_score": 10,
+  "total_score": 9,
   "max_score": 30,
   "badge": "中性觀望",
   "trading_note": "資料齊全，請結合進場位置、量價結構、大盤環境與停損紀律綜合判斷。",
   "scores": {
     "fundamental": 7,
-    "technical": 3,
+    "technical": 2,
     "chip": 0
   },
   "metrics_6": {
@@ -84,42 +84,42 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": true,
-        "value": "+18.45%"
+        "value": "+6.19%"
       },
       {
         "label": "連 3 日打敗大盤",
-        "passed": true,
-        "value": "符合"
+        "passed": false,
+        "value": "未連3日勝出"
       },
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:42.2 / D:29.3"
+        "value": "K:58.1 / D:38.9"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:47.7"
+        "value": "RSI14:43.0"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-430.98"
+        "value": "DIF:-397.68"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:3262.00"
+        "value": "5MA:3421.00"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:3886.75"
+        "value": "20MA:3833.25"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:3886.8/4801.0"
+        "value": "20MA/60MA:3833.2/4769.7"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

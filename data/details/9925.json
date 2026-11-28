@@ -1,7 +1,7 @@
 {
   "symbol": "9925",
   "name": "新保",
-  "updated_at": "2026-11-28 01:15（行情日 2026-11-26）",
+  "updated_at": "2026-11-29 04:39（行情日 2026-11-27）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "+1.66%"
+        "value": "-0.25%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,27 +94,27 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:68.5 / D:63.6"
+        "value": "K:72.1 / D:66.4"
       },
       {
         "label": "RSI 多頭趨勢",
-        "passed": true,
-        "value": "RSI14:63.5"
+        "passed": false,
+        "value": "RSI14:62.0"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": true,
-        "value": "DIF:0.03"
+        "value": "DIF:0.04"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:39.47"
+        "value": "5MA:39.62"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:39.46"
+        "value": "20MA:39.47"
       },
       {
         "label": "月線大於季線",
@@ -123,8 +123,8 @@
       },
       {
         "label": "均線多頭排列 (5>10>20)",
-        "passed": false,
-        "value": "非多頭排列"
+        "passed": true,
+        "value": "多頭排列"
       }
     ],
     "chip": [

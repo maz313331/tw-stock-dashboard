@@ -1,7 +1,7 @@
 {
   "symbol": "2892",
   "name": "第一金",
-  "updated_at": "2026-11-28 01:15（行情日 2026-11-26）",
+  "updated_at": "2026-11-29 04:39（行情日 2026-11-27）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "財報/ROA/ROE欄位尚未公布或缺漏",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-2.66%"
+        "value": "-10.30%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:18.5 / D:27.9"
+        "value": "K:12.4 / D:22.7"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:34.3"
+        "value": "RSI14:32.1"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-0.88"
+        "value": "DIF:-1.11"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:37.73"
+        "value": "5MA:37.35"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:41.05"
+        "value": "20MA:40.61"
       },
       {
         "label": "月線大於季線",
         "passed": true,
-        "value": "20MA/60MA:41.1/40.0"
+        "value": "20MA/60MA:40.6/40.0"
       },
       {
         "label": "均線多頭排列 (5>10>20)",
