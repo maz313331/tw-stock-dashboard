@@ -1,24 +1,24 @@
 {
   "symbol": "2883",
   "name": "凱基金",
-  "updated_at": "2026-11-29 04:39（行情日 2026-11-27）",
+  "updated_at": "2026-12-12 10:14（行情日 2026-12-10）",
   "excluded": false,
   "exclude_reason": "",
-  "partial_missing": "財報/ROA/ROE欄位尚未公布或缺漏",
-  "total_score": 4,
+  "partial_missing": "",
+  "total_score": 6,
   "max_score": 30,
   "badge": "中性觀望",
-  "trading_note": "部分欄位暫缺（估值資料(PE/PB/殖利率)部分缺漏；月營收資料缺漏或尚未公布；財報/ROA/ROE欄位尚未公布或缺漏），已依現有資料計分；請結合進場位置、量價結構、大盤環境與停損紀律綜合判斷。",
+  "trading_note": "資料齊全，請結合進場位置、量價結構、大盤環境與停損紀律綜合判斷。",
   "scores": {
-    "fundamental": 4,
+    "fundamental": 6,
     "technical": 0,
     "chip": 0
   },
   "metrics_6": {
-    "main_force_net": 433.4,
+    "main_force_net": 2519.1,
     "retail_net": 0,
-    "margin_net": -87.0,
-    "chip_concentration_5d": 6.24,
+    "margin_net": -567.0,
+    "chip_concentration_5d": 0.16,
     "major_holder_pct": 76.95,
     "retail_holder_pct": 16.65
   },
@@ -27,17 +27,17 @@
       {
         "label": "本益比合理",
         "passed": true,
-        "value": "11.99"
+        "value": "10.48"
       },
       {
         "label": "股價淨值比合理",
         "passed": true,
-        "value": "1.19"
+        "value": "1.04"
       },
       {
         "label": "殖利率具吸引力",
         "passed": true,
-        "value": "3.10%"
+        "value": "3.55%"
       },
       {
         "label": "月營收月增",
@@ -51,28 +51,28 @@
       },
       {
         "label": "營業利益為正",
-        "passed": false,
-        "value": "缺漏"
+        "passed": true,
+        "value": "2,219,600,333"
       },
       {
         "label": "本期淨利為正",
-        "passed": false,
-        "value": "缺漏"
+        "passed": true,
+        "value": "12,980,145,000"
       },
       {
         "label": "每股盈餘為正",
         "passed": true,
-        "value": "0.62"
+        "value": "0.75"
       },
       {
         "label": "ROA 表現穩健",
         "passed": false,
-        "value": "缺漏"
+        "value": "0.28%"
       },
       {
         "label": "ROE 表現穩健",
         "passed": false,
-        "value": "缺漏"
+        "value": "2.58%"
       }
     ],
     "technical": [
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-7.13%"
+        "value": "-3.59%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:31.0 / D:32.7"
+        "value": "K:18.1 / D:24.8"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:36.1"
+        "value": "RSI14:43.6"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-1.74"
+        "value": "DIF:-1.68"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:30.59"
+        "value": "5MA:28.84"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:33.47"
+        "value": "20MA:30.67"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:33.5/36.5"
+        "value": "20MA/60MA:30.7/35.3"
       },
       {
         "label": "均線多頭排列 (5>10>20)",
@@ -131,12 +131,12 @@
       {
         "label": "近 3 日主力單日買超 > 1,000 張",
         "passed": false,
-        "value": "最大:+11875張"
+        "value": "最大:+2519張"
       },
       {
         "label": "近 1 日、5 日籌碼集中度為正",
         "passed": false,
-        "value": "5日集中度:+6.24%"
+        "value": "5日集中度:+0.16%"
       },
       {
         "label": "外資、投信同時連買 2 天",
@@ -146,27 +146,27 @@
       {
         "label": "近 2 日中長線買盤連續買超",
         "passed": false,
-        "value": "連2日買超"
+        "value": "未連2日"
       },
       {
         "label": "近 20 日短線強勢買盤曾連買",
         "passed": false,
-        "value": "最長6日"
+        "value": "最長5日"
       },
       {
         "label": "近 20 日波段買盤曾連買",
         "passed": false,
-        "value": "最長6日"
+        "value": "最長5日"
       },
       {
         "label": "近 1 日法人或主力買超力道放大",
         "passed": false,
-        "value": "+433 (5日均+3523)"
+        "value": "+2519 (5日均+51)"
       },
       {
         "label": "近 20 日前十大買盤淨額為正",
         "passed": false,
-        "value": "+23949張"
+        "value": "+573張"
       },
       {
         "label": "近 20 日前十大買盤曾連日買超",
@@ -181,23 +181,23 @@
     ]
   },
   "fundamental_data": {
-    "complete": false,
+    "complete": true,
     "missing_reasons": [
       "估值資料(PE/PB/殖利率)部分缺漏",
       "月營收資料缺漏或尚未公布",
       "財報/ROA/ROE欄位尚未公布或缺漏"
     ],
     "metrics": {
-      "pe": 11.99,
-      "pb": 1.19,
-      "dividend_yield": 3.1,
+      "pe": 10.48,
+      "pb": 1.04,
+      "dividend_yield": 3.55,
       "rev_new_10m": null,
       "rev_mom_pct": -28.34,
-      "op_income": null,
-      "net_income": null,
-      "eps": 0.62,
-      "roa_pct": null,
-      "roe_pct": null,
+      "op_income": 2219600333.33,
+      "net_income": 12980145000.0,
+      "eps": 0.75,
+      "roa_pct": 0.28,
+      "roe_pct": 2.58,
       "rev_yoy_pct": -50.97
     }
   },
@@ -211,20 +211,18 @@
     "retail_holder_pct": 16.65,
     "missing_reasons": [],
     "metrics_6": {
-      "main_force_net": 433.4,
+      "main_force_net": 2519.1,
       "retail_net": 0,
-      "margin_net": -87.0,
-      "chip_concentration_5d": 6.24,
+      "margin_net": -567.0,
+      "chip_concentration_5d": 0.16,
       "major_holder_pct": 76.95,
       "retail_holder_pct": 16.65
     },
     "sources_used": [
-      "finmind_inst",
+      "twse_t86",
       "twse_margin",
       "tdcc"
     ]
   },
-  "missing_reasons": [
-    "財報/ROA/ROE欄位尚未公布或缺漏"
-  ]
+  "missing_reasons": []
 }

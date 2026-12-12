@@ -1,7 +1,7 @@
 {
   "symbol": "3481",
   "name": "群創",
-  "updated_at": "2026-11-25 02:39（行情日 2026-11-23）",
+  "updated_at": "2026-12-12 10:14（行情日 2026-12-10）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -15,10 +15,10 @@
     "chip": 0
   },
   "metrics_6": {
-    "main_force_net": -19749.2,
+    "main_force_net": -19831.2,
     "retail_net": 0,
-    "margin_net": 2133.0,
-    "chip_concentration_5d": 2.7,
+    "margin_net": -313.0,
+    "chip_concentration_5d": -2.28,
     "major_holder_pct": 45.51,
     "retail_holder_pct": 44.18
   },
@@ -27,27 +27,27 @@
       {
         "label": "本益比合理",
         "passed": true,
-        "value": "19.22"
+        "value": "17.89"
       },
       {
         "label": "股價淨值比合理",
         "passed": true,
-        "value": "1.14"
+        "value": "1.06"
       },
       {
         "label": "殖利率具吸引力",
         "passed": true,
-        "value": "3.01%"
+        "value": "3.23%"
       },
       {
         "label": "月營收月增",
         "passed": false,
-        "value": "-7.65%"
+        "value": "-5.01%"
       },
       {
         "label": "月營收年增",
         "passed": true,
-        "value": "+1.41%"
+        "value": "+2.43%"
       },
       {
         "label": "營業利益為正",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-17.24%"
+        "value": "-9.10%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:12.3 / D:19.6"
+        "value": "K:23.0 / D:38.5"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:29.1"
+        "value": "RSI14:51.5"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-3.97"
+        "value": "DIF:-2.02"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:33.00"
+        "value": "5MA:32.91"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:39.17"
+        "value": "20MA:33.74"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:39.2/45.9"
+        "value": "20MA/60MA:33.7/42.5"
       },
       {
         "label": "均線多頭排列 (5>10>20)",
@@ -131,12 +131,12 @@
       {
         "label": "近 3 日主力單日買超 > 1,000 張",
         "passed": false,
-        "value": "最大:+49349張"
+        "value": "最大:+14765張"
       },
       {
         "label": "近 1 日、5 日籌碼集中度為正",
         "passed": false,
-        "value": "5日集中度:+2.70%"
+        "value": "5日集中度:-2.28%"
       },
       {
         "label": "外資、投信同時連買 2 天",
@@ -151,22 +151,22 @@
       {
         "label": "近 20 日短線強勢買盤曾連買",
         "passed": false,
-        "value": "最長2日"
+        "value": "最長3日"
       },
       {
         "label": "近 20 日波段買盤曾連買",
         "passed": false,
-        "value": "最長2日"
+        "value": "最長3日"
       },
       {
         "label": "近 1 日法人或主力買超力道放大",
         "passed": false,
-        "value": "-19749 (5日均+4248)"
+        "value": "-19831 (5日均-1612)"
       },
       {
         "label": "近 20 日前十大買盤淨額為正",
         "passed": false,
-        "value": "-43267張"
+        "value": "+29786張"
       },
       {
         "label": "近 20 日前十大買盤曾連日買超",
@@ -188,17 +188,17 @@
       "財報/ROA/ROE欄位尚未公布或缺漏"
     ],
     "metrics": {
-      "pe": 19.22,
-      "pb": 1.14,
-      "dividend_yield": 3.01,
+      "pe": 17.89,
+      "pb": 1.06,
+      "dividend_yield": 3.23,
       "rev_new_10m": null,
-      "rev_mom_pct": -7.65,
+      "rev_mom_pct": -5.01,
       "op_income": 979905000.0,
       "net_income": 7857587000.0,
       "eps": 0.96,
       "roa_pct": 1.96,
       "roe_pct": 3.33,
-      "rev_yoy_pct": 1.41
+      "rev_yoy_pct": 2.43
     }
   },
   "chip_data": {
@@ -211,15 +211,15 @@
     "retail_holder_pct": 44.18,
     "missing_reasons": [],
     "metrics_6": {
-      "main_force_net": -19749.2,
+      "main_force_net": -19831.2,
       "retail_net": 0,
-      "margin_net": 2133.0,
-      "chip_concentration_5d": 2.7,
+      "margin_net": -313.0,
+      "chip_concentration_5d": -2.28,
       "major_holder_pct": 45.51,
       "retail_holder_pct": 44.18
     },
     "sources_used": [
-      "finmind_inst",
+      "twse_t86",
       "twse_margin",
       "tdcc"
     ]

@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-11-29 04:39（行情日 2026-11-27）",
+  "updated_at": "2026-12-12 10:11（行情日 2026-12-10）",
   "regime": {
     "signal": "保守防禦",
     "suggested_exposure": "30% ~ 45%",
     "summary": "大盤跌破關鍵均線或波動放大，宜降低持股水位、重防守與嚴設停損。"
   },
   "tw_index": {
-    "close": 39308.08,
-    "change_pct": 0.4,
-    "ma_status": "站上 5MA"
+    "close": 38880.12,
+    "change_pct": 0.64,
+    "ma_status": "均線下方震盪"
   },
   "otc_index": {
     "close": 274.35,
@@ -21,8 +21,8 @@
     "total_net": 169.8
   },
   "market_breadth": {
-    "advancing": 581,
-    "declining": 678,
+    "advancing": 75,
+    "declining": 1263,
     "high_score_count": 0,
     "excluded_count": 5
   },
@@ -30,90 +30,45 @@
     {
       "name": "道瓊工業",
       "symbol": "^DJI",
-      "close": 50774.94,
-      "change_pts": 591.99,
-      "change_pct": 1.18,
-      "date": "2026-11-27",
+      "close": 48993.88,
+      "change_pts": -154.71,
+      "change_pct": -0.31,
+      "date": "2026-12-11",
       "source": "yfinance",
       "note": "美股參考"
     },
     {
       "name": "標普 500",
       "symbol": "^GSPC",
-      "close": 7297.49,
-      "change_pts": 114.71,
-      "change_pct": 1.6,
-      "date": "2026-11-27",
+      "close": 7066.17,
+      "change_pts": 19.6,
+      "change_pct": 0.28,
+      "date": "2026-12-11",
       "source": "yfinance",
       "note": "美股參考"
     },
     {
       "name": "那斯達克",
       "symbol": "^IXIC",
-      "close": 24129.5,
-      "change_pts": 543.7,
-      "change_pct": 2.31,
-      "date": "2026-11-27",
+      "close": 23587.96,
+      "change_pts": 253.62,
+      "change_pct": 1.09,
+      "date": "2026-12-11",
       "source": "yfinance",
       "note": "科技風向"
     },
     {
       "name": "費城半導體",
       "symbol": "^SOX",
-      "close": 9186.71,
-      "change_pts": 411.85,
-      "change_pct": 4.69,
-      "date": "2026-11-27",
+      "close": 9167.84,
+      "change_pts": 372.89,
+      "change_pct": 4.24,
+      "date": "2026-12-11",
       "source": "yfinance",
       "note": "2330 連動"
     }
   ],
   "history": [
-    {
-      "date": "2026-06-04",
-      "close": 45677.46,
-      "institutional_net": 0.0
-    },
-    {
-      "date": "2026-06-05",
-      "close": 45070.94,
-      "institutional_net": 0.0
-    },
-    {
-      "date": "2026-06-08",
-      "close": 43502.78,
-      "institutional_net": 0.0
-    },
-    {
-      "date": "2026-06-09",
-      "close": 44704.44,
-      "institutional_net": 0.0
-    },
-    {
-      "date": "2026-06-10",
-      "close": 43225.54,
-      "institutional_net": 0.0
-    },
-    {
-      "date": "2026-06-11",
-      "close": 43149.46,
-      "institutional_net": 0.0
-    },
-    {
-      "date": "2026-06-12",
-      "close": 44169.04,
-      "institutional_net": 0.0
-    },
-    {
-      "date": "2026-06-15",
-      "close": 45396.99,
-      "institutional_net": 0.0
-    },
-    {
-      "date": "2026-06-16",
-      "close": 45809.19,
-      "institutional_net": 0.0
-    },
     {
       "date": "2026-06-17",
       "close": 45877.39,
@@ -667,6 +622,51 @@
     {
       "date": "2026-11-27",
       "close": 39308.08,
+      "institutional_net": 0.0
+    },
+    {
+      "date": "2026-11-30",
+      "close": 41119.55,
+      "institutional_net": 0.0
+    },
+    {
+      "date": "2026-12-01",
+      "close": 41540.04,
+      "institutional_net": 0.0
+    },
+    {
+      "date": "2026-12-02",
+      "close": 41252.01,
+      "institutional_net": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "close": 42043.09,
+      "institutional_net": 0.0
+    },
+    {
+      "date": "2026-12-04",
+      "close": 40963.46,
+      "institutional_net": 0.0
+    },
+    {
+      "date": "2026-12-07",
+      "close": 38886.28,
+      "institutional_net": 0.0
+    },
+    {
+      "date": "2026-12-08",
+      "close": 38976.81,
+      "institutional_net": 0.0
+    },
+    {
+      "date": "2026-12-09",
+      "close": 38633.29,
+      "institutional_net": 0.0
+    },
+    {
+      "date": "2026-12-10",
+      "close": 38880.12,
       "institutional_net": 0.0
     }
   ]

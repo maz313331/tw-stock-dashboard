@@ -2,26 +2,26 @@
   "symbol": "00878",
   "name": "國泰永續高股息",
   "asset_type": "ETF",
-  "updated_at": "2026-11-29 04:39（行情日 2026-11-27）",
+  "updated_at": "2026-12-12 10:14（行情日 2026-12-10）",
   "excluded": false,
   "exclude_reason": "ETF 獨立追蹤模式（不適用個股財報與估值評分）",
-  "notice": "ETF 獨立追蹤模式：目前技術架構為「空頭排列」，RSI(14)=19.2，近 20 日報酬 -20.53%。ETF 不適用個股財報(EPS/ROE)與本益比評分。",
+  "notice": "ETF 獨立追蹤模式：目前技術架構為「空頭排列」，RSI(14)=52.2，近 20 日報酬 -13.79%。ETF 不適用個股財報(EPS/ROE)與本益比評分。",
   "quote": {
     "symbol": "00878",
     "name": "國泰永續高股息",
     "asset_type": "ETF",
-    "close": 28.03,
-    "change_pct": -5.88,
-    "change_5d_pct": -16.58,
-    "change_20d_pct": -20.53,
-    "ma5": 30.35,
-    "ma20": 33.07,
-    "ma60": 34.03,
-    "rsi14": 19.2,
+    "close": 28.45,
+    "change_pct": 0.89,
+    "change_5d_pct": -4.43,
+    "change_20d_pct": -13.79,
+    "ma5": 28.56,
+    "ma20": 29.68,
+    "ma60": 32.99,
+    "rsi14": 52.2,
     "trend_status": "空頭排列",
     "inst_5d_net": 0.0,
     "concentration_5d": 0.0,
-    "updated_at": "2026-11-22 15:33（行情日 2026-11-20）"
+    "updated_at": "2026-12-12 09:54（行情日 2026-12-10）"
   },
   "partial_missing": "",
   "total_score": 1,
@@ -34,10 +34,10 @@
     "chip": 0
   },
   "metrics_6": {
-    "main_force_net": -61147.0,
+    "main_force_net": -10991.7,
     "retail_net": 0,
-    "margin_net": 198.0,
-    "chip_concentration_5d": -38.73,
+    "margin_net": 527.0,
+    "chip_concentration_5d": -53.53,
     "major_holder_pct": 24.97,
     "retail_holder_pct": 52.48
   },
@@ -103,7 +103,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-5.03%"
+        "value": "+0.25%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -113,32 +113,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:32.4 / D:27.4"
+        "value": "K:20.8 / D:31.3"
       },
       {
         "label": "RSI 多頭趨勢",
-        "passed": false,
-        "value": "RSI14:37.1"
+        "passed": true,
+        "value": "RSI14:52.2"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-1.42"
+        "value": "DIF:-1.17"
       },
       {
         "label": "收盤價大於週線",
-        "passed": true,
-        "value": "5MA:29.25"
+        "passed": false,
+        "value": "5MA:28.56"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:31.56"
+        "value": "20MA:29.68"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:31.6/33.7"
+        "value": "20MA/60MA:29.7/33.0"
       },
       {
         "label": "均線多頭排列 (5>10>20)",
@@ -150,12 +150,12 @@
       {
         "label": "近 3 日主力單日買超 > 1,000 張",
         "passed": false,
-        "value": "最大:-22148張"
+        "value": "最大:-10992張"
       },
       {
         "label": "近 1 日、5 日籌碼集中度為正",
         "passed": false,
-        "value": "5日集中度:-38.73%"
+        "value": "5日集中度:-53.53%"
       },
       {
         "label": "外資、投信同時連買 2 天",
@@ -180,12 +180,12 @@
       {
         "label": "近 1 日法人或主力買超力道放大",
         "passed": false,
-        "value": "-61147 (5日均-41796)"
+        "value": "-10992 (5日均-21967)"
       },
       {
         "label": "近 20 日前十大買盤淨額為正",
         "passed": false,
-        "value": "-1240834張"
+        "value": "-674947張"
       },
       {
         "label": "近 20 日前十大買盤曾連日買超",
@@ -218,15 +218,15 @@
     "complete": true,
     "missing_reasons": [],
     "sources_used": [
-      "finmind_inst",
+      "twse_t86",
       "twse_margin",
       "tdcc"
     ],
     "metrics_6": {
-      "main_force_net": -61147.0,
+      "main_force_net": -10991.7,
       "retail_net": 0,
-      "margin_net": 198.0,
-      "chip_concentration_5d": -38.73,
+      "margin_net": 527.0,
+      "chip_concentration_5d": -53.53,
       "major_holder_pct": 24.97,
       "retail_holder_pct": 52.48
     }

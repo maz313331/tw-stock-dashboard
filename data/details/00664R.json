@@ -2,42 +2,42 @@
   "symbol": "00664R",
   "name": "國泰臺灣加權反1",
   "asset_type": "ETF",
-  "updated_at": "2026-11-25 09:24（行情日 2026-11-25）",
+  "updated_at": "2026-12-12 10:14（行情日 2026-12-10）",
   "excluded": false,
   "exclude_reason": "ETF 獨立追蹤模式（不適用個股財報與估值評分）",
-  "notice": "ETF 獨立追蹤模式：目前技術架構為「多頭排列」，RSI(14)=72.6，近 20 日報酬 +26.42%。ETF 不適用個股財報(EPS/ROE)與本益比評分。",
+  "notice": "ETF 獨立追蹤模式：目前技術架構為「均線之上偏多」，RSI(14)=38.1，近 20 日報酬 +6.47%。ETF 不適用個股財報(EPS/ROE)與本益比評分。",
   "quote": {
     "symbol": "00664R",
     "name": "國泰臺灣加權反1",
     "asset_type": "ETF",
-    "close": 2.01,
-    "change_pct": 6.91,
-    "change_5d_pct": 21.08,
-    "change_20d_pct": 26.42,
-    "ma5": 1.85,
-    "ma20": 1.72,
-    "ma60": 1.62,
-    "rsi14": 72.6,
-    "trend_status": "多頭排列",
+    "close": 1.81,
+    "change_pct": -0.55,
+    "change_5d_pct": 7.74,
+    "change_20d_pct": 6.47,
+    "ma5": 1.8,
+    "ma20": 1.8,
+    "ma60": 1.66,
+    "rsi14": 38.1,
+    "trend_status": "均線之上偏多",
     "inst_5d_net": 0.0,
     "concentration_5d": 0.0,
-    "updated_at": "2026-11-22 15:33（行情日 2026-11-20）"
+    "updated_at": "2026-12-12 09:54（行情日 2026-12-10）"
   },
   "partial_missing": "",
-  "total_score": 4,
+  "total_score": 3,
   "max_score": 30,
   "badge": "中性觀望",
   "trading_note": "資料齊全，請結合進場位置、量價結構、大盤環境與停損紀律綜合判斷。",
   "scores": {
     "fundamental": 0,
-    "technical": 4,
+    "technical": 3,
     "chip": 0
   },
   "metrics_6": {
-    "main_force_net": 4224.9,
+    "main_force_net": 6893.9,
     "retail_net": 0,
-    "margin_net": -21082.0,
-    "chip_concentration_5d": 26.99,
+    "margin_net": 3511.0,
+    "chip_concentration_5d": 11.29,
     "major_holder_pct": 85.33,
     "retail_holder_pct": 6.38
   },
@@ -103,7 +103,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "+0.00%"
+        "value": "-0.55%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -113,49 +113,49 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:72.1 / D:67.3"
+        "value": "K:65.8 / D:50.2"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:60.0"
+        "value": "RSI14:38.1"
       },
       {
         "label": "MACD 多頭趨勢",
-        "passed": true,
-        "value": "DIF:0.08"
+        "passed": false,
+        "value": "DIF:0.02"
       },
       {
         "label": "收盤價大於週線",
-        "passed": false,
-        "value": "5MA:1.90"
+        "passed": true,
+        "value": "5MA:1.80"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:1.75"
+        "value": "20MA:1.80"
       },
       {
         "label": "月線大於季線",
         "passed": true,
-        "value": "20MA/60MA:1.8/1.6"
+        "value": "20MA/60MA:1.8/1.7"
       },
       {
         "label": "均線多頭排列 (5>10>20)",
-        "passed": true,
-        "value": "多頭排列"
+        "passed": false,
+        "value": "非多頭排列"
       }
     ],
     "chip": [
       {
         "label": "近 3 日主力單日買超 > 1,000 張",
         "passed": false,
-        "value": "最大:+30028張"
+        "value": "最大:+14373張"
       },
       {
         "label": "近 1 日、5 日籌碼集中度為正",
         "passed": false,
-        "value": "5日集中度:+26.99%"
+        "value": "5日集中度:+11.29%"
       },
       {
         "label": "外資、投信同時連買 2 天",
@@ -170,22 +170,22 @@
       {
         "label": "近 20 日短線強勢買盤曾連買",
         "passed": false,
-        "value": "最長7日"
+        "value": "最長8日"
       },
       {
         "label": "近 20 日波段買盤曾連買",
         "passed": false,
-        "value": "最長7日"
+        "value": "最長8日"
       },
       {
         "label": "近 1 日法人或主力買超力道放大",
         "passed": false,
-        "value": "+4225 (5日均+19840)"
+        "value": "+6894 (5日均+5571)"
       },
       {
         "label": "近 20 日前十大買盤淨額為正",
         "passed": false,
-        "value": "+191895張"
+        "value": "+55501張"
       },
       {
         "label": "近 20 日前十大買盤曾連日買超",
@@ -218,15 +218,15 @@
     "complete": true,
     "missing_reasons": [],
     "sources_used": [
-      "finmind_inst",
+      "twse_t86",
       "finmind_margin",
       "tdcc"
     ],
     "metrics_6": {
-      "main_force_net": 4224.9,
+      "main_force_net": 6893.9,
       "retail_net": 0,
-      "margin_net": -21082.0,
-      "chip_concentration_5d": 26.99,
+      "margin_net": 3511.0,
+      "chip_concentration_5d": 11.29,
       "major_holder_pct": 85.33,
       "retail_holder_pct": 6.38
     }

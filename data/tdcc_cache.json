@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-24T14:00:15",
+  "updated_at": "2026-12-12T09:51:57",
   "stocks": {
     "2330": {
       "date": "20261113",
@@ -47,17 +47,22 @@
       ]
     },
     "0050": {
-      "date": "20261113",
-      "prev_date": null,
-      "major_ratio": 32.8,
-      "retail_ratio": 53.96,
-      "major_change_1w": null,
-      "retail_change_1w": null,
+      "date": "2026-12-11",
+      "prev_date": "2026-11-13",
+      "major_ratio": 32.49,
+      "retail_ratio": 54.2,
+      "major_change_1w": -0.31,
+      "retail_change_1w": 0.24,
       "history": [
         {
-          "date": "20261113",
+          "date": "2026-11-13",
           "major_ratio": 32.8,
           "retail_ratio": 53.96
+        },
+        {
+          "date": "2026-12-11",
+          "major_ratio": 32.49,
+          "retail_ratio": 54.2
         }
       ]
     },
@@ -33538,6 +33543,21 @@
           "date": "2026-11-20",
           "major_ratio": 80.18,
           "retail_ratio": 9.62
+        }
+      ]
+    },
+    "00679B": {
+      "date": "2026-12-11",
+      "prev_date": null,
+      "major_ratio": 59.95,
+      "retail_ratio": 25.61,
+      "major_change_1w": null,
+      "retail_change_1w": null,
+      "history": [
+        {
+          "date": "2026-12-11",
+          "major_ratio": 59.95,
+          "retail_ratio": 25.61
         }
       ]
     }

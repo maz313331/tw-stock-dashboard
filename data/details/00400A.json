@@ -2,26 +2,26 @@
   "symbol": "00400A",
   "name": "主動國泰動能高息",
   "asset_type": "ETF",
-  "updated_at": "2026-11-25 09:24（行情日 2026-11-25）",
+  "updated_at": "2026-12-12 10:14（行情日 2026-12-10）",
   "excluded": false,
   "exclude_reason": "ETF 獨立追蹤模式（不適用個股財報與估值評分）",
-  "notice": "ETF 獨立追蹤模式：目前技術架構為「空頭排列」，RSI(14)=32.0，近 20 日報酬 -30.40%。ETF 不適用個股財報(EPS/ROE)與本益比評分。",
+  "notice": "ETF 獨立追蹤模式：目前技術架構為「空頭排列」，RSI(14)=60.8，近 20 日報酬 -10.82%。ETF 不適用個股財報(EPS/ROE)與本益比評分。",
   "quote": {
     "symbol": "00400A",
     "name": "主動國泰動能高息",
     "asset_type": "ETF",
-    "close": 10.03,
-    "change_pct": 2.35,
-    "change_5d_pct": -14.49,
-    "change_20d_pct": -30.4,
-    "ma5": 10.61,
-    "ma20": 12.37,
-    "ma60": 14.28,
-    "rsi14": 32.0,
+    "close": 11.21,
+    "change_pct": 2.37,
+    "change_5d_pct": -9.01,
+    "change_20d_pct": -10.82,
+    "ma5": 11.23,
+    "ma20": 11.29,
+    "ma60": 13.5,
+    "rsi14": 60.8,
     "trend_status": "空頭排列",
     "inst_5d_net": 0.0,
     "concentration_5d": 0.0,
-    "updated_at": "2026-11-23 11:28（行情日 2026-11-23）"
+    "updated_at": "2026-12-12 09:54（行情日 2026-12-10）"
   },
   "partial_missing": "",
   "total_score": 1,
@@ -34,10 +34,10 @@
     "chip": 0
   },
   "metrics_6": {
-    "main_force_net": -61290.2,
+    "main_force_net": 5117.3,
     "retail_net": 0,
-    "margin_net": 1394.0,
-    "chip_concentration_5d": -28.03,
+    "margin_net": -361.0,
+    "chip_concentration_5d": -2.66,
     "major_holder_pct": 36.66,
     "retail_holder_pct": 40.06
   },
@@ -103,7 +103,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-0.09%"
+        "value": "+1.91%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -113,32 +113,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:20.7 / D:23.3"
+        "value": "K:35.2 / D:48.0"
       },
       {
         "label": "RSI 多頭趨勢",
-        "passed": false,
-        "value": "RSI14:36.4"
+        "passed": true,
+        "value": "RSI14:60.8"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-1.07"
+        "value": "DIF:-0.45"
       },
       {
         "label": "收盤價大於週線",
-        "passed": true,
-        "value": "5MA:10.53"
+        "passed": false,
+        "value": "5MA:11.23"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:12.21"
+        "value": "20MA:11.29"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:12.2/14.2"
+        "value": "20MA/60MA:11.3/13.5"
       },
       {
         "label": "均線多頭排列 (5>10>20)",
@@ -150,12 +150,12 @@
       {
         "label": "近 3 日主力單日買超 > 1,000 張",
         "passed": false,
-        "value": "最大:+5832張"
+        "value": "最大:+5117張"
       },
       {
         "label": "近 1 日、5 日籌碼集中度為正",
         "passed": false,
-        "value": "5日集中度:-28.03%"
+        "value": "5日集中度:-2.66%"
       },
       {
         "label": "外資、投信同時連買 2 天",
@@ -170,22 +170,22 @@
       {
         "label": "近 20 日短線強勢買盤曾連買",
         "passed": false,
-        "value": "最長2日"
+        "value": "最長7日"
       },
       {
         "label": "近 20 日波段買盤曾連買",
         "passed": false,
-        "value": "最長2日"
+        "value": "最長7日"
       },
       {
         "label": "近 1 日法人或主力買超力道放大",
         "passed": false,
-        "value": "-61290 (5日均-21846)"
+        "value": "+5117 (5日均-736)"
       },
       {
         "label": "近 20 日前十大買盤淨額為正",
         "passed": false,
-        "value": "-439884張"
+        "value": "-52611張"
       },
       {
         "label": "近 20 日前十大買盤曾連日買超",
@@ -218,15 +218,15 @@
     "complete": true,
     "missing_reasons": [],
     "sources_used": [
-      "finmind_inst",
+      "twse_t86",
       "finmind_margin",
       "tdcc"
     ],
     "metrics_6": {
-      "main_force_net": -61290.2,
+      "main_force_net": 5117.3,
       "retail_net": 0,
-      "margin_net": 1394.0,
-      "chip_concentration_5d": -28.03,
+      "margin_net": -361.0,
+      "chip_concentration_5d": -2.66,
       "major_holder_pct": 36.66,
       "retail_holder_pct": 40.06
     }

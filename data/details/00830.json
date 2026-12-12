@@ -2,233 +2,25 @@
   "symbol": "00830",
   "name": "國泰費城半導體",
   "asset_type": "ETF",
-  "updated_at": "2026-11-26 01:49（行情日 2026-11-24）",
-  "excluded": false,
+  "updated_at": "2026-12-12 09:54（行情日 2026-12-10）",
+  "excluded": true,
   "exclude_reason": "ETF 獨立追蹤模式（不適用個股財報與估值評分）",
-  "notice": "ETF 獨立追蹤模式：目前技術架構為「空頭排列」，RSI(14)=32.0，近 20 日報酬 -17.18%。ETF 不適用個股財報(EPS/ROE)與本益比評分。",
+  "notice": "ETF 獨立追蹤模式：目前技術架構為「空頭排列」，RSI(14)=49.4，近 20 日報酬 -10.60%。ETF 不適用個股財報(EPS/ROE)與本益比評分。",
   "quote": {
     "symbol": "00830",
     "name": "國泰費城半導體",
     "asset_type": "ETF",
-    "close": 67.0,
-    "change_pct": -5.63,
-    "change_5d_pct": -11.96,
-    "change_20d_pct": -17.18,
-    "ma5": 70.54,
-    "ma20": 74.98,
-    "ma60": 81.38,
-    "rsi14": 32.0,
+    "close": 66.6,
+    "change_pct": 3.66,
+    "change_5d_pct": -6.06,
+    "change_20d_pct": -10.6,
+    "ma5": 66.86,
+    "ma20": 68.73,
+    "ma60": 78.01,
+    "rsi14": 49.4,
     "trend_status": "空頭排列",
     "inst_5d_net": 0.0,
     "concentration_5d": 0.0,
-    "updated_at": "2026-11-22 15:33（行情日 2026-11-20）"
-  },
-  "partial_missing": "",
-  "total_score": 1,
-  "max_score": 30,
-  "badge": "中性觀望",
-  "trading_note": "資料齊全，請結合進場位置、量價結構、大盤環境與停損紀律綜合判斷。",
-  "scores": {
-    "fundamental": 0,
-    "technical": 1,
-    "chip": 0
-  },
-  "metrics_6": {
-    "main_force_net": -28331.3,
-    "retail_net": 0,
-    "margin_net": 1941.0,
-    "chip_concentration_5d": -47.87,
-    "major_holder_pct": 31.13,
-    "retail_holder_pct": 57.82
-  },
-  "checks": {
-    "fundamental": [
-      {
-        "label": "本益比合理",
-        "passed": false,
-        "value": "缺漏"
-      },
-      {
-        "label": "股價淨值比合理",
-        "passed": false,
-        "value": "缺漏"
-      },
-      {
-        "label": "殖利率具吸引力",
-        "passed": false,
-        "value": "缺漏"
-      },
-      {
-        "label": "月營收月增",
-        "passed": false,
-        "value": "缺漏"
-      },
-      {
-        "label": "月營收年增",
-        "passed": false,
-        "value": "缺漏"
-      },
-      {
-        "label": "營業利益為正",
-        "passed": false,
-        "value": "缺漏"
-      },
-      {
-        "label": "本期淨利為正",
-        "passed": false,
-        "value": "缺漏"
-      },
-      {
-        "label": "每股盈餘為正",
-        "passed": false,
-        "value": "缺漏"
-      },
-      {
-        "label": "ROA 表現穩健",
-        "passed": false,
-        "value": "缺漏"
-      },
-      {
-        "label": "ROE 表現穩健",
-        "passed": false,
-        "value": "缺漏"
-      }
-    ],
-    "technical": [
-      {
-        "label": "收盤價連 3 日漲",
-        "passed": false,
-        "value": "未連3漲"
-      },
-      {
-        "label": "3 日漲幅大於 5%",
-        "passed": false,
-        "value": "+0.14%"
-      },
-      {
-        "label": "連 3 日打敗大盤",
-        "passed": false,
-        "value": "未連3日勝出"
-      },
-      {
-        "label": "KD 黃金交叉",
-        "passed": false,
-        "value": "K:34.3 / D:35.0"
-      },
-      {
-        "label": "RSI 多頭趨勢",
-        "passed": false,
-        "value": "RSI14:42.3"
-      },
-      {
-        "label": "MACD 多頭趨勢",
-        "passed": false,
-        "value": "DIF:-3.55"
-      },
-      {
-        "label": "收盤價大於週線",
-        "passed": true,
-        "value": "5MA:69.18"
-      },
-      {
-        "label": "收盤價大於月線",
-        "passed": false,
-        "value": "20MA:73.74"
-      },
-      {
-        "label": "月線大於季線",
-        "passed": false,
-        "value": "20MA/60MA:73.7/80.9"
-      },
-      {
-        "label": "均線多頭排列 (5>10>20)",
-        "passed": false,
-        "value": "非多頭排列"
-      }
-    ],
-    "chip": [
-      {
-        "label": "近 3 日主力單日買超 > 1,000 張",
-        "passed": false,
-        "value": "最大:+4612張"
-      },
-      {
-        "label": "近 1 日、5 日籌碼集中度為正",
-        "passed": false,
-        "value": "5日集中度:-47.87%"
-      },
-      {
-        "label": "外資、投信同時連買 2 天",
-        "passed": false,
-        "value": "未連買2日"
-      },
-      {
-        "label": "近 2 日中長線買盤連續買超",
-        "passed": false,
-        "value": "未連2日"
-      },
-      {
-        "label": "近 20 日短線強勢買盤曾連買",
-        "passed": false,
-        "value": "最長2日"
-      },
-      {
-        "label": "近 20 日波段買盤曾連買",
-        "passed": false,
-        "value": "最長2日"
-      },
-      {
-        "label": "近 1 日法人或主力買超力道放大",
-        "passed": false,
-        "value": "-28331 (5日均-6380)"
-      },
-      {
-        "label": "近 20 日前十大買盤淨額為正",
-        "passed": false,
-        "value": "-112112張"
-      },
-      {
-        "label": "近 20 日前十大買盤曾連日買超",
-        "passed": false,
-        "value": "符合"
-      },
-      {
-        "label": "近 1 週大戶加碼且散戶減碼",
-        "passed": false,
-        "value": "缺漏"
-      }
-    ]
-  },
-  "fundamental_data": {
-    "complete": true,
-    "metrics": {
-      "pe": null,
-      "pb": null,
-      "dividend_yield": null,
-      "rev_mom_pct": null,
-      "rev_yoy_pct": null,
-      "op_income": null,
-      "net_income": null,
-      "eps": null,
-      "roa_pct": null,
-      "roe_pct": null
-    }
-  },
-  "chip_data": {
-    "complete": true,
-    "missing_reasons": [],
-    "sources_used": [
-      "finmind_inst",
-      "twse_margin",
-      "tdcc"
-    ],
-    "metrics_6": {
-      "main_force_net": -28331.3,
-      "retail_net": 0,
-      "margin_net": 1941.0,
-      "chip_concentration_5d": -47.87,
-      "major_holder_pct": 31.13,
-      "retail_holder_pct": 57.82
-    }
+    "updated_at": "2026-12-12 09:54（行情日 2026-12-10）"
   }
 }
