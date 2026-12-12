@@ -1,7 +1,7 @@
 {
   "symbol": "9925",
   "name": "新保",
-  "updated_at": "2026-12-12 10:14（行情日 2026-12-10）",
+  "updated_at": "2026-12-12 10:32（行情日 2026-12-11）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -123,8 +123,8 @@
       },
       {
         "label": "均線多頭排列 (5>10>20)",
-        "passed": true,
-        "value": "多頭排列"
+        "passed": false,
+        "value": "非多頭排列"
       }
     ],
     "chip": [

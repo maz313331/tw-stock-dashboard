@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:48:58.334675+08:00",
+  "generated_at": "2026-12-12T10:32:46.298063+08:00",
   "as_of_date": "2026-12-12",
   "market_stats_source": "twse_tpex_openapi",
   "rules": {
@@ -37,6 +37,7 @@
       "category": "ETF",
       "tags": [
         "core",
+        "top_amount",
         "top_volume"
       ],
       "trade_amount": 4135743848.0,
@@ -265,8 +266,7 @@
       "name": "華新科",
       "category": "ALL_USERS_CORE",
       "tags": [
-        "core",
-        "top_amount"
+        "core"
       ],
       "trade_amount": 1346625629.0,
       "trade_volume_lots": 6288.85
@@ -571,8 +571,7 @@
       "category": "TECH_AI",
       "tags": [
         "core",
-        "top_amount",
-        "top_volume"
+        "top_amount"
       ],
       "trade_amount": 7454463831.0,
       "trade_volume_lots": 22253.05
@@ -632,7 +631,8 @@
       "name": "富邦金",
       "category": "FINANCE",
       "tags": [
-        "core"
+        "core",
+        "top_amount"
       ],
       "trade_amount": 3064411500.0,
       "trade_volume_lots": 25724.51
@@ -683,8 +683,7 @@
       "name": "凱基金",
       "category": "FINANCE",
       "tags": [
-        "core",
-        "top_volume"
+        "core"
       ],
       "trade_amount": 986723534.0,
       "trade_volume_lots": 34962.84
@@ -837,14 +836,13 @@
       "trade_volume_lots": 263.0
     },
     {
-      "symbol": "3105",
-      "ticker": "3105.TWO",
-      "market": "TPEx",
-      "name": "穩懋",
+      "symbol": "2308",
+      "ticker": "2308.TW",
+      "market": "TWSE",
+      "name": "台達電",
       "category": "DYNAMIC_AMOUNT",
       "tags": [
-        "top_amount",
-        "top_volume"
+        "top_amount"
       ],
       "trade_amount": 16853089000.0,
       "trade_volume_lots": 17637.08
@@ -1047,22 +1045,10 @@
       "trade_volume_lots": 35357.36
     },
     {
-      "symbol": "3026",
-      "ticker": "3026.TW",
+      "symbol": "00632R",
+      "ticker": "00632R.TW",
       "market": "TWSE",
-      "name": "禾伸堂",
-      "category": "DYNAMIC_AMOUNT",
-      "tags": [
-        "top_amount"
-      ],
-      "trade_amount": 5537332565.0,
-      "trade_volume_lots": 15254.7
-    },
-    {
-      "symbol": "1815",
-      "ticker": "1815.TWO",
-      "market": "TPEx",
-      "name": "富喬",
+      "name": "元大台灣50反1",
       "category": "DYNAMIC_AMOUNT",
       "tags": [
         "top_amount",
@@ -1078,7 +1064,8 @@
       "name": "華經",
       "category": "DYNAMIC_AMOUNT",
       "tags": [
-        "top_amount"
+        "top_amount",
+        "top_volume"
       ],
       "trade_amount": 3668883562.0,
       "trade_volume_lots": 51221.74
@@ -1223,18 +1210,7 @@
       "name": "大華優利高填息30",
       "category": "DYNAMIC_AMOUNT",
       "tags": [
-        "top_amount"
-      ],
-      "trade_amount": 3206779537.0,
-      "trade_volume_lots": 4744.32
-    },
-    {
-      "symbol": "00632R",
-      "ticker": "00632R.TW",
-      "market": "TWSE",
-      "name": "元大台灣50反1",
-      "category": "DYNAMIC_VOLUME",
-      "tags": [
+        "top_amount",
         "top_volume"
       ],
       "trade_amount": 2547617479.0,
@@ -1257,8 +1233,8 @@
       "symbol": "3443",
       "ticker": "3443.TW",
       "market": "TWSE",
-      "name": "主動復華未來50",
-      "category": "DYNAMIC_VOLUME",
+      "name": "創意",
+      "category": "DYNAMIC_AMOUNT",
       "tags": [
         "top_amount"
       ],

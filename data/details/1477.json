@@ -1,7 +1,7 @@
 {
   "symbol": "1477",
   "name": "儒鴻",
-  "updated_at": "2026-12-12 10:14（行情日 2026-12-10）",
+  "updated_at": "2026-12-12 10:32（行情日 2026-12-11）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -88,8 +88,8 @@
       },
       {
         "label": "連 3 日打敗大盤",
-        "passed": true,
-        "value": "符合"
+        "passed": false,
+        "value": "未連3日勝出"
       },
       {
         "label": "KD 黃金交叉",
