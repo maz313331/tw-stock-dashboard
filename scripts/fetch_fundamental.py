@@ -14,6 +14,24 @@ except Exception:
     except Exception:
         fetch_tpex_stock_valuation = None
 
+try:
+    from fetch_tw_public_fund import (
+        fetch_public_monthly_revenue,
+        fetch_public_quarterly_financials,
+        fetch_twse_stock_valuation,
+    )
+except Exception:
+    try:
+        from scripts.fetch_tw_public_fund import (
+            fetch_public_monthly_revenue,
+            fetch_public_quarterly_financials,
+            fetch_twse_stock_valuation,
+        )
+    except Exception:
+        fetch_twse_stock_valuation = None
+        fetch_public_monthly_revenue = None
+        fetch_public_quarterly_financials = None
+
 FUNDAMENTAL_LABELS: list[str] = [
     "本益比合理",
     "股價淨值比合理",
@@ -499,21 +517,26 @@ def fetch_fundamental_data(
     rev_start = (today - dt.timedelta(days=420)).isoformat()  # 拉長至 14 個月以便算 YoY
     fin_start = (today - dt.timedelta(days=420)).isoformat()
 
-    # 1. 估值 (PE / PB / 殖利率)：優先查 TPEx 公開快取
-    if fetch_tpex_stock_valuation is not None:
+    # 1. 估值 (PE / PB / 殖利率)：優先查 TWSE BWIBBU_ALL 與 TPEx 公開快取；均未命中才退回 FinMind
+    matched_public_val = False
+    for val_fn in (fetch_twse_stock_valuation, fetch_tpex_stock_valuation):
+        if val_fn is None:
+            continue
         try:
-            tpex_val = fetch_tpex_stock_valuation(sym)
-            if isinstance(tpex_val, dict):
-                if tpex_val.get("pe") is not None:
-                    metrics["pe"] = clean_numeric_or_none(tpex_val.get("pe"))
-                if tpex_val.get("pb") is not None:
-                    metrics["pb"] = clean_numeric_or_none(tpex_val.get("pb"))
-                if tpex_val.get("dividend_yield") is not None:
-                    metrics["dividend_yield"] = clean_numeric_or_none(tpex_val.get("dividend_yield"))
+            pub_val = val_fn(sym)
+            if isinstance(pub_val, dict):
+                matched_public_val = True
+                if pub_val.get("pe") is not None:
+                    metrics["pe"] = clean_numeric_or_none(pub_val.get("pe"))
+                if pub_val.get("pb") is not None:
+                    metrics["pb"] = clean_numeric_or_none(pub_val.get("pb"))
+                if pub_val.get("dividend_yield") is not None:
+                    metrics["dividend_yield"] = clean_numeric_or_none(pub_val.get("dividend_yield"))
+                break
         except Exception:
             pass
 
-    if any(metrics[k] is None for k in ("pe", "pb", "dividend_yield")):
+    if not matched_public_val and any(metrics[k] is None for k in ("pe", "pb", "dividend_yield")):
         per_rows = _finmind_query("TaiwanStockPER", sym, per_start, q_guard)
         if per_rows:
             per_rows_sorted = sorted(per_rows, key=lambda r: str(r.get("date") or ""))
@@ -531,33 +554,57 @@ def fetch_fundamental_data(
     if any(metrics[k] is not None for k in ("pe", "pb", "dividend_yield")):
         sources_ok += 1
 
-    # 2. 月營收與 MoM / YoY
-    rev_rows = _finmind_query("TaiwanStockMonthRevenue", sym, rev_start, q_guard)
-    if rev_rows:
-        by_ym: dict[tuple[int, int], float] = {}
-        for r in rev_rows:
-            yr = clean_numeric_or_none(r.get("revenue_year"))
-            mo = clean_numeric_or_none(r.get("revenue_month"))
-            rev_val = clean_numeric_or_none(r.get("revenue"))
-            if yr is not None and mo is not None and rev_val is not None:
-                by_ym[(int(yr), int(mo))] = rev_val
-        ordered_ym = sorted(by_ym.keys())
-        if ordered_ym:
-            curr_ym = ordered_ym[-1]
-            curr_rev = by_ym[curr_ym]
-            if len(ordered_ym) >= 2:
-                prev_rev = by_ym[ordered_ym[-2]]
-                if prev_rev != 0:
-                    metrics["rev_mom_pct"] = round(((curr_rev - prev_rev) / abs(prev_rev)) * 100.0, 2)
-            last_year_ym = (curr_ym[0] - 1, curr_ym[1])
-            if last_year_ym in by_ym and by_ym[last_year_ym] != 0:
-                ly_rev = by_ym[last_year_ym]
-                metrics["rev_yoy_pct"] = round(((curr_rev - ly_rev) / abs(ly_rev)) * 100.0, 2)
+    # 2. 月營收與 MoM / YoY：優先查 TWSE / TPEx OpenAPI 全市場快取；缺漏才退回 FinMind
+    if fetch_public_monthly_revenue is not None:
+        try:
+            pub_rev = fetch_public_monthly_revenue(sym)
+            if isinstance(pub_rev, dict):
+                if pub_rev.get("rev_mom_pct") is not None:
+                    metrics["rev_mom_pct"] = clean_numeric_or_none(pub_rev.get("rev_mom_pct"))
+                if pub_rev.get("rev_yoy_pct") is not None:
+                    metrics["rev_yoy_pct"] = clean_numeric_or_none(pub_rev.get("rev_yoy_pct"))
+        except Exception:
+            pass
+
+    if metrics["rev_mom_pct"] is None and metrics["rev_yoy_pct"] is None:
+        rev_rows = _finmind_query("TaiwanStockMonthRevenue", sym, rev_start, q_guard)
+        if rev_rows:
+            by_ym: dict[tuple[int, int], float] = {}
+            for r in rev_rows:
+                yr = clean_numeric_or_none(r.get("revenue_year"))
+                mo = clean_numeric_or_none(r.get("revenue_month"))
+                rev_val = clean_numeric_or_none(r.get("revenue"))
+                if yr is not None and mo is not None and rev_val is not None:
+                    by_ym[(int(yr), int(mo))] = rev_val
+            ordered_ym = sorted(by_ym.keys())
+            if ordered_ym:
+                curr_ym = ordered_ym[-1]
+                curr_rev = by_ym[curr_ym]
+                if len(ordered_ym) >= 2:
+                    prev_rev = by_ym[ordered_ym[-2]]
+                    if prev_rev != 0:
+                        metrics["rev_mom_pct"] = round(((curr_rev - prev_rev) / abs(prev_rev)) * 100.0, 2)
+                last_year_ym = (curr_ym[0] - 1, curr_ym[1])
+                if last_year_ym in by_ym and by_ym[last_year_ym] != 0:
+                    ly_rev = by_ym[last_year_ym]
+                    metrics["rev_yoy_pct"] = round(((curr_rev - ly_rev) / abs(ly_rev)) * 100.0, 2)
 
     if metrics["rev_mom_pct"] is not None or metrics["rev_yoy_pct"] is not None:
         sources_ok += 1
 
-    # 3. 季報財務指標：損益表 + 資產負債表（僅在缺欄位時才打 FinMind）
+    # 3. 季報財務指標：優先沿用快取與 MOPS OpenAPI；仍缺欄位才退回 FinMind
+    if fetch_public_quarterly_financials is not None and any(
+        metrics[k] is None for k in ("op_income", "net_income", "eps", "roa_pct", "roe_pct")
+    ):
+        try:
+            pub_fin = fetch_public_quarterly_financials(sym)
+            if isinstance(pub_fin, dict):
+                for fk in ("op_income", "net_income", "eps", "roa_pct", "roe_pct"):
+                    if pub_fin.get(fk) is not None:
+                        metrics[fk] = clean_numeric_or_none(pub_fin.get(fk))
+        except Exception:
+            pass
+
     need_fin = any(metrics[k] is None for k in ("op_income", "net_income", "eps", "roa_pct", "roe_pct"))
     fin_rows = _finmind_query("TaiwanStockFinancialStatements", sym, fin_start, q_guard) if need_fin else []
     need_bs = any(metrics[k] is None for k in ("roa_pct", "roe_pct"))
@@ -583,9 +630,12 @@ def fetch_fundamental_data(
                 item_map.get("OperatingIncome")
                 or item_map.get("營業利益（損失）")
                 or item_map.get("營業淨利（損）")
+                or item_map.get("PreTaxIncome")
+                or item_map.get("IncomeBeforeTaxFromContinuingOperations")
             )
             net_inc = (
                 item_map.get("IncomeAfterTaxes")
+                or item_map.get("IncomeAfterTax")
                 or item_map.get("ProfitLossForThePeriod")
                 or item_map.get("本期淨利（淨損）")
             )

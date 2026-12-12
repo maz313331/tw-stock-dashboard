@@ -15,6 +15,7 @@ _TPEX_HEADERS = {
 _SESSION_VALUATION_MAP: dict[str, dict[str, Optional[float]]] | None = None
 _SESSION_INST_MAP: dict[str, dict[str, Any]] | None = None
 _SESSION_MARGIN_MAP: dict[str, dict[str, Any]] | None = None
+_SESSION_INST_DAY_CACHE: dict[str, dict[str, dict[str, Any]]] = {}
 
 
 def reset_tpex_session_cache() -> None:
@@ -23,6 +24,7 @@ def reset_tpex_session_cache() -> None:
     _SESSION_VALUATION_MAP = None
     _SESSION_INST_MAP = None
     _SESSION_MARGIN_MAP = None
+    _SESSION_INST_DAY_CACHE.clear()
 
 
 def _clean_float(val: Any) -> Optional[float]:
@@ -142,7 +144,7 @@ def get_tpex_valuation_map(force_refresh: bool = False) -> dict[str, dict[str, O
         if not sym or not sym[0].isdigit():
             continue
 
-        pe = _clean_float(_pick_first_value(r, ["PEratio", "PER", "本益比"]))
+        pe = _clean_float(_pick_first_value(r, ["PriceEarningRatio", "PEratio", "PER", "本益比"]))
         pb = _clean_float(_pick_first_value(r, ["PriceBookRatio", "PBR", "股價淨值比", "淨值比"]))
         dy = _clean_float(_pick_first_value(r, ["YieldRatio", "DividendYield", "殖利率(%)", "殖利率"]))
 
@@ -205,12 +207,43 @@ def get_tpex_inst_map(force_refresh: bool = False) -> dict[str, dict[str, Any]]:
             yr = int(digits[:3]) + 1911
             iso_date = f"{yr:04d}-{digits[3:5]}-{digits[5:7]}"
 
-        f_buy = _clean_float(_pick_first_value(r, ["ForeignInvestorsBuy", "外資及陸資(不含外資自營商)買進股數", "外資買進股數"])) or 0.0
-        f_sell = _clean_float(_pick_first_value(r, ["ForeignInvestorsSell", "外資及陸資(不含外資自營商)賣出股數", "外資賣出股數"])) or 0.0
-        t_buy = _clean_float(_pick_first_value(r, ["InvestmentTrustBuy", "投信買進股數"])) or 0.0
-        t_sell = _clean_float(_pick_first_value(r, ["InvestmentTrustSell", "投信賣出股數"])) or 0.0
-        d_buy = _clean_float(_pick_first_value(r, ["DealerSelfBuy", "自營商(自行買賣)買進股數", "自營商買進股數"])) or 0.0
-        d_sell = _clean_float(_pick_first_value(r, ["DealerSelfSell", "自營商(自行買賣)賣出股數", "自營商賣出股數"])) or 0.0
+        f_buy = _clean_float(_pick_first_value(r, [
+            "ForeignInvestorsIncludeMainlandAreaInvestors-TotalBuy",
+            "Foreign Investors include Mainland Area Investors (Foreign Dealers excluded)-Total Buy",
+            "ForeignInvestorsBuy",
+            "外資及陸資(不含外資自營商)買進股數",
+            "外資買進股數",
+        ])) or 0.0
+        f_sell = _clean_float(_pick_first_value(r, [
+            "ForeignInvestorsIncludeMainlandAreaInvestors-TotalSell",
+            " Foreign Investors include Mainland Area Investors (Foreign Dealers excluded)-Total Sell",
+            "ForeignInvestorsSell",
+            "外資及陸資(不含外資自營商)賣出股數",
+            "外資賣出股數",
+        ])) or 0.0
+        t_buy = _clean_float(_pick_first_value(r, [
+            "SecuritiesInvestmentTrustCompanies-TotalBuy",
+            "InvestmentTrustBuy",
+            "投信買進股數",
+        ])) or 0.0
+        t_sell = _clean_float(_pick_first_value(r, [
+            "SecuritiesInvestmentTrustCompanies-TotalSell",
+            "InvestmentTrustSell",
+            "投信賣出股數",
+        ])) or 0.0
+        d_buy = _clean_float(_pick_first_value(r, [
+            "Dealers-TotalBuy",
+            "DealerSelfBuy",
+            "自營商(自行買賣)買進股數",
+            "自營商買進股數",
+        ])) or 0.0
+        d_sell = _clean_float(_pick_first_value(r, [
+            "Dealers-TotalSell",
+            "Dealers -TotalSell",
+            "DealerSelfSell",
+            "自營商(自行買賣)賣出股數",
+            "自營商賣出股數",
+        ])) or 0.0
 
         result[sym] = {
             "date": iso_date,
@@ -228,19 +261,88 @@ def get_tpex_inst_map(force_refresh: bool = False) -> dict[str, dict[str, Any]]:
     return result
 
 
-def fetch_tpex_inst_df(stock_id: str) -> pd.DataFrame:
-    """回傳與 fetch_chips.py 相同欄位的三大法人 DataFrame"""
+def _get_tpex_inst_day_map(date_iso: str) -> dict[str, dict[str, Any]]:
+    """抓取指定交易日（YYYY-MM-DD）的 TPEx 全市場三大法人買賣超並快取"""
+    if date_iso in _SESSION_INST_DAY_CACHE:
+        return _SESSION_INST_DAY_CACHE[date_iso]
+
+    date_slash = date_iso.replace("-", "/")
+    url = "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade"
+    params = {"date": date_slash, "type": "Daily", "sect": "EW", "response": "json"}
+    day_map: dict[str, dict[str, Any]] = {}
+
+    try:
+        resp = requests.get(url, params=params, headers=_TPEX_HEADERS, timeout=15)
+        payload = resp.json() if resp.ok else {}
+        tables = payload.get("tables") if isinstance(payload, dict) else []
+        rows = tables[0].get("data", []) if (isinstance(tables, list) and tables and isinstance(tables[0], dict)) else []
+        for row in rows:
+            if not isinstance(row, list) or len(row) < 23:
+                continue
+            sym = str(row[0]).strip()
+            if not sym or not sym[0].isdigit():
+                continue
+            day_map[sym] = {
+                "date": date_iso,
+                "foreign_buy": _clean_float(row[8]) or 0.0,
+                "foreign_sell": _clean_float(row[9]) or 0.0,
+                "trust_buy": _clean_float(row[11]) or 0.0,
+                "trust_sell": _clean_float(row[12]) or 0.0,
+                "dealer_buy": _clean_float(row[20]) or 0.0,
+                "dealer_sell": _clean_float(row[21]) or 0.0,
+            }
+    except Exception:
+        pass
+
+    _SESSION_INST_DAY_CACHE[date_iso] = day_map
+    return day_map
+
+
+def _recent_tpex_dates(stock_df: pd.DataFrame | None = None, count: int = 20) -> list[str]:
+    if stock_df is not None and not stock_df.empty and "date" in stock_df.columns:
+        raw_dates = sorted(pd.to_datetime(stock_df["date"], errors="coerce").dropna().dt.strftime("%Y-%m-%d").unique())
+        if len(raw_dates) >= 2:
+            return list(raw_dates[-count:])
+
+    cursor = dt.date.today()
+    found: list[str] = []
+    for _ in range(max(count * 2, 14)):
+        if cursor.weekday() < 5:
+            found.append(cursor.isoformat())
+        if len(found) >= count:
+            break
+        cursor -= dt.timedelta(days=1)
+    return list(reversed(found))
+
+
+def fetch_tpex_inst_df(
+    stock_id: str,
+    stock_df: pd.DataFrame | None = None,
+    count: int = 20,
+) -> pd.DataFrame:
+    """回傳與 fetch_chips.py 相同欄位的三大法人多日 DataFrame（優先多日 RWD，退回單日 OpenAPI）"""
     sym = str(stock_id).strip()
+    records: list[dict[str, Any]] = []
+    for d_iso in _recent_tpex_dates(stock_df=stock_df, count=count):
+        item = _get_tpex_inst_day_map(d_iso).get(sym)
+        if not item:
+            continue
+        records.append({"date": d_iso, "name": "Foreign_Investor", "buy": item["foreign_buy"], "sell": item["foreign_sell"]})
+        records.append({"date": d_iso, "name": "Investment_Trust", "buy": item["trust_buy"], "sell": item["trust_sell"]})
+        records.append({"date": d_iso, "name": "Dealer_self", "buy": item["dealer_buy"], "sell": item["dealer_sell"]})
+
+    if records:
+        return pd.DataFrame(records)
+
     item = get_tpex_inst_map().get(sym)
     if not item:
         return pd.DataFrame()
     d_str = item["date"]
-    records = [
+    return pd.DataFrame([
         {"date": d_str, "name": "Foreign_Investor", "buy": item["foreign_buy"], "sell": item["foreign_sell"]},
         {"date": d_str, "name": "Investment_Trust", "buy": item["trust_buy"], "sell": item["trust_sell"]},
         {"date": d_str, "name": "Dealer_self", "buy": item["dealer_buy"], "sell": item["dealer_sell"]},
-    ]
-    return pd.DataFrame(records)
+    ])
 
 
 def get_tpex_margin_map(force_refresh: bool = False) -> dict[str, dict[str, Any]]:

@@ -192,13 +192,17 @@ def _recent_trading_dates_yyyymmdd(stock_df: pd.DataFrame | None = None, count: 
     return list(reversed(found))
 
 
-def _fetch_twse_inst_df(stock_id: str, stock_df: pd.DataFrame | None = None) -> pd.DataFrame:
+def _fetch_twse_inst_df(
+    stock_id: str,
+    stock_df: pd.DataFrame | None = None,
+    count: int = 20,
+) -> pd.DataFrame:
     """從 TWSE T86 快取組出與 FinMind 相同結構的三大法人 DataFrame"""
     sym = str(stock_id).strip()
-    if sym.startswith("00") or not sym.isdigit():
+    if not sym or not sym[0].isdigit():
         return pd.DataFrame()
 
-    ymd_list = _recent_trading_dates_yyyymmdd(stock_df=stock_df, count=6)
+    ymd_list = _recent_trading_dates_yyyymmdd(stock_df=stock_df, count=count)
     records = []
     for ymd in ymd_list:
         item = _get_twse_t86_day_map(ymd).get(sym)
@@ -367,35 +371,32 @@ def fetch_chip_data(
     major_increased_1w = None
     retail_decreased_1w = None
 
-    # 1. 三大法人買賣超
+    # 1. 三大法人買賣超（官方 TWSE T86 / TPEx 多日快取優先；不足 5 個交易日才退回 FinMind）
     df_inst = pd.DataFrame()
-    prefer_public_first = (
-        quota_guard is not None
-        and hasattr(quota_guard, "remaining_hourly_quota")
-        and quota_guard.remaining_hourly_quota() < 250
-    )
+    df_twse_inst = _fetch_twse_inst_df(stock_id, stock_df=stock_df, count=20)
+    if not df_twse_inst.empty:
+        df_inst = df_twse_inst
+        sources_used.append("twse_t86")
 
-    if not prefer_public_first and "TaiwanStockInstitutionalInvestorsBuySell" not in _BLOCKED_FINMIND_DATASETS:
-        df_inst = _finmind_get(
+    if (df_inst.empty or df_inst["date"].nunique() < 5) and fetch_tpex_inst_df is not None:
+        df_tpex_inst = fetch_tpex_inst_df(stock_id, stock_df=stock_df, count=20)
+        if not df_tpex_inst.empty and (df_inst.empty or df_tpex_inst["date"].nunique() > df_inst["date"].nunique()):
+            df_inst = df_tpex_inst
+            sources_used.append("tpex_inst")
+
+    if (
+        (df_inst.empty or df_inst["date"].nunique() < 5)
+        and "TaiwanStockInstitutionalInvestorsBuySell" not in _BLOCKED_FINMIND_DATASETS
+    ):
+        df_fm_inst = _finmind_get(
             "TaiwanStockInstitutionalInvestorsBuySell",
             stock_id,
             chip_start,
             quota_guard=quota_guard,
         )
-        if not df_inst.empty:
+        if not df_fm_inst.empty:
+            df_inst = df_fm_inst
             sources_used.append("finmind_inst")
-
-    if df_inst.empty and fetch_tpex_inst_df is not None:
-        df_tpex_inst = fetch_tpex_inst_df(stock_id)
-        if not df_tpex_inst.empty:
-            df_inst = df_tpex_inst
-            sources_used.append("tpex_inst")
-
-    if df_inst.empty:
-        df_twse_inst = _fetch_twse_inst_df(stock_id, stock_df=stock_df)
-        if not df_twse_inst.empty:
-            df_inst = df_twse_inst
-            sources_used.append("twse_t86")
 
     try:
         if not df_inst.empty and {"date", "name", "buy", "sell"}.issubset(df_inst.columns):
