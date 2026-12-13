@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T14:15:19.310536+08:00",
-  "as_of_date": "2026-12-12",
+  "generated_at": "2026-12-13T12:58:13.920612+08:00",
+  "as_of_date": "2026-12-13",
   "market_stats_source": "twse_tpex_openapi",
   "rules": {
     "top_amount_n": 60,
