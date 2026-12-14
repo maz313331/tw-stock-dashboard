@@ -1,17 +1,17 @@
 {
   "symbol": "2887",
   "name": "台新金",
-  "updated_at": "2026-12-12 10:32（行情日 2026-12-11）",
+  "updated_at": "2026-12-14 12:02（行情日 2026-12-14）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
-  "total_score": 8,
+  "total_score": 7,
   "max_score": 30,
   "badge": "中性觀望",
   "trading_note": "資料齊全，請結合進場位置、量價結構、大盤環境與停損紀律綜合判斷。",
   "scores": {
     "fundamental": 7,
-    "technical": 1,
+    "technical": 0,
     "chip": 0
   },
   "metrics_6": {
@@ -84,42 +84,42 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-3.59%"
+        "value": "-5.51%"
       },
       {
         "label": "連 3 日打敗大盤",
-        "passed": true,
-        "value": "符合"
+        "passed": false,
+        "value": "未連3日勝出"
       },
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:16.3 / D:22.4"
+        "value": "K:14.7 / D:19.8"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:41.4"
+        "value": "RSI14:18.8"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-2.05"
+        "value": "DIF:-2.15"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:31.71"
+        "value": "5MA:31.34"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:34.34"
+        "value": "20MA:33.91"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:34.3/39.3"
+        "value": "20MA/60MA:33.9/39.1"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

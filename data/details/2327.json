@@ -1,7 +1,7 @@
 {
   "symbol": "2327",
   "name": "國巨",
-  "updated_at": "2026-12-12 10:32（行情日 2026-12-11）",
+  "updated_at": "2026-12-14 12:02（行情日 2026-12-14）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-7.54%"
+        "value": "-7.30%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:25.6 / D:42.2"
+        "value": "K:18.4 / D:34.3"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:53.9"
+        "value": "RSI14:47.7"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-22.74"
+        "value": "DIF:-23.49"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:354.60"
+        "value": "5MA:348.50"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:351.98"
+        "value": "20MA:349.77"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:352.0/471.8"
+        "value": "20MA/60MA:349.8/468.3"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

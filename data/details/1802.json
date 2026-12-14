@@ -1,7 +1,7 @@
 {
   "symbol": "1802",
   "name": "台玻",
-  "updated_at": "2026-12-12 10:32（行情日 2026-12-11）",
+  "updated_at": "2026-12-14 12:02（行情日 2026-12-14）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "+2.57%"
+        "value": "+0.51%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:36.0 / D:41.3"
+        "value": "K:31.1 / D:37.9"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:51.8"
+        "value": "RSI14:44.8"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-1.04"
+        "value": "DIF:-1.22"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:60.26"
+        "value": "5MA:60.16"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:62.64"
+        "value": "20MA:61.77"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:62.6/63.5"
+        "value": "20MA/60MA:61.8/63.5"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

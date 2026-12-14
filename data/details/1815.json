@@ -1,7 +1,7 @@
 {
   "symbol": "1815",
   "name": "富喬",
-  "updated_at": "2026-12-12 10:32（行情日 2026-12-11）",
+  "updated_at": "2026-12-14 12:02（行情日 2026-12-14）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-8.37%"
+        "value": "-8.18%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:26.4 / D:41.2"
+        "value": "K:18.6 / D:33.6"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:50.7"
+        "value": "RSI14:44.0"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-3.64"
+        "value": "DIF:-4.42"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:110.70"
+        "value": "5MA:108.30"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:113.88"
+        "value": "20MA:112.38"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:113.9/124.5"
+        "value": "20MA/60MA:112.4/124.3"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

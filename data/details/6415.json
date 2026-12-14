@@ -1,7 +1,7 @@
 {
   "symbol": "6415",
   "name": "矽力",
-  "updated_at": "2026-12-12 10:32（行情日 2026-12-11）",
+  "updated_at": "2026-12-14 12:02（行情日 2026-12-14）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-4.81%"
+        "value": "+0.33%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:18.1 / D:31.5"
+        "value": "K:17.5 / D:26.8"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:50.2"
+        "value": "RSI14:45.7"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-27.06"
+        "value": "DIF:-26.37"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:308.30"
+        "value": "5MA:307.70"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:326.10"
+        "value": "20MA:321.77"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:326.1/408.5"
+        "value": "20MA/60MA:321.8/406.8"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

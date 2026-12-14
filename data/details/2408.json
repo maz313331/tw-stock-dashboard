@@ -1,7 +1,7 @@
 {
   "symbol": "2408",
   "name": "南亞科",
-  "updated_at": "2026-12-12 10:32（行情日 2026-12-11）",
+  "updated_at": "2026-12-14 12:02（行情日 2026-12-14）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-7.76%"
+        "value": "-6.52%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:25.2 / D:41.4"
+        "value": "K:17.5 / D:33.4"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:54.2"
+        "value": "RSI14:46.9"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-17.64"
+        "value": "DIF:-19.09"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:321.00"
+        "value": "5MA:313.00"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:321.60"
+        "value": "20MA:319.30"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:321.6/413.9"
+        "value": "20MA/60MA:319.3/411.0"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

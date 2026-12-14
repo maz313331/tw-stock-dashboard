@@ -1,7 +1,7 @@
 {
   "symbol": "2344",
   "name": "華邦電",
-  "updated_at": "2026-12-12 10:32（行情日 2026-12-11）",
+  "updated_at": "2026-12-14 12:02（行情日 2026-12-14）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-9.01%"
+        "value": "-9.82%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:26.4 / D:43.5"
+        "value": "K:18.2 / D:35.1"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:53.4"
+        "value": "RSI14:45.5"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-7.03"
+        "value": "DIF:-7.48"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:109.20"
+        "value": "5MA:105.66"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:107.76"
+        "value": "20MA:107.03"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:107.8/142.8"
+        "value": "20MA/60MA:107.0/141.8"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

@@ -2,7 +2,7 @@
   "symbol": "006208",
   "name": "富邦台50",
   "asset_type": "ETF",
-  "updated_at": "2026-12-12 10:32（行情日 2026-12-11）",
+  "updated_at": "2026-12-14 12:02（行情日 2026-12-14）",
   "excluded": false,
   "exclude_reason": "ETF 獨立追蹤模式（不適用個股財報與估值評分）",
   "notice": "ETF 獨立追蹤模式：目前技術架構為「空頭排列」，RSI(14)=59.5，近 20 日報酬 -11.34%。ETF 不適用個股財報(EPS/ROE)與本益比評分。",
@@ -24,13 +24,13 @@
     "updated_at": "2026-12-12 09:54（行情日 2026-12-10）"
   },
   "partial_missing": "",
-  "total_score": 1,
+  "total_score": 0,
   "max_score": 30,
   "badge": "中性觀望",
   "trading_note": "資料齊全，請結合進場位置、量價結構、大盤環境與停損紀律綜合判斷。",
   "scores": {
     "fundamental": 0,
-    "technical": 1,
+    "technical": 0,
     "chip": 0
   },
   "metrics_6": {
@@ -103,7 +103,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-0.32%"
+        "value": "-3.23%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -113,32 +113,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:27.3 / D:44.1"
+        "value": "K:16.0 / D:29.1"
       },
       {
         "label": "RSI 多頭趨勢",
-        "passed": true,
-        "value": "RSI14:59.5"
+        "passed": false,
+        "value": "RSI14:37.2"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-5.96"
+        "value": "DIF:-7.29"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:207.63"
+        "value": "5MA:200.96"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:211.07"
+        "value": "20MA:207.79"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:211.1/235.1"
+        "value": "20MA/60MA:207.8/233.5"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

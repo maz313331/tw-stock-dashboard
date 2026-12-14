@@ -1,7 +1,7 @@
 {
   "symbol": "4916",
   "name": "事欣科",
-  "updated_at": "2026-12-12 10:32（行情日 2026-12-11）",
+  "updated_at": "2026-12-14 12:02（行情日 2026-12-14）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-2.33%"
+        "value": "+0.47%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:44.7 / D:52.8"
+        "value": "K:38.5 / D:48.1"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:61.3"
+        "value": "RSI14:58.3"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": true,
-        "value": "DIF:2.72"
+        "value": "DIF:2.50"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:107.40"
+        "value": "5MA:108.00"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:102.38"
+        "value": "20MA:102.46"
       },
       {
         "label": "月線大於季線",
         "passed": true,
-        "value": "20MA/60MA:102.4/101.3"
+        "value": "20MA/60MA:102.5/101.5"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

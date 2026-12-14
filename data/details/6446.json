@@ -1,7 +1,7 @@
 {
   "symbol": "6446",
   "name": "藥華藥",
-  "updated_at": "2026-12-12 10:32（行情日 2026-12-11）",
+  "updated_at": "2026-12-14 12:02（行情日 2026-12-14）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-2.28%"
+        "value": "+0.00%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:71.8 / D:75.5"
+        "value": "K:64.5 / D:71.8"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:62.8"
+        "value": "RSI14:60.5"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": true,
-        "value": "DIF:17.93"
+        "value": "DIF:18.01"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:1289.00"
+        "value": "5MA:1297.00"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:1225.25"
+        "value": "20MA:1224.50"
       },
       {
         "label": "月線大於季線",
         "passed": true,
-        "value": "20MA/60MA:1225.2/1215.4"
+        "value": "20MA/60MA:1224.5/1216.7"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

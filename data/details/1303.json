@@ -1,7 +1,7 @@
 {
   "symbol": "1303",
   "name": "南亞",
-  "updated_at": "2026-12-12 10:32（行情日 2026-12-11）",
+  "updated_at": "2026-12-14 12:02（行情日 2026-12-14）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-4.71%"
+        "value": "-14.64%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:22.3 / D:35.4"
+        "value": "K:15.7 / D:28.8"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:49.0"
+        "value": "RSI14:38.8"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-8.66"
+        "value": "DIF:-11.26"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:235.80"
+        "value": "5MA:229.20"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:245.35"
+        "value": "20MA:241.85"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:245.3/268.7"
+        "value": "20MA/60MA:241.8/268.4"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

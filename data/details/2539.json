@@ -1,7 +1,7 @@
 {
   "symbol": "2539",
   "name": "櫻花建",
-  "updated_at": "2026-12-12 10:32（行情日 2026-12-11）",
+  "updated_at": "2026-12-14 12:02（行情日 2026-12-14）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-3.48%"
+        "value": "-1.60%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:21.0 / D:33.3"
+        "value": "K:19.4 / D:28.7"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:49.3"
+        "value": "RSI14:39.3"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-0.76"
+        "value": "DIF:-0.79"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:28.43"
+        "value": "5MA:28.19"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:29.24"
+        "value": "20MA:29.02"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:29.2/31.7"
+        "value": "20MA/60MA:29.0/31.5"
       },
       {
         "label": "均線多頭排列 (5>10>20)",
