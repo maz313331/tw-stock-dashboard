@@ -1,7 +1,7 @@
 {
   "symbol": "4958",
   "name": "臻鼎-KY",
-  "updated_at": "2026-12-14 12:02（行情日 2026-12-14）",
+  "updated_at": "2026-12-15 11:14（行情日 2026-12-15）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-17.35%"
+        "value": "-20.93%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:12.6 / D:28.1"
+        "value": "K:9.6 / D:21.9"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:37.3"
+        "value": "RSI14:39.4"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-28.52"
+        "value": "DIF:-33.25"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:333.50"
+        "value": "5MA:313.40"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:359.73"
+        "value": "20MA:354.48"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:359.7/455.0"
+        "value": "20MA/60MA:354.5/451.2"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

@@ -1,7 +1,7 @@
 {
   "symbol": "2303",
   "name": "聯電",
-  "updated_at": "2026-12-14 12:02（行情日 2026-12-14）",
+  "updated_at": "2026-12-15 11:14（行情日 2026-12-15）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-4.39%"
+        "value": "-8.97%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:15.4 / D:27.2"
+        "value": "K:13.1 / D:22.8"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:32.9"
+        "value": "RSI14:39.7"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-5.95"
+        "value": "DIF:-6.16"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:85.92"
+        "value": "5MA:84.14"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:89.26"
+        "value": "20MA:88.64"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:89.3/116.8"
+        "value": "20MA/60MA:88.6/115.8"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

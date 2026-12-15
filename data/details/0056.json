@@ -2,7 +2,7 @@
   "symbol": "0056",
   "name": "元大高股息",
   "asset_type": "ETF",
-  "updated_at": "2026-12-14 12:02（行情日 2026-12-14）",
+  "updated_at": "2026-12-15 11:14（行情日 2026-12-15）",
   "excluded": false,
   "exclude_reason": "ETF 獨立追蹤模式（不適用個股財報與估值評分）",
   "notice": "ETF 獨立追蹤模式：目前技術架構為「空頭排列」，RSI(14)=56.5，近 20 日報酬 -10.53%。ETF 不適用個股財報(EPS/ROE)與本益比評分。",
@@ -103,7 +103,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-3.68%"
+        "value": "-5.66%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -113,27 +113,27 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:15.6 / D:28.7"
+        "value": "K:16.2 / D:29.0"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:33.3"
+        "value": "RSI14:31.5"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-1.76"
+        "value": "DIF:-1.83"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:45.83"
+        "value": "5MA:45.64"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:47.23"
+        "value": "20MA:47.19"
       },
       {
         "label": "月線大於季線",

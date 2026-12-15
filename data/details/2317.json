@@ -1,17 +1,17 @@
 {
   "symbol": "2317",
   "name": "鴻海",
-  "updated_at": "2026-12-14 12:02（行情日 2026-12-14）",
+  "updated_at": "2026-12-15 11:14（行情日 2026-12-15）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
-  "total_score": 9,
+  "total_score": 11,
   "max_score": 30,
   "badge": "中性觀望",
   "trading_note": "資料齊全，請結合進場位置、量價結構、大盤環境與停損紀律綜合判斷。",
   "scores": {
     "fundamental": 9,
-    "technical": 0,
+    "technical": 2,
     "chip": 0
   },
   "metrics_6": {
@@ -84,42 +84,42 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-3.48%"
+        "value": "-2.82%"
       },
       {
         "label": "連 3 日打敗大盤",
-        "passed": false,
-        "value": "未連3日勝出"
+        "passed": true,
+        "value": "符合"
       },
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:15.0 / D:28.4"
+        "value": "K:12.2 / D:23.3"
       },
       {
         "label": "RSI 多頭趨勢",
-        "passed": false,
-        "value": "RSI14:38.2"
+        "passed": true,
+        "value": "RSI14:50.4"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-6.09"
+        "value": "DIF:-6.28"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:211.90"
+        "value": "5MA:210.10"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:217.38"
+        "value": "20MA:216.82"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:217.4/236.1"
+        "value": "20MA/60MA:216.8/235.4"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

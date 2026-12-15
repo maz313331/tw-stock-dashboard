@@ -1,7 +1,7 @@
 {
   "symbol": "1216",
   "name": "統一",
-  "updated_at": "2026-12-14 12:02（行情日 2026-12-14）",
+  "updated_at": "2026-12-15 11:14（行情日 2026-12-15）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "+0.00%"
+        "value": "-0.51%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:64.3 / D:55.4"
+        "value": "K:68.9 / D:60.8"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:53.0"
+        "value": "RSI14:47.7"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": true,
-        "value": "DIF:0.02"
+        "value": "DIF:0.10"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:78.18"
+        "value": "5MA:78.38"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:77.49"
+        "value": "20MA:77.47"
       },
       {
         "label": "月線大於季線",
         "passed": true,
-        "value": "20MA/60MA:77.5/77.2"
+        "value": "20MA/60MA:77.5/77.3"
       },
       {
         "label": "均線多頭排列 (5>10>20)",
