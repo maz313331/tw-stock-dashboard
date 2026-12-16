@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 01:47（行情日 2026-12-15）",
+  "updated_at": "2026-12-17 02:30（行情日 2026-12-15）",
   "regime": {
     "signal": "保守防禦",
     "suggested_exposure": "30% ~ 45%",
@@ -30,9 +30,9 @@
     {
       "name": "道瓊工業",
       "symbol": "^DJI",
-      "close": 47927.71,
-      "change_pts": 214.2,
-      "change_pct": 0.45,
+      "close": 47820.54,
+      "change_pts": 107.03,
+      "change_pct": 0.22,
       "date": "2026-12-16",
       "source": "yfinance",
       "note": "美股參考"
@@ -40,9 +40,9 @@
     {
       "name": "標普 500",
       "symbol": "^GSPC",
-      "close": 6950.97,
-      "change_pts": 57.51,
-      "change_pct": 0.83,
+      "close": 6934.43,
+      "change_pts": 40.97,
+      "change_pct": 0.59,
       "date": "2026-12-16",
       "source": "yfinance",
       "note": "美股參考"
@@ -50,9 +50,9 @@
     {
       "name": "那斯達克",
       "symbol": "^IXIC",
-      "close": 23319.85,
-      "change_pts": 213.42,
-      "change_pct": 0.92,
+      "close": 23277.47,
+      "change_pts": 171.04,
+      "change_pct": 0.74,
       "date": "2026-12-16",
       "source": "yfinance",
       "note": "科技風向"
@@ -60,9 +60,9 @@
     {
       "name": "費城半導體",
       "symbol": "^SOX",
-      "close": 9208.45,
-      "change_pts": 368.26,
-      "change_pct": 4.17,
+      "close": 9196.77,
+      "change_pts": 356.58,
+      "change_pct": 4.03,
       "date": "2026-12-16",
       "source": "yfinance",
       "note": "2330 連動"
