@@ -1,7 +1,7 @@
 {
   "symbol": "2356",
   "name": "英業達",
-  "updated_at": "2026-12-16 10:49（行情日 2026-12-16）",
+  "updated_at": "2026-12-17 01:47（行情日 2026-12-15）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-5.01%"
+        "value": "-6.07%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:17.6 / D:29.1"
+        "value": "K:22.0 / D:34.9"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:33.5"
+        "value": "RSI14:47.8"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-2.90"
+        "value": "DIF:-2.89"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:39.45"
+        "value": "5MA:39.93"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:40.67"
+        "value": "20MA:40.89"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:40.7/51.5"
+        "value": "20MA/60MA:40.9/51.9"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

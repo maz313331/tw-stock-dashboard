@@ -1,7 +1,7 @@
 {
   "symbol": "2882",
   "name": "國泰金",
-  "updated_at": "2026-12-16 10:49（行情日 2026-12-16）",
+  "updated_at": "2026-12-17 01:47（行情日 2026-12-15）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-6.44%"
+        "value": "-5.23%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:11.1 / D:16.8"
+        "value": "K:12.5 / D:19.7"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:21.0"
+        "value": "RSI14:33.8"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-4.74"
+        "value": "DIF:-4.34"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:91.98"
+        "value": "5MA:93.28"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:97.86"
+        "value": "20MA:99.00"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:97.9/107.6"
+        "value": "20MA/60MA:99.0/108.0"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

@@ -2,7 +2,7 @@
   "symbol": "00632R",
   "name": "元大台灣50反1",
   "asset_type": "ETF",
-  "updated_at": "2026-12-16 10:49（行情日 2026-12-16）",
+  "updated_at": "2026-12-17 01:47（行情日 2026-12-15）",
   "excluded": false,
   "exclude_reason": "ETF 獨立追蹤模式（不適用個股財報與估值評分）",
   "notice": "ETF 獨立追蹤模式：目前技術架構為「多頭排列」，RSI(14)=37.6，近 20 日報酬 +7.13%。ETF 不適用個股財報(EPS/ROE)與本益比評分。",
@@ -103,7 +103,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": true,
-        "value": "+8.96%"
+        "value": "+7.28%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -113,27 +113,27 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:84.6 / D:73.5"
+        "value": "K:87.6 / D:74.5"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:57.1"
+        "value": "RSI14:55.0"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": true,
-        "value": "DIF:0.31"
+        "value": "DIF:0.30"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:11.75"
+        "value": "5MA:11.71"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:11.36"
+        "value": "20MA:11.35"
       },
       {
         "label": "月線大於季線",

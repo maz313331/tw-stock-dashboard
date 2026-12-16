@@ -1,7 +1,7 @@
 {
   "symbol": "3026",
   "name": "禾伸堂",
-  "updated_at": "2026-12-16 10:49（行情日 2026-12-16）",
+  "updated_at": "2026-12-17 01:47（行情日 2026-12-15）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-14.87%"
+        "value": "-16.33%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:9.9 / D:20.5"
+        "value": "K:13.6 / D:25.9"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:40.2"
+        "value": "RSI14:49.5"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-52.56"
+        "value": "DIF:-49.95"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:340.50"
+        "value": "5MA:357.20"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:374.15"
+        "value": "20MA:379.10"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:374.1/593.3"
+        "value": "20MA/60MA:379.1/601.0"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

@@ -1,7 +1,7 @@
 {
   "symbol": "2308",
   "name": "台達電",
-  "updated_at": "2026-12-16 10:49（行情日 2026-12-16）",
+  "updated_at": "2026-12-17 01:47（行情日 2026-12-15）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-3.66%"
+        "value": "-12.06%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:10.4 / D:17.7"
+        "value": "K:9.8 / D:21.3"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:30.8"
+        "value": "RSI14:38.4"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-89.17"
+        "value": "DIF:-86.14"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:955.80"
+        "value": "5MA:979.80"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:1056.95"
+        "value": "20MA:1063.95"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:1057.0/1400.8"
+        "value": "20MA/60MA:1064.0/1413.6"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

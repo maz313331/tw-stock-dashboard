@@ -1,7 +1,7 @@
 {
   "symbol": "5274",
   "name": "信驊",
-  "updated_at": "2026-12-16 10:49（行情日 2026-12-16）",
+  "updated_at": "2026-12-17 01:47（行情日 2026-12-15）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-1.31%"
+        "value": "-11.04%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:30.1 / D:42.4"
+        "value": "K:31.7 / D:48.5"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:58.8"
+        "value": "RSI14:62.1"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-429.32"
+        "value": "DIF:-430.40"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:10970.00"
+        "value": "5MA:11140.00"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:10342.25"
+        "value": "20MA:10298.00"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:10342.2/14121.8"
+        "value": "20MA/60MA:10298.0/14249.9"
       },
       {
         "label": "均線多頭排列 (5>10>20)",
