@@ -1,7 +1,7 @@
 {
   "symbol": "2383",
   "name": "台光電",
-  "updated_at": "2026-12-15 11:14（行情日 2026-12-15）",
+  "updated_at": "2026-12-16 10:49（行情日 2026-12-16）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-10.33%"
+        "value": "-4.87%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:16.3 / D:30.9"
+        "value": "K:14.0 / D:25.2"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:53.9"
+        "value": "RSI14:45.1"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-127.50"
+        "value": "DIF:-152.14"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:3739.00"
+        "value": "5MA:3637.00"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:3728.00"
+        "value": "20MA:3725.00"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:3728.0/4499.2"
+        "value": "20MA/60MA:3725.0/4477.8"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

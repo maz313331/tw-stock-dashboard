@@ -1,7 +1,7 @@
 {
   "symbol": "6669",
   "name": "緯穎",
-  "updated_at": "2026-12-15 11:14（行情日 2026-12-15）",
+  "updated_at": "2026-12-16 10:49（行情日 2026-12-16）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-7.09%"
+        "value": "-1.07%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:10.9 / D:21.9"
+        "value": "K:13.7 / D:19.4"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:47.2"
+        "value": "RSI14:39.1"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-76.83"
+        "value": "DIF:-78.66"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:1427.00"
+        "value": "5MA:1406.00"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:1499.25"
+        "value": "20MA:1494.50"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:1499.2/1785.1"
+        "value": "20MA/60MA:1494.5/1772.5"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

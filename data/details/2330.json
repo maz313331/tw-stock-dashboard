@@ -1,17 +1,17 @@
 {
   "symbol": "2330",
   "name": "台積電",
-  "updated_at": "2026-12-15 11:14（行情日 2026-12-15）",
+  "updated_at": "2026-12-16 10:49（行情日 2026-12-16）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
-  "total_score": 7,
+  "total_score": 8,
   "max_score": 30,
   "badge": "中性觀望",
   "trading_note": "資料齊全，請結合進場位置、量價結構、大盤環境與停損紀律綜合判斷。",
   "scores": {
     "fundamental": 7,
-    "technical": 0,
+    "technical": 1,
     "chip": 0
   },
   "metrics_6": {
@@ -84,42 +84,42 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-5.21%"
+        "value": "-1.00%"
       },
       {
         "label": "連 3 日打敗大盤",
-        "passed": false,
-        "value": "未連3日勝出"
+        "passed": true,
+        "value": "符合"
       },
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:11.1 / D:22.5"
+        "value": "K:10.1 / D:18.4"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:36.8"
+        "value": "RSI14:36.5"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-61.74"
+        "value": "DIF:-67.40"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:2058.00"
+        "value": "5MA:2032.00"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:2150.75"
+        "value": "20MA:2141.50"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:2150.8/2322.2"
+        "value": "20MA/60MA:2141.5/2314.9"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

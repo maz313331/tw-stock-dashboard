@@ -1,7 +1,7 @@
 {
   "symbol": "2360",
   "name": "致茂",
-  "updated_at": "2026-12-15 11:14（行情日 2026-12-15）",
+  "updated_at": "2026-12-16 10:49（行情日 2026-12-16）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-15.89%"
+        "value": "-13.47%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:11.5 / D:24.6"
+        "value": "K:9.3 / D:19.5"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:46.1"
+        "value": "RSI14:37.2"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-119.20"
+        "value": "DIF:-128.25"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:1037.60"
+        "value": "5MA:987.20"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:1102.85"
+        "value": "20MA:1089.50"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:1102.8/1646.4"
+        "value": "20MA/60MA:1089.5/1626.2"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

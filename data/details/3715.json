@@ -1,17 +1,17 @@
 {
   "symbol": "3715",
   "name": "定穎投控",
-  "updated_at": "2026-12-15 11:14（行情日 2026-12-15）",
+  "updated_at": "2026-12-16 10:49（行情日 2026-12-16）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
-  "total_score": 8,
+  "total_score": 6,
   "max_score": 30,
   "badge": "中性觀望",
   "trading_note": "資料齊全，請結合進場位置、量價結構、大盤環境與停損紀律綜合判斷。",
   "scores": {
     "fundamental": 5,
-    "technical": 3,
+    "technical": 1,
     "chip": 0
   },
   "metrics_6": {
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-8.92%"
+        "value": "-7.72%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:35.0 / D:43.9"
+        "value": "K:29.5 / D:39.1"
       },
       {
         "label": "RSI 多頭趨勢",
-        "passed": true,
-        "value": "RSI14:57.1"
+        "passed": false,
+        "value": "RSI14:50.0"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:5.97"
+        "value": "DIF:4.98"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:152.50"
+        "value": "5MA:151.60"
       },
       {
         "label": "收盤價大於月線",
-        "passed": true,
-        "value": "20MA:145.97"
+        "passed": false,
+        "value": "20MA:146.15"
       },
       {
         "label": "月線大於季線",
         "passed": true,
-        "value": "20MA/60MA:146.0/133.6"
+        "value": "20MA/60MA:146.2/134.1"
       },
       {
         "label": "均線多頭排列 (5>10>20)",
