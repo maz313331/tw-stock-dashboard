@@ -2,7 +2,7 @@
   "symbol": "00878",
   "name": "國泰永續高股息",
   "asset_type": "ETF",
-  "updated_at": "2026-12-17 01:47（行情日 2026-12-15）",
+  "updated_at": "2026-12-18 02:08（行情日 2026-12-16）",
   "excluded": false,
   "exclude_reason": "ETF 獨立追蹤模式（不適用個股財報與估值評分）",
   "notice": "ETF 獨立追蹤模式：目前技術架構為「空頭排列」，RSI(14)=52.2，近 20 日報酬 -13.79%。ETF 不適用個股財報(EPS/ROE)與本益比評分。",
@@ -103,7 +103,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-5.83%"
+        "value": "-0.98%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -113,12 +113,12 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:6.5 / D:15.7"
+        "value": "K:15.3 / D:15.5"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:35.6"
+        "value": "RSI14:30.2"
       },
       {
         "label": "MACD 多頭趨勢",
@@ -128,17 +128,17 @@
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:27.68"
+        "value": "5MA:27.49"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:28.92"
+        "value": "20MA:28.75"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:28.9/32.6"
+        "value": "20MA/60MA:28.7/32.5"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

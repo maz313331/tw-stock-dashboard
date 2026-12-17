@@ -1,7 +1,7 @@
 {
   "symbol": "2313",
   "name": "華通",
-  "updated_at": "2026-12-17 01:47（行情日 2026-12-15）",
+  "updated_at": "2026-12-18 02:08（行情日 2026-12-16）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-26.11%"
+        "value": "-14.50%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:22.6 / D:44.1"
+        "value": "K:24.3 / D:37.5"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:53.7"
+        "value": "RSI14:51.7"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-0.06"
+        "value": "DIF:-2.11"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:198.90"
+        "value": "5MA:190.80"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:193.88"
+        "value": "20MA:193.20"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:193.9/210.0"
+        "value": "20MA/60MA:193.2/209.2"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

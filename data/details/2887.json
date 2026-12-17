@@ -1,7 +1,7 @@
 {
   "symbol": "2887",
   "name": "台新金",
-  "updated_at": "2026-12-17 01:47（行情日 2026-12-15）",
+  "updated_at": "2026-12-18 02:08（行情日 2026-12-16）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-8.88%"
+        "value": "-4.86%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:11.7 / D:17.3"
+        "value": "K:17.1 / D:17.3"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:22.2"
+        "value": "RSI14:9.5"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-2.25"
+        "value": "DIF:-2.30"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:30.82"
+        "value": "5MA:30.34"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:33.41"
+        "value": "20MA:33.03"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:33.4/38.8"
+        "value": "20MA/60MA:33.0/38.6"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

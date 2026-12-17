@@ -1,7 +1,7 @@
 {
   "symbol": "8096",
   "name": "擎亞",
-  "updated_at": "2026-12-17 01:47（行情日 2026-12-15）",
+  "updated_at": "2026-12-18 02:08（行情日 2026-12-16）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-14.07%"
+        "value": "-2.08%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:8.2 / D:18.6"
+        "value": "K:13.6 / D:16.9"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:40.1"
+        "value": "RSI14:36.6"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-5.61"
+        "value": "DIF:-5.62"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:51.25"
+        "value": "5MA:50.26"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:57.38"
+        "value": "20MA:56.60"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:57.4/73.4"
+        "value": "20MA/60MA:56.6/72.8"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

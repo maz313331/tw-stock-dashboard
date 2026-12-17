@@ -1,7 +1,7 @@
 {
   "symbol": "3711",
   "name": "日月光",
-  "updated_at": "2026-12-17 01:47（行情日 2026-12-15）",
+  "updated_at": "2026-12-18 02:08（行情日 2026-12-16）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-9.98%"
+        "value": "+0.41%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:14.7 / D:27.8"
+        "value": "K:18.6 / D:24.7"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:49.0"
+        "value": "RSI14:46.2"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-22.21"
+        "value": "DIF:-23.10"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:507.90"
+        "value": "5MA:500.90"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:525.92"
+        "value": "20MA:523.12"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:525.9/616.0"
+        "value": "20MA/60MA:523.1/613.9"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

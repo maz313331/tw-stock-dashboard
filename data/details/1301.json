@@ -1,7 +1,7 @@
 {
   "symbol": "1301",
   "name": "台塑",
-  "updated_at": "2026-12-17 01:47（行情日 2026-12-15）",
+  "updated_at": "2026-12-18 02:08（行情日 2026-12-16）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-9.38%"
+        "value": "-3.21%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:12.9 / D:24.4"
+        "value": "K:17.8 / D:22.2"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:43.7"
+        "value": "RSI14:33.5"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-2.80"
+        "value": "DIF:-2.95"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:57.04"
+        "value": "5MA:56.02"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:59.64"
+        "value": "20MA:59.13"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:59.6/67.5"
+        "value": "20MA/60MA:59.1/67.3"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

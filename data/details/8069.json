@@ -1,17 +1,17 @@
 {
   "symbol": "8069",
   "name": "元太",
-  "updated_at": "2026-12-17 01:47（行情日 2026-12-15）",
+  "updated_at": "2026-12-18 02:08（行情日 2026-12-16）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
-  "total_score": 12,
+  "total_score": 11,
   "max_score": 30,
   "badge": "中性觀望",
   "trading_note": "資料齊全，請結合進場位置、量價結構、大盤環境與停損紀律綜合判斷。",
   "scores": {
     "fundamental": 9,
-    "technical": 3,
+    "technical": 2,
     "chip": 0
   },
   "metrics_6": {
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-4.00%"
+        "value": "-2.99%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:66.7 / D:64.4"
+        "value": "K:61.5 / D:63.4"
       },
       {
         "label": "RSI 多頭趨勢",
-        "passed": true,
-        "value": "RSI14:59.5"
+        "passed": false,
+        "value": "RSI14:52.7"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-1.84"
+        "value": "DIF:-1.79"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:134.80"
+        "value": "5MA:133.80"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:128.47"
+        "value": "20MA:127.95"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:128.5/140.9"
+        "value": "20MA/60MA:128.0/140.7"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

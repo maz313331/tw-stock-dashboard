@@ -1,7 +1,7 @@
 {
   "symbol": "8046",
   "name": "南電",
-  "updated_at": "2026-12-17 01:47（行情日 2026-12-15）",
+  "updated_at": "2026-12-18 02:08（行情日 2026-12-16）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-21.25%"
+        "value": "-9.04%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:7.6 / D:16.5"
+        "value": "K:11.0 / D:14.6"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:34.3"
+        "value": "RSI14:28.6"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-116.00"
+        "value": "DIF:-117.71"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:563.10"
+        "value": "5MA:533.90"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:679.02"
+        "value": "20MA:665.42"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:679.0/1037.4"
+        "value": "20MA/60MA:665.4/1028.1"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

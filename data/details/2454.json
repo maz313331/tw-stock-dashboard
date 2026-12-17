@@ -1,7 +1,7 @@
 {
   "symbol": "2454",
   "name": "聯發科",
-  "updated_at": "2026-12-17 01:47（行情日 2026-12-15）",
+  "updated_at": "2026-12-18 02:08（行情日 2026-12-16）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-11.59%"
+        "value": "+0.72%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:9.3 / D:19.8"
+        "value": "K:17.4 / D:19.0"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:42.7"
+        "value": "RSI14:45.3"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-118.17"
+        "value": "DIF:-120.87"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:3538.00"
+        "value": "5MA:3519.00"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:3744.50"
+        "value": "20MA:3723.00"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:3744.5/4136.7"
+        "value": "20MA/60MA:3723.0/4120.2"
       },
       {
         "label": "均線多頭排列 (5>10>20)",
