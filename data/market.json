@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-17 05:27（行情日 2026-12-15）",
+  "updated_at": "2026-12-17 13:59（行情日 2026-12-17）",
   "regime": {
     "signal": "保守防禦",
     "suggested_exposure": "30% ~ 45%",
     "summary": "大盤跌破關鍵均線或波動放大，宜降低持股水位、重防守與嚴設停損。"
   },
   "tw_index": {
-    "close": 36102.06,
-    "change_pct": -2.5,
-    "ma_status": "均線下方震盪"
+    "close": 38267.23,
+    "change_pct": 3.8,
+    "ma_status": "站上 5MA"
   },
   "otc_index": {
     "close": 274.35,
@@ -69,16 +69,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-06-23",
-      "close": 47100.65,
-      "institutional_net": 0.0
-    },
-    {
-      "date": "2026-06-24",
-      "close": 46043.6,
-      "institutional_net": 0.0
-    },
     {
       "date": "2026-06-25",
       "close": 46255.26,
@@ -667,6 +657,16 @@
     {
       "date": "2026-12-15",
       "close": 36102.06,
+      "institutional_net": 0.0
+    },
+    {
+      "date": "2026-12-16",
+      "close": 36866.52,
+      "institutional_net": 0.0
+    },
+    {
+      "date": "2026-12-17",
+      "close": 38267.23,
       "institutional_net": 0.0
     }
   ]
