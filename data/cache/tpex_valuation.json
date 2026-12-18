@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T13:59:28",
-  "count": 896,
+  "updated_at": "2026-12-18T13:39:46",
+  "count": 899,
   "data": {
     "1240": {
       "pe": 11.3,
@@ -13,63 +13,63 @@
       "dividend_yield": 1.65
     },
     "1264": {
-      "pe": 11.34,
+      "pe": 11.36,
       "pb": 2.44,
-      "dividend_yield": 6.0
+      "dividend_yield": 5.99
     },
     "1268": {
-      "pe": 12.41,
-      "pb": 2.83,
-      "dividend_yield": 4.73
+      "pe": 12.48,
+      "pb": 2.85,
+      "dividend_yield": 4.71
     },
     "1294": {
-      "pe": 13.04,
+      "pe": 13.03,
       "pb": 2.16,
-      "dividend_yield": 10.01
+      "dividend_yield": 10.02
     },
     "1295": {
-      "pe": 11.49,
+      "pe": 11.46,
       "pb": 1.0,
-      "dividend_yield": 7.61
+      "dividend_yield": 7.63
     },
     "1336": {
-      "pe": 15.11,
-      "pb": 0.56,
-      "dividend_yield": 1.85
+      "pe": 15.22,
+      "pb": 0.57,
+      "dividend_yield": 1.84
     },
     "1565": {
-      "pe": 11.53,
-      "pb": 0.62,
-      "dividend_yield": 7.27
+      "pe": 11.42,
+      "pb": 0.61,
+      "dividend_yield": 7.34
     },
     "1569": {
       "pe": null,
-      "pb": 3.2,
+      "pb": 3.28,
       "dividend_yield": 0.0
     },
     "1570": {
-      "pe": 55.28,
-      "pb": 1.47,
-      "dividend_yield": 3.35
+      "pe": 54.63,
+      "pb": 1.45,
+      "dividend_yield": 3.39
     },
     "1580": {
-      "pe": 8.61,
-      "pb": 1.41,
-      "dividend_yield": 9.06
+      "pe": 8.75,
+      "pb": 1.43,
+      "dividend_yield": 8.92
     },
     "1584": {
-      "pe": 29.08,
+      "pe": 29.0,
       "pb": 0.83,
       "dividend_yield": 1.48
     },
     "1586": {
-      "pe": 41.75,
-      "pb": 0.86,
+      "pe": 41.5,
+      "pb": 0.85,
       "dividend_yield": 0.0
     },
     "1591": {
       "pe": null,
-      "pb": 4.34,
+      "pb": 4.48,
       "dividend_yield": 0.0
     },
     "1593": {
@@ -79,43 +79,43 @@
     },
     "1595": {
       "pe": null,
-      "pb": 1.14,
-      "dividend_yield": 0.83
+      "pb": 1.11,
+      "dividend_yield": 0.86
     },
     "1599": {
-      "pe": 48.44,
-      "pb": 0.83,
-      "dividend_yield": 2.29
+      "pe": 46.56,
+      "pb": 0.8,
+      "dividend_yield": 2.39
     },
     "1742": {
       "pe": null,
-      "pb": 1.34,
+      "pb": 1.38,
       "dividend_yield": 0.0
     },
     "1777": {
-      "pe": 8.73,
-      "pb": 1.2,
-      "dividend_yield": 5.54
+      "pe": 8.84,
+      "pb": 1.21,
+      "dividend_yield": 5.47
     },
     "1780": {
-      "pe": 17.25,
+      "pe": 17.32,
       "pb": 1.71,
-      "dividend_yield": 5.1
+      "dividend_yield": 5.08
     },
     "1781": {
       "pe": null,
-      "pb": 1.23,
+      "pb": 1.21,
       "dividend_yield": 0.0
     },
     "1784": {
-      "pe": 39.38,
-      "pb": 1.79,
-      "dividend_yield": 1.98
+      "pe": 40.8,
+      "pb": 1.85,
+      "dividend_yield": 1.91
     },
     "1785": {
-      "pe": 9.87,
-      "pb": 2.7,
-      "dividend_yield": 2.47
+      "pe": 9.83,
+      "pb": 2.69,
+      "dividend_yield": 2.48
     },
     "1788": {
       "pe": 13.91,
@@ -123,24 +123,24 @@
       "dividend_yield": 5.67
     },
     "1796": {
-      "pe": 125.0,
-      "pb": 1.2,
-      "dividend_yield": 3.11
+      "pe": 124.44,
+      "pb": 1.19,
+      "dividend_yield": 3.13
     },
     "1799": {
       "pe": null,
-      "pb": 1.4,
+      "pb": 1.36,
       "dividend_yield": 0.0
     },
     "1813": {
-      "pe": 166.67,
-      "pb": 0.67,
+      "pe": 163.33,
+      "pb": 0.66,
       "dividend_yield": 0.0
     },
     "1815": {
-      "pe": 25.98,
-      "pb": 4.5,
-      "dividend_yield": 0.94
+      "pe": 24.39,
+      "pb": 4.22,
+      "dividend_yield": 1.0
     },
     "2035": {
       "pe": null,
@@ -148,33 +148,33 @@
       "dividend_yield": 0.0
     },
     "2061": {
-      "pe": 36.02,
-      "pb": 3.43,
+      "pe": 35.04,
+      "pb": 3.34,
       "dividend_yield": 0.0
     },
     "2063": {
-      "pe": 12.48,
-      "pb": 0.98,
-      "dividend_yield": 7.37
+      "pe": 12.61,
+      "pb": 0.99,
+      "dividend_yield": 7.3
     },
     "2064": {
-      "pe": 30.61,
-      "pb": 0.75,
+      "pe": 29.97,
+      "pb": 0.73,
       "dividend_yield": 0.0
     },
     "2065": {
-      "pe": 8.87,
-      "pb": 1.11,
-      "dividend_yield": 4.64
+      "pe": 8.98,
+      "pb": 1.12,
+      "dividend_yield": 4.59
     },
     "2066": {
-      "pe": 12.26,
-      "pb": 0.83,
-      "dividend_yield": 5.25
+      "pe": 12.56,
+      "pb": 0.85,
+      "dividend_yield": 5.13
     },
     "2067": {
       "pe": null,
-      "pb": 1.47,
+      "pb": 1.36,
       "dividend_yield": 0.0
     },
     "2070": {
@@ -188,14 +188,14 @@
       "dividend_yield": 1.19
     },
     "2221": {
-      "pe": 30.51,
-      "pb": 4.84,
-      "dividend_yield": 1.09
+      "pe": 28.29,
+      "pb": 4.49,
+      "dividend_yield": 1.18
     },
     "2230": {
       "pe": null,
-      "pb": 0.94,
-      "dividend_yield": 4.17
+      "pb": 0.96,
+      "dividend_yield": 4.07
     },
     "2235": {
       "pe": 30.34,
@@ -203,14 +203,14 @@
       "dividend_yield": 4.85
     },
     "2249": {
-      "pe": 5.83,
-      "pb": 1.09,
-      "dividend_yield": 3.42
+      "pe": 5.88,
+      "pb": 1.1,
+      "dividend_yield": 3.39
     },
     "2596": {
-      "pe": 6.71,
-      "pb": 1.3,
-      "dividend_yield": 4.97
+      "pe": 6.88,
+      "pb": 1.33,
+      "dividend_yield": 4.85
     },
     "2640": {
       "pe": 13.08,
@@ -218,23 +218,23 @@
       "dividend_yield": 5.95
     },
     "2641": {
-      "pe": 6.95,
-      "pb": 0.57,
-      "dividend_yield": 3.38
+      "pe": 7.02,
+      "pb": 0.58,
+      "dividend_yield": 3.34
     },
     "2643": {
-      "pe": 8.51,
-      "pb": 1.13,
-      "dividend_yield": 6.69
+      "pe": 8.46,
+      "pb": 1.12,
+      "dividend_yield": 6.73
     },
     "2718": {
-      "pe": 7.02,
-      "pb": 0.45,
-      "dividend_yield": 17.52
+      "pe": 7.19,
+      "pb": 0.46,
+      "dividend_yield": 17.11
     },
     "2719": {
-      "pe": 17.1,
-      "pb": 1.67,
+      "pe": 17.01,
+      "pb": 1.66,
       "dividend_yield": 0.0
     },
     "2724": {
@@ -248,18 +248,18 @@
       "dividend_yield": 0.0
     },
     "2729": {
-      "pe": 29.07,
-      "pb": 2.33,
-      "dividend_yield": 5.7
+      "pe": 27.51,
+      "pb": 2.2,
+      "dividend_yield": 6.03
     },
     "2732": {
-      "pe": 18.17,
-      "pb": 1.57,
-      "dividend_yield": 5.79
+      "pe": 18.26,
+      "pb": 1.58,
+      "dividend_yield": 5.76
     },
     "2734": {
       "pe": null,
-      "pb": 1.1,
+      "pb": 1.11,
       "dividend_yield": 0.0
     },
     "2736": {
@@ -269,52 +269,52 @@
     },
     "2740": {
       "pe": null,
-      "pb": 4.13,
+      "pb": 4.2,
       "dividend_yield": 0.0
     },
     "2743": {
-      "pe": 12.29,
-      "pb": 1.54,
-      "dividend_yield": 8.16
+      "pe": 12.45,
+      "pb": 1.56,
+      "dividend_yield": 8.06
     },
     "2745": {
-      "pe": 8.15,
-      "pb": 2.61,
-      "dividend_yield": 9.65
+      "pe": 8.45,
+      "pb": 2.7,
+      "dividend_yield": 9.32
     },
     "2751": {
-      "pe": 10.45,
-      "pb": 2.49,
-      "dividend_yield": 7.52
+      "pe": 10.57,
+      "pb": 2.52,
+      "dividend_yield": 7.43
     },
     "2752": {
-      "pe": 10.62,
-      "pb": 3.38,
-      "dividend_yield": 7.92
+      "pe": 10.65,
+      "pb": 3.39,
+      "dividend_yield": 7.89
     },
     "2754": {
-      "pe": 12.19,
-      "pb": 1.25,
-      "dividend_yield": 2.0
+      "pe": 11.73,
+      "pb": 1.21,
+      "dividend_yield": 2.07
     },
     "2755": {
-      "pe": 14.05,
-      "pb": 3.15,
-      "dividend_yield": 7.38
+      "pe": 13.89,
+      "pb": 3.11,
+      "dividend_yield": 7.46
     },
     "2756": {
-      "pe": 16.83,
-      "pb": 2.69,
+      "pe": 16.86,
+      "pb": 2.7,
       "dividend_yield": 5.31
     },
     "2916": {
-      "pe": 9.11,
-      "pb": 1.43,
-      "dividend_yield": 10.51
+      "pe": 9.1,
+      "pb": 1.42,
+      "dividend_yield": 10.53
     },
     "2924": {
       "pe": null,
-      "pb": 1.94,
+      "pb": 1.96,
       "dividend_yield": 0.0
     },
     "2926": {
@@ -333,19 +333,19 @@
       "dividend_yield": 4.1
     },
     "2941": {
-      "pe": 15.24,
+      "pe": 15.14,
       "pb": 0.99,
-      "dividend_yield": 10.32
+      "dividend_yield": 10.39
     },
     "2947": {
-      "pe": 17.21,
-      "pb": 1.67,
-      "dividend_yield": 1.72
+      "pe": 16.38,
+      "pb": 1.59,
+      "dividend_yield": 1.81
     },
     "2948": {
-      "pe": 16.12,
-      "pb": 1.08,
-      "dividend_yield": 6.4
+      "pe": 15.53,
+      "pb": 1.04,
+      "dividend_yield": 6.65
     },
     "2949": {
       "pe": 12.83,
@@ -354,23 +354,23 @@
     },
     "3064": {
       "pe": null,
-      "pb": 3.56,
+      "pb": 3.52,
       "dividend_yield": 0.0
     },
     "3066": {
-      "pe": 2.93,
+      "pe": 2.92,
       "pb": 0.86,
       "dividend_yield": 0.0
     },
     "3067": {
-      "pe": 105.0,
-      "pb": 1.35,
+      "pe": 95.0,
+      "pb": 1.22,
       "dividend_yield": 0.0
     },
     "3071": {
-      "pe": 14.07,
+      "pe": 14.15,
       "pb": 1.16,
-      "dividend_yield": 4.62
+      "dividend_yield": 4.6
     },
     "3073": {
       "pe": null,
@@ -378,37 +378,37 @@
       "dividend_yield": 0.0
     },
     "3078": {
-      "pe": 14.05,
-      "pb": 1.12,
-      "dividend_yield": 11.71
+      "pe": 13.85,
+      "pb": 1.1,
+      "dividend_yield": 11.89
     },
     "3081": {
-      "pe": 99.49,
-      "pb": 26.93,
-      "dividend_yield": 0.26
+      "pe": 95.34,
+      "pb": 25.81,
+      "dividend_yield": 0.27
     },
     "3083": {
-      "pe": 26.69,
-      "pb": 1.28,
-      "dividend_yield": 1.74
+      "pe": 27.11,
+      "pb": 1.3,
+      "dividend_yield": 1.71
     },
     "3085": {
       "pe": null,
-      "pb": 2.11,
+      "pb": 1.99,
       "dividend_yield": 0.0
     },
     "3086": {
       "pe": null,
-      "pb": 17.42,
+      "pb": 16.49,
       "dividend_yield": 0.0
     },
     "3088": {
-      "pe": 12.83,
-      "pb": 2.04,
-      "dividend_yield": 2.7
+      "pe": 13.89,
+      "pb": 2.21,
+      "dividend_yield": 2.49
     },
     "3093": {
-      "pe": 28.64,
+      "pe": 28.6,
       "pb": 3.26,
       "dividend_yield": 3.32
     },
@@ -418,119 +418,119 @@
       "dividend_yield": 0.0
     },
     "3105": {
-      "pe": 55.5,
-      "pb": 5.47,
+      "pe": 55.6,
+      "pb": 5.48,
       "dividend_yield": 0.34
     },
     "3114": {
-      "pe": 13.27,
-      "pb": 1.13,
-      "dividend_yield": 5.0
+      "pe": 13.03,
+      "pb": 1.11,
+      "dividend_yield": 5.09
     },
     "3115": {
       "pe": null,
-      "pb": 0.86,
+      "pb": 0.85,
       "dividend_yield": 0.0
     },
     "3118": {
-      "pe": 14.5,
-      "pb": 1.69,
-      "dividend_yield": 7.63
+      "pe": 14.57,
+      "pb": 1.7,
+      "dividend_yield": 7.59
     },
     "3122": {
       "pe": null,
-      "pb": 2.21,
+      "pb": 2.25,
       "dividend_yield": 0.0
     },
     "3128": {
-      "pe": 19.6,
-      "pb": 0.95,
-      "dividend_yield": 6.8
+      "pe": 20.07,
+      "pb": 0.97,
+      "dividend_yield": 6.64
     },
     "3131": {
-      "pe": 20.95,
-      "pb": 7.94,
-      "dividend_yield": 3.78
+      "pe": 19.84,
+      "pb": 7.51,
+      "dividend_yield": 3.99
     },
     "3141": {
-      "pe": 12.26,
-      "pb": 1.43,
+      "pe": 12.34,
+      "pb": 1.44,
       "dividend_yield": 0.6
     },
     "3147": {
-      "pe": 18.15,
-      "pb": 7.15,
-      "dividend_yield": 1.8
+      "pe": 19.96,
+      "pb": 7.86,
+      "dividend_yield": 1.64
     },
     "3152": {
-      "pe": 18.39,
-      "pb": 1.92,
-      "dividend_yield": 3.84
+      "pe": 18.14,
+      "pb": 1.89,
+      "dividend_yield": 3.9
     },
     "3158": {
-      "pe": 10.9,
-      "pb": 2.65,
-      "dividend_yield": 7.29
+      "pe": 10.94,
+      "pb": 2.66,
+      "dividend_yield": 7.26
     },
     "3162": {
-      "pe": 73.42,
-      "pb": 1.98,
-      "dividend_yield": 1.61
+      "pe": 72.33,
+      "pb": 1.95,
+      "dividend_yield": 1.64
     },
     "3163": {
-      "pe": 47.7,
-      "pb": 9.75,
-      "dividend_yield": 0.99
+      "pe": 46.62,
+      "pb": 9.53,
+      "dividend_yield": 1.01
     },
     "3169": {
-      "pe": 23.95,
-      "pb": 3.22,
-      "dividend_yield": 3.43
+      "pe": 24.64,
+      "pb": 3.31,
+      "dividend_yield": 3.33
     },
     "3171": {
-      "pe": 9.17,
-      "pb": 2.67,
-      "dividend_yield": 8.76
+      "pe": 9.43,
+      "pb": 2.74,
+      "dividend_yield": 8.51
     },
     "3176": {
       "pe": null,
-      "pb": 3.09,
+      "pb": 3.18,
       "dividend_yield": 0.0
     },
     "3178": {
-      "pe": 61.65,
-      "pb": 2.17,
+      "pe": 63.4,
+      "pb": 2.24,
       "dividend_yield": 0.0
     },
     "3188": {
-      "pe": 4.04,
-      "pb": 1.17,
-      "dividend_yield": 14.66
+      "pe": 4.12,
+      "pb": 1.19,
+      "dividend_yield": 14.36
     },
     "3191": {
       "pe": null,
-      "pb": 2.72,
+      "pb": 2.71,
       "dividend_yield": 0.0
     },
     "3205": {
       "pe": null,
-      "pb": 2.8,
+      "pb": 2.83,
       "dividend_yield": 0.0
     },
     "3206": {
-      "pe": 13.25,
-      "pb": 1.02,
-      "dividend_yield": 5.42
+      "pe": 13.4,
+      "pb": 1.03,
+      "dividend_yield": 5.36
     },
     "3207": {
       "pe": null,
-      "pb": 1.4,
+      "pb": 1.42,
       "dividend_yield": 0.0
     },
     "3211": {
-      "pe": 20.75,
-      "pb": 2.78,
-      "dividend_yield": 6.8
+      "pe": 20.07,
+      "pb": 2.69,
+      "dividend_yield": 7.03
     },
     "3213": {
       "pe": 9.85,
@@ -538,64 +538,64 @@
       "dividend_yield": 6.54
     },
     "3217": {
-      "pe": 8.7,
-      "pb": 1.78,
-      "dividend_yield": 10.22
+      "pe": 8.73,
+      "pb": 1.79,
+      "dividend_yield": 10.19
     },
     "3218": {
-      "pe": 10.02,
-      "pb": 2.56,
-      "dividend_yield": 6.1
+      "pe": 10.26,
+      "pb": 2.62,
+      "dividend_yield": 5.96
     },
     "3219": {
-      "pe": 15.51,
-      "pb": 2.94,
-      "dividend_yield": 1.86
+      "pe": 15.4,
+      "pb": 2.92,
+      "dividend_yield": 1.87
     },
     "3221": {
-      "pe": 29.96,
-      "pb": 1.88,
-      "dividend_yield": 0.71
+      "pe": 29.43,
+      "pb": 1.84,
+      "dividend_yield": 0.72
     },
     "3224": {
       "pe": null,
-      "pb": 1.79,
+      "pb": 1.82,
       "dividend_yield": 0.0
     },
     "3226": {
       "pe": null,
-      "pb": 1.7,
+      "pb": 1.74,
       "dividend_yield": 0.0
     },
     "3227": {
-      "pe": 15.12,
-      "pb": 1.84,
-      "dividend_yield": 5.28
+      "pe": 15.24,
+      "pb": 1.86,
+      "dividend_yield": 5.24
     },
     "3228": {
       "pe": null,
-      "pb": 11.6,
+      "pb": 12.04,
       "dividend_yield": 0.0
     },
     "3230": {
       "pe": null,
-      "pb": 1.72,
+      "pb": 1.77,
       "dividend_yield": 0.0
     },
     "3232": {
-      "pe": 30.55,
+      "pe": 30.45,
       "pb": 1.12,
-      "dividend_yield": 2.98
+      "dividend_yield": 2.99
     },
     "3234": {
       "pe": null,
-      "pb": 6.68,
+      "pb": 6.66,
       "dividend_yield": 0.0
     },
     "3236": {
-      "pe": 48.56,
-      "pb": 2.05,
-      "dividend_yield": 1.41
+      "pe": 47.4,
+      "pb": 2.0,
+      "dividend_yield": 1.45
     },
     "3252": {
       "pe": null,
@@ -604,112 +604,112 @@
     },
     "3259": {
       "pe": null,
-      "pb": 2.13,
+      "pb": 2.34,
       "dividend_yield": 0.0
     },
     "3260": {
-      "pe": 2.87,
-      "pb": 2.12,
-      "dividend_yield": 5.43
+      "pe": 2.92,
+      "pb": 2.16,
+      "dividend_yield": 5.35
     },
     "3264": {
-      "pe": 17.09,
-      "pb": 3.09,
-      "dividend_yield": 2.74
+      "pe": 16.43,
+      "pb": 2.97,
+      "dividend_yield": 2.85
     },
     "3265": {
-      "pe": 15.89,
-      "pb": 2.35,
-      "dividend_yield": 3.64
+      "pe": 15.68,
+      "pb": 2.32,
+      "dividend_yield": 3.69
     },
     "3268": {
       "pe": null,
-      "pb": 1.38,
+      "pb": 1.42,
       "dividend_yield": 0.0
     },
     "3272": {
       "pe": null,
-      "pb": 0.67,
+      "pb": 0.7,
       "dividend_yield": 0.0
     },
     "3276": {
-      "pe": 35.0,
-      "pb": 0.88,
-      "dividend_yield": 0.54
+      "pe": 34.38,
+      "pb": 0.86,
+      "dividend_yield": 0.55
     },
     "3284": {
-      "pe": 7.35,
-      "pb": 0.96,
-      "dividend_yield": 3.6
+      "pe": 7.8,
+      "pb": 1.02,
+      "dividend_yield": 3.39
     },
     "3285": {
-      "pe": 28.47,
-      "pb": 3.52,
-      "dividend_yield": 0.93
+      "pe": 27.14,
+      "pb": 3.36,
+      "dividend_yield": 0.97
     },
     "3287": {
-      "pe": 4.98,
-      "pb": 2.16,
-      "dividend_yield": 3.6
+      "pe": 4.95,
+      "pb": 2.15,
+      "dividend_yield": 3.62
     },
     "3288": {
       "pe": null,
-      "pb": 2.86,
+      "pb": 2.82,
       "dividend_yield": 0.0
     },
     "3289": {
-      "pe": 21.28,
-      "pb": 1.87,
-      "dividend_yield": 4.39
+      "pe": 21.49,
+      "pb": 1.89,
+      "dividend_yield": 4.35
     },
     "3290": {
-      "pe": 7.28,
+      "pe": 7.26,
       "pb": 1.49,
-      "dividend_yield": 3.45
+      "dividend_yield": 3.46
     },
     "3293": {
-      "pe": 17.87,
-      "pb": 12.37,
-      "dividend_yield": 4.4
+      "pe": 17.82,
+      "pb": 12.34,
+      "dividend_yield": 4.41
     },
     "3294": {
       "pe": null,
-      "pb": 1.3,
+      "pb": 1.34,
       "dividend_yield": 0.0
     },
     "3297": {
-      "pe": 31.04,
-      "pb": 1.74,
+      "pe": 30.1,
+      "pb": 1.69,
       "dividend_yield": 0.0
     },
     "3303": {
-      "pe": 10.06,
+      "pe": 10.05,
       "pb": 1.84,
       "dividend_yield": 6.09
     },
     "3306": {
-      "pe": 11.42,
-      "pb": 0.49,
-      "dividend_yield": 4.42
+      "pe": 11.6,
+      "pb": 0.5,
+      "dividend_yield": 4.35
     },
     "3310": {
-      "pe": 18.09,
-      "pb": 2.63,
-      "dividend_yield": 5.15
+      "pe": 18.48,
+      "pb": 2.69,
+      "dividend_yield": 5.04
     },
     "3313": {
       "pe": null,
-      "pb": 0.79,
+      "pb": 0.84,
       "dividend_yield": 0.0
     },
     "3317": {
-      "pe": 21.58,
-      "pb": 1.09,
-      "dividend_yield": 1.24
+      "pe": 21.28,
+      "pb": 1.07,
+      "dividend_yield": 1.26
     },
     "3322": {
       "pe": null,
-      "pb": 0.67,
+      "pb": 0.71,
       "dividend_yield": 0.0
     },
     "3323": {
@@ -718,119 +718,119 @@
       "dividend_yield": 0.0
     },
     "3324": {
-      "pe": 19.39,
-      "pb": 5.4,
-      "dividend_yield": 1.38
+      "pe": 19.91,
+      "pb": 5.55,
+      "dividend_yield": 1.34
     },
     "3325": {
       "pe": null,
-      "pb": 1.22,
+      "pb": 1.24,
       "dividend_yield": 0.0
     },
     "3332": {
-      "pe": 13.07,
-      "pb": 1.58,
-      "dividend_yield": 3.05
+      "pe": 12.95,
+      "pb": 1.57,
+      "dividend_yield": 3.08
     },
     "3339": {
       "pe": null,
-      "pb": 2.56,
+      "pb": 2.5,
       "dividend_yield": 0.0
     },
     "3349": {
       "pe": null,
-      "pb": 2.95,
+      "pb": 2.96,
       "dividend_yield": 0.0
     },
     "3354": {
       "pe": null,
-      "pb": 2.28,
+      "pb": 2.2,
       "dividend_yield": 0.0
     },
     "3357": {
-      "pe": 12.31,
+      "pe": 12.27,
       "pb": 1.53,
-      "dividend_yield": 3.22
+      "dividend_yield": 3.23
     },
     "3360": {
       "pe": null,
-      "pb": 1.01,
+      "pb": 1.03,
       "dividend_yield": 0.0
     },
     "3362": {
       "pe": null,
-      "pb": 3.58,
+      "pb": 3.53,
       "dividend_yield": 0.0
     },
     "3363": {
       "pe": null,
-      "pb": 4.75,
+      "pb": 4.69,
       "dividend_yield": 0.0
     },
     "3372": {
       "pe": null,
-      "pb": 1.06,
+      "pb": 1.07,
       "dividend_yield": 0.0
     },
     "3373": {
       "pe": null,
-      "pb": 0.97,
-      "dividend_yield": 6.9
+      "pb": 0.96,
+      "dividend_yield": 6.94
     },
     "3374": {
-      "pe": 39.74,
-      "pb": 7.23,
-      "dividend_yield": 0.9
+      "pe": 38.82,
+      "pb": 7.06,
+      "dividend_yield": 0.92
     },
     "3379": {
-      "pe": 45.28,
-      "pb": 1.88,
-      "dividend_yield": 3.73
+      "pe": 47.61,
+      "pb": 1.98,
+      "dividend_yield": 3.55
     },
     "3388": {
-      "pe": 12.78,
+      "pe": 12.82,
       "pb": 1.04,
-      "dividend_yield": 4.94
+      "dividend_yield": 4.93
     },
     "3390": {
-      "pe": 42.76,
-      "pb": 0.87,
-      "dividend_yield": 1.23
+      "pe": 42.37,
+      "pb": 0.86,
+      "dividend_yield": 1.24
     },
     "3402": {
-      "pe": 13.43,
-      "pb": 3.35,
-      "dividend_yield": 5.61
+      "pe": 13.55,
+      "pb": 3.38,
+      "dividend_yield": 5.56
     },
     "3430": {
-      "pe": 14.21,
-      "pb": 2.0,
-      "dividend_yield": 2.18
+      "pe": 14.32,
+      "pb": 2.02,
+      "dividend_yield": 2.17
     },
     "3434": {
-      "pe": 49.72,
-      "pb": 1.99,
-      "dividend_yield": 4.55
+      "pe": 50.19,
+      "pb": 2.01,
+      "dividend_yield": 4.51
     },
     "3438": {
-      "pe": 34.47,
+      "pe": 34.2,
       "pb": 0.84,
-      "dividend_yield": 3.3
+      "dividend_yield": 3.32
     },
     "3441": {
-      "pe": 70.89,
-      "pb": 7.44,
-      "dividend_yield": 0.53
+      "pe": 64.0,
+      "pb": 6.72,
+      "dividend_yield": 0.59
     },
     "3444": {
-      "pe": 26.5,
-      "pb": 2.56,
-      "dividend_yield": 2.87
+      "pe": 25.11,
+      "pb": 2.43,
+      "dividend_yield": 3.03
     },
     "3455": {
-      "pe": 59.83,
-      "pb": 3.36,
-      "dividend_yield": 2.5
+      "pe": 58.55,
+      "pb": 3.29,
+      "dividend_yield": 2.55
     },
     "3465": {
       "pe": null,
@@ -839,23 +839,23 @@
     },
     "3466": {
       "pe": null,
-      "pb": 1.44,
+      "pb": 1.43,
       "dividend_yield": 0.0
     },
     "3467": {
-      "pe": 31.02,
-      "pb": 2.37,
-      "dividend_yield": 1.06
+      "pe": 34.08,
+      "pb": 2.6,
+      "dividend_yield": 0.97
     },
     "3479": {
-      "pe": 14.06,
-      "pb": 2.25,
-      "dividend_yield": 4.22
+      "pe": 14.44,
+      "pb": 2.31,
+      "dividend_yield": 4.11
     },
     "3483": {
-      "pe": 50.77,
-      "pb": 0.99,
-      "dividend_yield": 6.09
+      "pe": 52.06,
+      "pb": 1.01,
+      "dividend_yield": 5.94
     },
     "3484": {
       "pe": 12.47,
@@ -863,68 +863,68 @@
       "dividend_yield": 6.55
     },
     "3485": {
-      "pe": 28.12,
-      "pb": 2.63,
-      "dividend_yield": 2.66
+      "pe": 27.54,
+      "pb": 2.57,
+      "dividend_yield": 2.72
     },
     "3489": {
-      "pe": 276.25,
-      "pb": 2.13,
-      "dividend_yield": 13.57
+      "pe": 280.63,
+      "pb": 2.16,
+      "dividend_yield": 13.36
     },
     "3490": {
-      "pe": 6.61,
-      "pb": 1.08,
-      "dividend_yield": 1.69
+      "pe": 6.5,
+      "pb": 1.06,
+      "dividend_yield": 1.72
     },
     "3491": {
-      "pe": 104.15,
-      "pb": 22.81,
-      "dividend_yield": 0.44
+      "pe": 109.85,
+      "pb": 24.06,
+      "dividend_yield": 0.41
     },
     "3492": {
-      "pe": 21.33,
-      "pb": 0.88,
-      "dividend_yield": 6.88
+      "pe": 21.13,
+      "pb": 0.87,
+      "dividend_yield": 6.94
     },
     "3498": {
-      "pe": 21.6,
-      "pb": 3.56,
+      "pe": 21.74,
+      "pb": 3.58,
       "dividend_yield": 0.0
     },
     "3499": {
       "pe": null,
-      "pb": 1.28,
+      "pb": 1.29,
       "dividend_yield": 0.0
     },
     "3508": {
       "pe": null,
-      "pb": 3.47,
+      "pb": 3.4,
       "dividend_yield": 0.0
     },
     "3511": {
       "pe": null,
-      "pb": 0.9,
+      "pb": 0.88,
       "dividend_yield": 0.0
     },
     "3512": {
-      "pe": 8.86,
-      "pb": 0.75,
-      "dividend_yield": 10.75
+      "pe": 9.15,
+      "pb": 0.78,
+      "dividend_yield": 10.4
     },
     "3516": {
-      "pe": 37.4,
-      "pb": 0.71,
-      "dividend_yield": 1.07
+      "pe": 37.7,
+      "pb": 0.72,
+      "dividend_yield": 1.06
     },
     "3520": {
-      "pe": 216.43,
-      "pb": 1.22,
+      "pe": 212.86,
+      "pb": 1.2,
       "dividend_yield": 0.0
     },
     "3521": {
-      "pe": 7.03,
-      "pb": 0.86,
+      "pe": 7.36,
+      "pb": 0.9,
       "dividend_yield": 0.0
     },
     "3522": {
@@ -938,34 +938,34 @@
       "dividend_yield": 0.0
     },
     "3526": {
-      "pe": 11.23,
-      "pb": 3.01,
-      "dividend_yield": 8.16
+      "pe": 11.01,
+      "pb": 2.96,
+      "dividend_yield": 8.32
     },
     "3527": {
       "pe": null,
-      "pb": 0.68,
-      "dividend_yield": 2.79
+      "pb": 0.66,
+      "dividend_yield": 2.87
     },
     "3529": {
-      "pe": 100.82,
-      "pb": 58.08,
-      "dividend_yield": 0.64
+      "pe": 108.98,
+      "pb": 62.78,
+      "dividend_yield": 0.59
     },
     "3531": {
-      "pe": 26.31,
+      "pe": 26.23,
       "pb": 0.53,
-      "dividend_yield": 3.12
+      "dividend_yield": 3.13
     },
     "3537": {
-      "pe": 9.32,
-      "pb": 1.84,
-      "dividend_yield": 4.46
+      "pe": 9.39,
+      "pb": 1.85,
+      "dividend_yield": 4.43
     },
     "3540": {
-      "pe": 52.63,
-      "pb": 0.81,
-      "dividend_yield": 1.29
+      "pe": 52.89,
+      "pb": 0.82,
+      "dividend_yield": 1.28
     },
     "3541": {
       "pe": 68.62,
@@ -973,24 +973,24 @@
       "dividend_yield": 0.0
     },
     "3546": {
-      "pe": 10.37,
-      "pb": 2.51,
-      "dividend_yield": 3.67
+      "pe": 10.44,
+      "pb": 2.52,
+      "dividend_yield": 3.64
     },
     "3548": {
       "pe": null,
-      "pb": 0.52,
-      "dividend_yield": 2.13
+      "pb": 0.5,
+      "dividend_yield": 2.2
     },
     "3551": {
-      "pe": 14.29,
-      "pb": 1.85,
-      "dividend_yield": 3.05
+      "pe": 14.38,
+      "pb": 1.87,
+      "dividend_yield": 3.03
     },
     "3552": {
       "pe": null,
-      "pb": 0.68,
-      "dividend_yield": 1.71
+      "pb": 0.74,
+      "dividend_yield": 1.55
     },
     "3555": {
       "pe": 10.66,
@@ -998,54 +998,54 @@
       "dividend_yield": 0.0
     },
     "3556": {
-      "pe": 12.26,
-      "pb": 2.61,
-      "dividend_yield": 3.75
+      "pe": 12.12,
+      "pb": 2.58,
+      "dividend_yield": 3.79
     },
     "3558": {
-      "pe": 47.27,
-      "pb": 0.97,
-      "dividend_yield": 3.04
+      "pe": 51.91,
+      "pb": 1.06,
+      "dividend_yield": 2.76
     },
     "3564": {
-      "pe": 99.7,
-      "pb": 2.7,
-      "dividend_yield": 0.4
+      "pe": 94.93,
+      "pb": 2.57,
+      "dividend_yield": 0.42
     },
     "3567": {
-      "pe": 17.56,
-      "pb": 1.3,
-      "dividend_yield": 4.56
+      "pe": 17.68,
+      "pb": 1.31,
+      "dividend_yield": 4.52
     },
     "3570": {
-      "pe": 12.14,
-      "pb": 2.8,
-      "dividend_yield": 5.17
+      "pe": 12.07,
+      "pb": 2.78,
+      "dividend_yield": 5.2
     },
     "3577": {
-      "pe": 16.35,
+      "pe": 16.39,
       "pb": 3.44,
       "dividend_yield": 2.4
     },
     "3580": {
-      "pe": 33.2,
+      "pe": 33.16,
       "pb": 2.71,
       "dividend_yield": 1.61
     },
     "3581": {
-      "pe": 30.16,
-      "pb": 4.09,
-      "dividend_yield": 0.78
+      "pe": 29.37,
+      "pb": 3.98,
+      "dividend_yield": 0.8
     },
     "3587": {
-      "pe": 20.02,
+      "pe": 20.08,
       "pb": 1.89,
-      "dividend_yield": 2.55
+      "dividend_yield": 2.54
     },
     "3594": {
-      "pe": 36.52,
-      "pb": 2.02,
-      "dividend_yield": 0.81
+      "pe": 37.63,
+      "pb": 2.08,
+      "dividend_yield": 0.78
     },
     "3597": {
       "pe": 25.31,
@@ -1054,38 +1054,38 @@
     },
     "3609": {
       "pe": null,
-      "pb": 3.73,
+      "pb": 3.57,
       "dividend_yield": 0.0
     },
     "3611": {
-      "pe": 8.79,
+      "pe": 8.81,
       "pb": 1.28,
-      "dividend_yield": 5.67
+      "dividend_yield": 5.65
     },
     "3615": {
-      "pe": 16.64,
-      "pb": 0.76,
-      "dividend_yield": 2.77
+      "pe": 16.45,
+      "pb": 0.75,
+      "dividend_yield": 2.8
     },
     "3623": {
-      "pe": 20.37,
-      "pb": 1.46,
+      "pe": 20.69,
+      "pb": 1.48,
       "dividend_yield": 0.0
     },
     "3624": {
-      "pe": 21.42,
-      "pb": 2.93,
-      "dividend_yield": 1.16
+      "pe": 20.61,
+      "pb": 2.82,
+      "dividend_yield": 1.2
     },
     "3625": {
       "pe": null,
-      "pb": 1.53,
+      "pb": 1.61,
       "dividend_yield": 0.0
     },
     "3628": {
-      "pe": 18.2,
-      "pb": 1.59,
-      "dividend_yield": 5.53
+      "pe": 17.96,
+      "pb": 1.57,
+      "dividend_yield": 5.6
     },
     "3629": {
       "pe": null,
@@ -1094,26 +1094,26 @@
     },
     "3630": {
       "pe": null,
-      "pb": 1.43,
+      "pb": 1.41,
       "dividend_yield": 0.0
     },
     "3631": {
       "pe": null,
-      "pb": 2.49,
+      "pb": 2.44,
       "dividend_yield": 0.0
     },
     "3632": {
       "pe": null,
-      "pb": 2.79,
+      "pb": 2.77,
       "dividend_yield": 0.0
     },
     "3646": {
       "pe": null,
-      "pb": 1.94,
-      "dividend_yield": 3.69
+      "pb": 1.98,
+      "dividend_yield": 3.63
     },
     "3663": {
-      "pe": 114.72,
+      "pe": 114.31,
       "pb": 1.4,
       "dividend_yield": 0.0
     },
@@ -1124,18 +1124,18 @@
     },
     "3666": {
       "pe": null,
-      "pb": 1.92,
+      "pb": 1.89,
       "dividend_yield": 0.0
     },
     "3672": {
       "pe": null,
-      "pb": 1.04,
+      "pb": 1.05,
       "dividend_yield": 0.0
     },
     "3675": {
-      "pe": 26.7,
-      "pb": 3.26,
-      "dividend_yield": 2.12
+      "pe": 27.05,
+      "pb": 3.31,
+      "dividend_yield": 2.09
     },
     "3680": {
       "pe": 21.24,
@@ -1143,13 +1143,13 @@
       "dividend_yield": 1.83
     },
     "3684": {
-      "pe": 13.51,
-      "pb": 2.05,
-      "dividend_yield": 5.83
+      "pe": 13.21,
+      "pb": 2.0,
+      "dividend_yield": 5.96
     },
     "3685": {
       "pe": null,
-      "pb": 4.14,
+      "pb": 4.15,
       "dividend_yield": 0.0
     },
     "3687": {
@@ -1158,29 +1158,29 @@
       "dividend_yield": 4.97
     },
     "3689": {
-      "pe": 10.53,
-      "pb": 1.65,
-      "dividend_yield": 3.76
+      "pe": 10.48,
+      "pb": 1.64,
+      "dividend_yield": 3.78
     },
     "3691": {
-      "pe": 27.33,
-      "pb": 1.78,
+      "pe": 27.91,
+      "pb": 1.81,
       "dividend_yield": 0.0
     },
     "3693": {
-      "pe": 20.5,
+      "pe": 20.52,
       "pb": 3.43,
       "dividend_yield": 1.74
     },
     "3707": {
       "pe": null,
-      "pb": 2.06,
+      "pb": 2.03,
       "dividend_yield": 0.0
     },
     "3709": {
-      "pe": 3.9,
+      "pe": 3.92,
       "pb": 1.13,
-      "dividend_yield": 4.45
+      "dividend_yield": 4.42
     },
     "3710": {
       "pe": null,
@@ -1189,7 +1189,7 @@
     },
     "3713": {
       "pe": null,
-      "pb": 1.7,
+      "pb": 1.73,
       "dividend_yield": 0.0
     },
     "4102": {
@@ -1198,9 +1198,9 @@
       "dividend_yield": 0.0
     },
     "4105": {
-      "pe": 13.36,
-      "pb": 2.97,
-      "dividend_yield": 5.05
+      "pe": 13.3,
+      "pb": 2.95,
+      "dividend_yield": 5.07
     },
     "4107": {
       "pe": 12.11,
@@ -1208,7 +1208,7 @@
       "dividend_yield": 5.19
     },
     "4109": {
-      "pe": 111.11,
+      "pe": 111.0,
       "pb": 0.72,
       "dividend_yield": 2.0
     },
@@ -1219,42 +1219,42 @@
     },
     "4113": {
       "pe": null,
-      "pb": 0.64,
+      "pb": 0.65,
       "dividend_yield": 0.0
     },
     "4114": {
-      "pe": 16.95,
-      "pb": 1.57,
-      "dividend_yield": 6.43
+      "pe": 16.79,
+      "pb": 1.55,
+      "dividend_yield": 6.5
     },
     "4116": {
-      "pe": 2.4,
-      "pb": 1.03,
-      "dividend_yield": 4.89
+      "pe": 2.39,
+      "pb": 1.02,
+      "dividend_yield": 4.91
     },
     "4120": {
       "pe": null,
-      "pb": 0.57,
-      "dividend_yield": 9.73
+      "pb": 0.58,
+      "dividend_yield": 9.56
     },
     "4121": {
       "pe": null,
-      "pb": 0.59,
+      "pb": 0.6,
       "dividend_yield": 0.0
     },
     "4123": {
       "pe": null,
-      "pb": 1.18,
-      "dividend_yield": 8.81
+      "pb": 1.19,
+      "dividend_yield": 8.77
     },
     "4126": {
-      "pe": 12.11,
+      "pe": 12.14,
       "pb": 1.75,
-      "dividend_yield": 6.27
+      "dividend_yield": 6.25
     },
     "4127": {
-      "pe": 84.02,
-      "pb": 3.14,
+      "pe": 81.46,
+      "pb": 3.04,
       "dividend_yield": 0.0
     },
     "4128": {
@@ -1263,34 +1263,34 @@
       "dividend_yield": 0.0
     },
     "4129": {
-      "pe": 14.87,
-      "pb": 1.71,
-      "dividend_yield": 6.33
+      "pe": 14.52,
+      "pb": 1.67,
+      "dividend_yield": 6.48
     },
     "4131": {
       "pe": null,
-      "pb": 4.43,
+      "pb": 4.41,
       "dividend_yield": 0.0
     },
     "4138": {
-      "pe": 13.89,
+      "pe": 13.84,
       "pb": 1.28,
-      "dividend_yield": 8.28
+      "dividend_yield": 8.32
     },
     "4139": {
       "pe": null,
-      "pb": 3.63,
+      "pb": 3.56,
       "dividend_yield": 0.0
     },
     "4147": {
       "pe": null,
-      "pb": 4.26,
+      "pb": 4.31,
       "dividend_yield": 0.0
     },
     "4153": {
-      "pe": 16.3,
-      "pb": 1.88,
-      "dividend_yield": 6.26
+      "pe": 16.58,
+      "pb": 1.91,
+      "dividend_yield": 6.15
     },
     "4154": {
       "pe": null,
@@ -1298,14 +1298,14 @@
       "dividend_yield": 0.0
     },
     "4157": {
-      "pe": 38.33,
-      "pb": 5.75,
+      "pe": 37.62,
+      "pb": 5.64,
       "dividend_yield": 0.0
     },
     "4160": {
-      "pe": 44.41,
-      "pb": 1.77,
-      "dividend_yield": 1.64
+      "pe": 45.51,
+      "pb": 1.81,
+      "dividend_yield": 1.6
     },
     "4161": {
       "pe": 11.12,
@@ -1313,33 +1313,33 @@
       "dividend_yield": 3.72
     },
     "4162": {
-      "pe": 14.62,
-      "pb": 1.58,
-      "dividend_yield": 3.61
+      "pe": 14.43,
+      "pb": 1.56,
+      "dividend_yield": 3.66
     },
     "4163": {
-      "pe": 20.38,
-      "pb": 2.23,
-      "dividend_yield": 2.83
+      "pe": 19.97,
+      "pb": 2.19,
+      "dividend_yield": 2.89
     },
     "4166": {
-      "pe": 19.91,
-      "pb": 1.93,
+      "pe": 19.86,
+      "pb": 1.92,
       "dividend_yield": 0.0
     },
     "4167": {
-      "pe": 6.85,
-      "pb": 1.36,
-      "dividend_yield": 8.44
+      "pe": 6.79,
+      "pb": 1.35,
+      "dividend_yield": 8.51
     },
     "4168": {
       "pe": null,
-      "pb": 2.82,
+      "pb": 2.77,
       "dividend_yield": 0.0
     },
     "4171": {
       "pe": null,
-      "pb": 1.22,
+      "pb": 1.24,
       "dividend_yield": 0.0
     },
     "4173": {
@@ -1349,22 +1349,22 @@
     },
     "4174": {
       "pe": null,
-      "pb": 12.03,
+      "pb": 12.41,
       "dividend_yield": 0.0
     },
     "4175": {
-      "pe": 12.23,
+      "pe": 12.26,
       "pb": 1.32,
-      "dividend_yield": 6.15
+      "dividend_yield": 6.13
     },
     "4183": {
       "pe": null,
-      "pb": 1.32,
+      "pb": 1.31,
       "dividend_yield": 0.0
     },
     "4188": {
       "pe": null,
-      "pb": 1.28,
+      "pb": 1.29,
       "dividend_yield": 0.0
     },
     "4192": {
@@ -1374,27 +1374,27 @@
     },
     "4198": {
       "pe": null,
-      "pb": 9.56,
+      "pb": 10.51,
       "dividend_yield": 0.0
     },
     "4205": {
-      "pe": 15.59,
-      "pb": 2.81,
-      "dividend_yield": 5.32
+      "pe": 15.19,
+      "pb": 2.74,
+      "dividend_yield": 5.46
     },
     "4207": {
-      "pe": 9.75,
+      "pe": 9.72,
       "pb": 1.15,
-      "dividend_yield": 6.92
+      "dividend_yield": 6.94
     },
     "4303": {
-      "pe": 18.48,
-      "pb": 0.86,
-      "dividend_yield": 22.17
+      "pe": 18.65,
+      "pb": 0.87,
+      "dividend_yield": 21.98
     },
     "4304": {
       "pe": null,
-      "pb": 2.71,
+      "pb": 2.96,
       "dividend_yield": 0.0
     },
     "4305": {
@@ -1409,12 +1409,12 @@
     },
     "4402": {
       "pe": null,
-      "pb": 1.36,
+      "pb": 1.37,
       "dividend_yield": 0.0
     },
     "4406": {
       "pe": null,
-      "pb": 0.8,
+      "pb": 0.79,
       "dividend_yield": 0.0
     },
     "4413": {
@@ -1423,134 +1423,134 @@
       "dividend_yield": 1.94
     },
     "4416": {
-      "pe": 17.46,
+      "pe": 17.89,
       "pb": 0.36,
       "dividend_yield": 0.0
     },
     "4417": {
-      "pe": 8.09,
-      "pb": 1.14,
-      "dividend_yield": 7.7
+      "pe": 8.16,
+      "pb": 1.15,
+      "dividend_yield": 7.63
     },
     "4419": {
       "pe": null,
-      "pb": 8.48,
+      "pb": 8.53,
       "dividend_yield": 0.0
     },
     "4420": {
-      "pe": 20.8,
-      "pb": 0.97,
-      "dividend_yield": 9.24
+      "pe": 20.9,
+      "pb": 0.98,
+      "dividend_yield": 9.2
     },
     "4430": {
-      "pe": 46.94,
-      "pb": 0.73,
-      "dividend_yield": 2.17
+      "pe": 51.63,
+      "pb": 0.8,
+      "dividend_yield": 1.98
     },
     "4432": {
-      "pe": 3.38,
+      "pe": 3.37,
       "pb": 0.48,
-      "dividend_yield": 2.59
+      "dividend_yield": 2.6
     },
     "4433": {
       "pe": null,
       "pb": 0.45,
-      "dividend_yield": 7.87
+      "dividend_yield": 7.81
     },
     "4442": {
-      "pe": 9.08,
+      "pe": 9.1,
       "pb": 1.76,
-      "dividend_yield": 6.65
+      "dividend_yield": 6.63
     },
     "4502": {
-      "pe": 403.75,
+      "pe": 405.0,
       "pb": 1.65,
       "dividend_yield": 0.0
     },
     "4503": {
-      "pe": 5.17,
-      "pb": 0.8,
+      "pe": 5.13,
+      "pb": 0.79,
       "dividend_yield": 0.0
     },
     "4506": {
-      "pe": 14.1,
-      "pb": 3.23,
-      "dividend_yield": 4.82
+      "pe": 14.04,
+      "pb": 3.21,
+      "dividend_yield": 4.84
     },
     "4510": {
-      "pe": 33.36,
-      "pb": 2.25,
+      "pe": 36.51,
+      "pb": 2.46,
       "dividend_yield": 0.0
     },
     "4513": {
-      "pe": 171.88,
-      "pb": 1.19,
+      "pe": 181.25,
+      "pb": 1.25,
       "dividend_yield": 0.0
     },
     "4523": {
       "pe": null,
-      "pb": 0.74,
-      "dividend_yield": 13.05
+      "pb": 0.75,
+      "dividend_yield": 12.95
     },
     "4527": {
-      "pe": 8.53,
-      "pb": 1.69,
-      "dividend_yield": 7.18
+      "pe": 8.28,
+      "pb": 1.64,
+      "dividend_yield": 7.4
     },
     "4528": {
       "pe": null,
       "pb": 0.44,
-      "dividend_yield": 1.68
+      "dividend_yield": 1.69
     },
     "4529": {
       "pe": null,
-      "pb": 1.05,
+      "pb": 1.12,
       "dividend_yield": 0.0
     },
     "4530": {
-      "pe": 673.33,
-      "pb": 1.64,
+      "pe": 738.33,
+      "pb": 1.8,
       "dividend_yield": 0.0
     },
     "4533": {
-      "pe": 61.44,
-      "pb": 1.8,
-      "dividend_yield": 0.56
+      "pe": 65.38,
+      "pb": 1.92,
+      "dividend_yield": 0.52
     },
     "4534": {
-      "pe": 37.12,
-      "pb": 2.33,
+      "pe": 40.83,
+      "pb": 2.56,
       "dividend_yield": 0.0
     },
     "4535": {
-      "pe": 20.65,
-      "pb": 0.73,
-      "dividend_yield": 3.34
+      "pe": 20.52,
+      "pb": 0.72,
+      "dividend_yield": 3.36
     },
     "4538": {
-      "pe": 39.32,
+      "pe": 39.09,
       "pb": 1.23,
-      "dividend_yield": 5.78
+      "dividend_yield": 5.81
     },
     "4541": {
-      "pe": 12.93,
-      "pb": 1.81,
-      "dividend_yield": 2.64
+      "pe": 13.15,
+      "pb": 1.85,
+      "dividend_yield": 2.6
     },
     "4542": {
-      "pe": 67.86,
-      "pb": 5.88,
-      "dividend_yield": 0.55
+      "pe": 68.85,
+      "pb": 5.96,
+      "dividend_yield": 0.54
     },
     "4543": {
-      "pe": 10.15,
-      "pb": 0.69,
-      "dividend_yield": 3.43
+      "pe": 10.27,
+      "pb": 0.7,
+      "dividend_yield": 3.39
     },
     "4549": {
-      "pe": 18.36,
-      "pb": 2.38,
-      "dividend_yield": 3.98
+      "pe": 18.77,
+      "pb": 2.43,
+      "dividend_yield": 3.89
     },
     "4550": {
       "pe": 10.76,
@@ -1563,48 +1563,53 @@
       "dividend_yield": 8.35
     },
     "4556": {
-      "pe": 62.08,
-      "pb": 4.68,
-      "dividend_yield": 0.63
+      "pe": 59.29,
+      "pb": 4.47,
+      "dividend_yield": 0.66
     },
     "4558": {
-      "pe": 16.08,
-      "pb": 0.84,
+      "pe": 16.29,
+      "pb": 0.85,
       "dividend_yield": 0.0
     },
     "4561": {
-      "pe": 19.0,
-      "pb": 1.78,
-      "dividend_yield": 0.45
+      "pe": 20.89,
+      "pb": 1.96,
+      "dividend_yield": 0.41
     },
     "4563": {
       "pe": null,
-      "pb": 2.31,
+      "pb": 2.26,
       "dividend_yield": 0.0
     },
+    "4565": {
+      "pe": 8.07,
+      "pb": 2.27,
+      "dividend_yield": 7.11
+    },
     "4568": {
-      "pe": 29.24,
+      "pe": 29.18,
       "pb": 1.37,
-      "dividend_yield": 4.29
+      "dividend_yield": 4.3
     },
     "4577": {
-      "pe": 284.71,
-      "pb": 5.09,
+      "pe": 311.76,
+      "pb": 5.57,
       "dividend_yield": 0.0
     },
     "4580": {
-      "pe": 15.14,
+      "pe": 15.15,
       "pb": 1.31,
       "dividend_yield": 5.1
     },
     "4584": {
-      "pe": 20.59,
+      "pe": 20.65,
       "pb": 1.0,
-      "dividend_yield": 5.71
+      "dividend_yield": 5.7
     },
     "4609": {
       "pe": null,
-      "pb": 1.38,
+      "pb": 1.52,
       "dividend_yield": 0.0
     },
     "4702": {
@@ -1613,28 +1618,28 @@
       "dividend_yield": 5.36
     },
     "4706": {
-      "pe": 37.92,
-      "pb": 2.16,
-      "dividend_yield": 0.7
+      "pe": 37.43,
+      "pb": 2.14,
+      "dividend_yield": 0.71
     },
     "4707": {
-      "pe": 13.69,
-      "pb": 1.16,
-      "dividend_yield": 2.28
+      "pe": 14.0,
+      "pb": 1.19,
+      "dividend_yield": 2.23
     },
     "4711": {
-      "pe": 16.04,
+      "pe": 16.15,
       "pb": 0.86,
-      "dividend_yield": 3.42
+      "dividend_yield": 3.4
     },
     "4714": {
       "pe": null,
-      "pb": 0.76,
+      "pb": 0.77,
       "dividend_yield": 0.0
     },
     "4716": {
       "pe": null,
-      "pb": 1.06,
+      "pb": 1.05,
       "dividend_yield": 0.0
     },
     "4721": {
@@ -1648,19 +1653,19 @@
       "dividend_yield": 0.0
     },
     "4728": {
-      "pe": 23.62,
-      "pb": 12.41,
-      "dividend_yield": 3.11
+      "pe": 23.32,
+      "pb": 12.25,
+      "dividend_yield": 3.15
     },
     "4729": {
-      "pe": 24.56,
+      "pe": 24.65,
       "pb": 0.93,
       "dividend_yield": 0.0
     },
     "4735": {
-      "pe": 6.45,
+      "pe": 6.44,
       "pb": 1.13,
-      "dividend_yield": 6.3
+      "dividend_yield": 6.31
     },
     "4741": {
       "pe": 24.18,
@@ -1669,13 +1674,13 @@
     },
     "4743": {
       "pe": null,
-      "pb": 2.2,
+      "pb": 2.24,
       "dividend_yield": 0.0
     },
     "4744": {
-      "pe": 48.47,
-      "pb": 1.35,
-      "dividend_yield": 3.33
+      "pe": 51.53,
+      "pb": 1.44,
+      "dividend_yield": 3.13
     },
     "4745": {
       "pe": null,
@@ -1683,68 +1688,68 @@
       "dividend_yield": 0.0
     },
     "4747": {
-      "pe": 63.48,
-      "pb": 0.91,
-      "dividend_yield": 3.59
+      "pe": 63.26,
+      "pb": 0.9,
+      "dividend_yield": 3.61
     },
     "4749": {
-      "pe": 39.4,
-      "pb": 4.62,
-      "dividend_yield": 1.32
+      "pe": 38.75,
+      "pb": 4.55,
+      "dividend_yield": 1.34
     },
     "4754": {
-      "pe": 10.03,
+      "pe": 10.06,
       "pb": 1.92,
-      "dividend_yield": 6.35
+      "dividend_yield": 6.34
     },
     "4760": {
-      "pe": 19.06,
-      "pb": 4.93,
-      "dividend_yield": 2.28
+      "pe": 18.73,
+      "pb": 4.85,
+      "dividend_yield": 2.32
     },
     "4767": {
-      "pe": 9.13,
-      "pb": 0.83,
-      "dividend_yield": 4.17
+      "pe": 9.27,
+      "pb": 0.84,
+      "dividend_yield": 4.1
     },
     "4768": {
       "pe": null,
-      "pb": 7.53,
-      "dividend_yield": 0.45
+      "pb": 7.34,
+      "dividend_yield": 0.47
     },
     "4772": {
-      "pe": 29.1,
-      "pb": 6.48,
-      "dividend_yield": 1.72
+      "pe": 28.85,
+      "pb": 6.42,
+      "dividend_yield": 1.74
     },
     "4806": {
       "pe": null,
-      "pb": 1.05,
+      "pb": 1.1,
       "dividend_yield": 0.0
     },
     "4903": {
-      "pe": 73.42,
-      "pb": 3.73,
-      "dividend_yield": 0.72
+      "pe": 69.21,
+      "pb": 3.52,
+      "dividend_yield": 0.76
     },
     "4905": {
-      "pe": 6.18,
-      "pb": 0.7,
-      "dividend_yield": 1.96
+      "pe": 6.06,
+      "pb": 0.68,
+      "dividend_yield": 1.99
     },
     "4907": {
-      "pe": 5.92,
-      "pb": 1.45,
-      "dividend_yield": 3.97
+      "pe": 6.01,
+      "pb": 1.47,
+      "dividend_yield": 3.91
     },
     "4908": {
-      "pe": 47.69,
-      "pb": 5.71,
-      "dividend_yield": 0.75
+      "pe": 48.04,
+      "pb": 5.75,
+      "dividend_yield": 0.74
     },
     "4909": {
       "pe": null,
-      "pb": 1.26,
+      "pb": 1.22,
       "dividend_yield": 0.0
     },
     "4911": {
@@ -1753,59 +1758,59 @@
       "dividend_yield": 7.65
     },
     "4923": {
-      "pe": 25.51,
-      "pb": 2.22,
+      "pe": 24.73,
+      "pb": 2.15,
       "dividend_yield": 0.0
     },
     "4924": {
-      "pe": 237.86,
-      "pb": 1.58,
+      "pe": 226.43,
+      "pb": 1.51,
       "dividend_yield": 0.0
     },
     "4931": {
-      "pe": 17.88,
-      "pb": 5.12,
-      "dividend_yield": 1.79
+      "pe": 17.37,
+      "pb": 4.98,
+      "dividend_yield": 1.85
     },
     "4933": {
-      "pe": 6.38,
-      "pb": 0.68,
-      "dividend_yield": 9.05
+      "pe": 6.44,
+      "pb": 0.69,
+      "dividend_yield": 8.97
     },
     "4939": {
-      "pe": 49.53,
-      "pb": 2.65,
-      "dividend_yield": 0.59
+      "pe": 47.5,
+      "pb": 2.54,
+      "dividend_yield": 0.61
     },
     "4946": {
-      "pe": 14.42,
+      "pe": 14.4,
       "pb": 3.51,
       "dividend_yield": 0.0
     },
     "4950": {
-      "pe": 14.1,
-      "pb": 1.53,
+      "pe": 13.92,
+      "pb": 1.51,
       "dividend_yield": 0.0
     },
     "4951": {
-      "pe": 11.8,
-      "pb": 2.66,
-      "dividend_yield": 5.91
+      "pe": 12.07,
+      "pb": 2.72,
+      "dividend_yield": 5.77
     },
     "4953": {
-      "pe": 11.33,
-      "pb": 1.93,
-      "dividend_yield": 4.37
+      "pe": 11.14,
+      "pb": 1.9,
+      "dividend_yield": 4.45
     },
     "4966": {
-      "pe": 12.95,
-      "pb": 1.25,
-      "dividend_yield": 4.8
+      "pe": 12.78,
+      "pb": 1.23,
+      "dividend_yield": 4.87
     },
     "4971": {
-      "pe": 60.8,
-      "pb": 3.12,
-      "dividend_yield": 0.3
+      "pe": 58.53,
+      "pb": 3.0,
+      "dividend_yield": 0.31
     },
     "4972": {
       "pe": null,
@@ -1813,23 +1818,23 @@
       "dividend_yield": 0.0
     },
     "4973": {
-      "pe": 3.25,
-      "pb": 1.54,
-      "dividend_yield": 1.0
+      "pe": 3.14,
+      "pb": 1.49,
+      "dividend_yield": 1.04
     },
     "4974": {
-      "pe": 11.67,
+      "pe": 11.73,
       "pb": 1.22,
-      "dividend_yield": 6.82
+      "dividend_yield": 6.78
     },
     "4979": {
-      "pe": 38.61,
-      "pb": 7.89,
-      "dividend_yield": 0.81
+      "pe": 39.42,
+      "pb": 8.06,
+      "dividend_yield": 0.8
     },
     "4991": {
-      "pe": 55.13,
-      "pb": 6.26,
+      "pe": 52.16,
+      "pb": 5.92,
       "dividend_yield": 0.0
     },
     "4995": {
@@ -1838,63 +1843,63 @@
       "dividend_yield": 5.12
     },
     "5009": {
-      "pe": 12.43,
-      "pb": 0.9,
-      "dividend_yield": 4.23
+      "pe": 12.57,
+      "pb": 0.91,
+      "dividend_yield": 4.19
     },
     "5011": {
       "pe": null,
-      "pb": 1.12,
+      "pb": 1.05,
       "dividend_yield": 0.0
     },
     "5013": {
-      "pe": 12.49,
-      "pb": 1.27,
-      "dividend_yield": 1.77
+      "pe": 12.27,
+      "pb": 1.25,
+      "dividend_yield": 1.8
     },
     "5014": {
       "pe": null,
-      "pb": 0.55,
-      "dividend_yield": 6.23
+      "pb": 0.56,
+      "dividend_yield": 6.17
     },
     "5015": {
-      "pe": 14.12,
-      "pb": 1.07,
-      "dividend_yield": 2.3
+      "pe": 14.35,
+      "pb": 1.09,
+      "dividend_yield": 2.26
     },
     "5016": {
-      "pe": 10.95,
-      "pb": 0.82,
-      "dividend_yield": 3.94
+      "pe": 10.8,
+      "pb": 0.81,
+      "dividend_yield": 3.99
     },
     "5201": {
       "pe": null,
-      "pb": 1.57,
-      "dividend_yield": 1.93
+      "pb": 1.58,
+      "dividend_yield": 1.91
     },
     "5202": {
       "pe": null,
-      "pb": 1.32,
-      "dividend_yield": 1.31
+      "pb": 1.25,
+      "dividend_yield": 1.38
     },
     "5205": {
       "pe": null,
-      "pb": 2.85,
+      "pb": 2.84,
       "dividend_yield": 0.0
     },
     "5206": {
-      "pe": 3.8,
-      "pb": 0.86,
-      "dividend_yield": 6.82
+      "pe": 3.94,
+      "pb": 0.89,
+      "dividend_yield": 6.58
     },
     "5209": {
-      "pe": 10.65,
-      "pb": 4.19,
-      "dividend_yield": 6.28
+      "pe": 10.72,
+      "pb": 4.22,
+      "dividend_yield": 6.24
     },
     "5210": {
-      "pe": 22.14,
-      "pb": 2.62,
+      "pe": 21.57,
+      "pb": 2.55,
       "dividend_yield": 0.0
     },
     "5211": {
@@ -1903,19 +1908,19 @@
       "dividend_yield": 0.0
     },
     "5212": {
-      "pe": 12.43,
-      "pb": 3.35,
-      "dividend_yield": 7.34
+      "pe": 12.65,
+      "pb": 3.4,
+      "dividend_yield": 7.22
     },
     "5213": {
-      "pe": 12.14,
-      "pb": 0.94,
-      "dividend_yield": 14.97
+      "pe": 12.76,
+      "pb": 0.98,
+      "dividend_yield": 14.25
     },
     "5220": {
-      "pe": 29.67,
-      "pb": 0.95,
-      "dividend_yield": 1.66
+      "pe": 28.69,
+      "pb": 0.91,
+      "dividend_yield": 1.71
     },
     "5223": {
       "pe": null,
@@ -1924,18 +1929,18 @@
     },
     "5227": {
       "pe": null,
-      "pb": 2.49,
+      "pb": 2.5,
       "dividend_yield": 0.0
     },
     "5228": {
-      "pe": 11.23,
-      "pb": 2.12,
+      "pe": 11.2,
+      "pb": 2.11,
       "dividend_yield": 0.0
     },
     "5230": {
-      "pe": 315.56,
-      "pb": 1.17,
-      "dividend_yield": 1.76
+      "pe": 312.78,
+      "pb": 1.16,
+      "dividend_yield": 1.78
     },
     "5245": {
       "pe": null,
@@ -1943,8 +1948,8 @@
       "dividend_yield": 0.0
     },
     "5251": {
-      "pe": 39.2,
-      "pb": 1.59,
+      "pe": 38.2,
+      "pb": 1.55,
       "dividend_yield": 0.0
     },
     "5263": {
@@ -1958,78 +1963,78 @@
       "dividend_yield": 0.0
     },
     "5274": {
-      "pe": 82.63,
-      "pb": 53.9,
-      "dividend_yield": 0.63
+      "pe": 80.15,
+      "pb": 52.28,
+      "dividend_yield": 0.65
     },
     "5276": {
-      "pe": 10.47,
-      "pb": 1.1,
-      "dividend_yield": 5.16
+      "pe": 10.84,
+      "pb": 1.14,
+      "dividend_yield": 4.98
     },
     "5278": {
-      "pe": 14.81,
-      "pb": 1.84,
-      "dividend_yield": 5.26
+      "pe": 14.65,
+      "pb": 1.82,
+      "dividend_yield": 5.32
     },
     "5287": {
-      "pe": 8.36,
-      "pb": 2.93,
-      "dividend_yield": 9.49
+      "pe": 8.32,
+      "pb": 2.92,
+      "dividend_yield": 9.53
     },
     "5289": {
-      "pe": 2.94,
-      "pb": 2.27,
-      "dividend_yield": 2.21
+      "pe": 2.88,
+      "pb": 2.22,
+      "dividend_yield": 2.26
     },
     "5291": {
-      "pe": 19.09,
-      "pb": 1.48,
+      "pe": 18.61,
+      "pb": 1.44,
       "dividend_yield": 0.0
     },
     "5299": {
-      "pe": 9.58,
-      "pb": 1.07,
-      "dividend_yield": 5.12
+      "pe": 9.65,
+      "pb": 1.08,
+      "dividend_yield": 5.08
     },
     "5301": {
       "pe": null,
-      "pb": 0.65,
+      "pb": 0.72,
       "dividend_yield": 0.0
     },
     "5302": {
       "pe": null,
-      "pb": 0.9,
+      "pb": 0.91,
       "dividend_yield": 0.0
     },
     "5309": {
-      "pe": 142.35,
-      "pb": 2.08,
-      "dividend_yield": 1.03
+      "pe": 140.74,
+      "pb": 2.06,
+      "dividend_yield": 1.04
     },
     "5310": {
-      "pe": 11.01,
-      "pb": 2.06,
+      "pe": 10.83,
+      "pb": 2.03,
       "dividend_yield": 0.0
     },
     "5312": {
-      "pe": 12.64,
+      "pe": 12.63,
       "pb": 1.18,
-      "dividend_yield": 7.23
+      "dividend_yield": 7.24
     },
     "5314": {
-      "pe": 23.86,
-      "pb": 13.91,
-      "dividend_yield": 150.57
+      "pe": 23.18,
+      "pb": 13.51,
+      "dividend_yield": 154.99
     },
     "5315": {
-      "pe": 11.05,
-      "pb": 0.95,
-      "dividend_yield": 10.13
+      "pe": 10.98,
+      "pb": 0.94,
+      "dividend_yield": 10.19
     },
     "5321": {
       "pe": null,
-      "pb": 3.16,
+      "pb": 3.28,
       "dividend_yield": 0.0
     },
     "5324": {
@@ -2038,349 +2043,349 @@
       "dividend_yield": 0.0
     },
     "5328": {
-      "pe": 45.2,
-      "pb": 2.56,
-      "dividend_yield": 1.03
+      "pe": 44.67,
+      "pb": 2.53,
+      "dividend_yield": 1.04
     },
     "5340": {
-      "pe": 32.24,
-      "pb": 5.45,
+      "pe": 32.42,
+      "pb": 5.48,
       "dividend_yield": 0.85
     },
     "5344": {
-      "pe": 249.75,
-      "pb": 1.57,
+      "pe": 246.25,
+      "pb": 1.55,
       "dividend_yield": 0.0
     },
     "5345": {
       "pe": null,
-      "pb": 3.71,
+      "pb": 3.67,
       "dividend_yield": 0.0
     },
     "5347": {
-      "pe": 21.74,
-      "pb": 3.29,
-      "dividend_yield": 3.84
+      "pe": 21.64,
+      "pb": 3.27,
+      "dividend_yield": 3.86
     },
     "5348": {
       "pe": null,
-      "pb": 2.19,
+      "pb": 2.21,
       "dividend_yield": 0.0
     },
     "5351": {
-      "pe": 6.19,
-      "pb": 3.02,
+      "pe": 5.87,
+      "pb": 2.87,
       "dividend_yield": 0.0
     },
     "5353": {
-      "pe": 15.0,
+      "pe": 15.06,
       "pb": 1.33,
-      "dividend_yield": 3.92
+      "dividend_yield": 3.9
     },
     "5355": {
       "pe": null,
-      "pb": 1.17,
+      "pb": 1.12,
       "dividend_yield": 0.0
     },
     "5356": {
-      "pe": 17.29,
-      "pb": 0.53,
-      "dividend_yield": 8.83
+      "pe": 17.18,
+      "pb": 0.52,
+      "dividend_yield": 8.89
     },
     "5364": {
       "pe": null,
-      "pb": 0.85,
+      "pb": 0.84,
       "dividend_yield": 0.0
     },
     "5381": {
-      "pe": 18.23,
-      "pb": 1.53,
+      "pe": 18.44,
+      "pb": 1.55,
       "dividend_yield": 0.0
     },
     "5386": {
-      "pe": 2.41,
-      "pb": 1.95,
-      "dividend_yield": 5.1
+      "pe": 2.37,
+      "pb": 1.92,
+      "dividend_yield": 5.18
     },
     "5392": {
-      "pe": 44.67,
-      "pb": 1.02,
-      "dividend_yield": 1.19
+      "pe": 49.0,
+      "pb": 1.12,
+      "dividend_yield": 1.09
     },
     "5398": {
-      "pe": 63.96,
-      "pb": 1.43,
+      "pe": 65.21,
+      "pb": 1.46,
       "dividend_yield": 0.0
     },
     "5403": {
-      "pe": 11.26,
-      "pb": 2.67,
-      "dividend_yield": 7.06
+      "pe": 12.35,
+      "pb": 2.92,
+      "dividend_yield": 6.44
     },
     "5410": {
-      "pe": 9.81,
-      "pb": 1.91,
-      "dividend_yield": 6.13
+      "pe": 9.88,
+      "pb": 1.92,
+      "dividend_yield": 6.08
     },
     "5425": {
-      "pe": 20.4,
-      "pb": 1.98,
-      "dividend_yield": 3.09
+      "pe": 20.69,
+      "pb": 2.01,
+      "dividend_yield": 3.04
     },
     "5426": {
-      "pe": 25.42,
+      "pe": 25.36,
       "pb": 1.3,
       "dividend_yield": 1.41
     },
     "5432": {
-      "pe": 14.88,
-      "pb": 5.23,
-      "dividend_yield": 1.13
+      "pe": 15.72,
+      "pb": 5.52,
+      "dividend_yield": 1.07
     },
     "5438": {
       "pe": null,
       "pb": 0.55,
-      "dividend_yield": 5.4
+      "dividend_yield": 5.34
     },
     "5439": {
-      "pe": 6.27,
-      "pb": 2.26,
-      "dividend_yield": 6.58
+      "pe": 6.04,
+      "pb": 2.18,
+      "dividend_yield": 6.82
     },
     "5443": {
-      "pe": 24.44,
-      "pb": 0.7,
-      "dividend_yield": 2.88
+      "pe": 24.12,
+      "pb": 0.69,
+      "dividend_yield": 2.91
     },
     "5450": {
-      "pe": 15.88,
-      "pb": 0.91,
-      "dividend_yield": 1.85
+      "pe": 15.12,
+      "pb": 0.87,
+      "dividend_yield": 1.95
     },
     "5452": {
-      "pe": 54.46,
-      "pb": 1.38,
-      "dividend_yield": 1.24
+      "pe": 54.19,
+      "pb": 1.37,
+      "dividend_yield": 1.25
     },
     "5455": {
-      "pe": 9.09,
+      "pe": 9.08,
       "pb": 1.24,
       "dividend_yield": 0.0
     },
     "5457": {
       "pe": null,
-      "pb": 0.89,
-      "dividend_yield": 5.92
+      "pb": 0.88,
+      "dividend_yield": 6.01
     },
     "5460": {
-      "pe": 54.63,
-      "pb": 1.15,
+      "pe": 56.3,
+      "pb": 1.18,
       "dividend_yield": 0.0
     },
     "5464": {
       "pe": null,
-      "pb": 1.42,
+      "pb": 1.36,
       "dividend_yield": 0.0
     },
     "5465": {
-      "pe": 20.72,
-      "pb": 1.57,
-      "dividend_yield": 4.39
+      "pe": 20.76,
+      "pb": 1.58,
+      "dividend_yield": 4.38
     },
     "5468": {
       "pe": null,
-      "pb": 1.83,
+      "pb": 1.8,
       "dividend_yield": 0.0
     },
     "5474": {
-      "pe": 24.25,
-      "pb": 2.68,
-      "dividend_yield": 2.92
+      "pe": 25.84,
+      "pb": 2.86,
+      "dividend_yield": 2.74
     },
     "5475": {
-      "pe": 47.88,
-      "pb": 15.42,
+      "pe": 43.2,
+      "pb": 13.91,
       "dividend_yield": 0.0
     },
     "5478": {
-      "pe": 10.61,
+      "pe": 10.6,
       "pb": 1.55,
-      "dividend_yield": 7.97
+      "dividend_yield": 7.98
     },
     "5481": {
       "pe": null,
-      "pb": 1.09,
+      "pb": 1.12,
       "dividend_yield": 0.0
     },
     "5483": {
-      "pe": 16.06,
-      "pb": 1.29,
-      "dividend_yield": 2.46
+      "pe": 16.35,
+      "pb": 1.31,
+      "dividend_yield": 2.42
     },
     "5487": {
       "pe": null,
-      "pb": 1.27,
+      "pb": 1.33,
       "dividend_yield": 0.0
     },
     "5488": {
-      "pe": 81.33,
-      "pb": 0.87,
-      "dividend_yield": 0.61
+      "pe": 79.42,
+      "pb": 0.84,
+      "dividend_yield": 0.63
     },
     "5489": {
-      "pe": 21.04,
-      "pb": 1.74,
-      "dividend_yield": 3.71
+      "pe": 21.82,
+      "pb": 1.8,
+      "dividend_yield": 3.58
     },
     "5490": {
-      "pe": 17.86,
-      "pb": 3.11,
-      "dividend_yield": 3.1
+      "pe": 18.63,
+      "pb": 3.24,
+      "dividend_yield": 2.97
     },
     "5493": {
-      "pe": 13.1,
-      "pb": 1.72,
-      "dividend_yield": 3.59
+      "pe": 13.64,
+      "pb": 1.79,
+      "dividend_yield": 3.45
     },
     "5498": {
-      "pe": 68.64,
-      "pb": 3.24,
-      "dividend_yield": 0.66
+      "pe": 66.36,
+      "pb": 3.13,
+      "dividend_yield": 0.68
     },
     "5508": {
-      "pe": 11.46,
-      "pb": 1.73,
-      "dividend_yield": 6.03
+      "pe": 12.19,
+      "pb": 1.84,
+      "dividend_yield": 5.67
     },
     "5511": {
-      "pe": 5.73,
-      "pb": 1.27,
-      "dividend_yield": 7.74
+      "pe": 5.87,
+      "pb": 1.3,
+      "dividend_yield": 7.56
     },
     "5512": {
-      "pe": 66.0,
-      "pb": 0.34,
-      "dividend_yield": 1.68
+      "pe": 65.89,
+      "pb": 0.33,
+      "dividend_yield": 1.69
     },
     "5514": {
-      "pe": 41.67,
+      "pe": 41.5,
       "pb": 0.78,
       "dividend_yield": 0.0
     },
     "5516": {
-      "pe": 8.52,
-      "pb": 1.3,
+      "pe": 8.45,
+      "pb": 1.29,
       "dividend_yield": 0.0
     },
     "5520": {
-      "pe": 8.36,
-      "pb": 1.4,
-      "dividend_yield": 8.81
+      "pe": 8.41,
+      "pb": 1.41,
+      "dividend_yield": 8.75
     },
     "5523": {
       "pe": null,
-      "pb": 1.97,
-      "dividend_yield": 1.39
+      "pb": 1.91,
+      "dividend_yield": 1.43
     },
     "5529": {
-      "pe": 2.27,
-      "pb": 0.95,
-      "dividend_yield": 2.1
+      "pe": 2.18,
+      "pb": 0.91,
+      "dividend_yield": 2.19
     },
     "5530": {
-      "pe": 12.73,
-      "pb": 0.53,
+      "pe": 12.51,
+      "pb": 0.52,
       "dividend_yield": 0.0
     },
     "5536": {
-      "pe": 15.34,
-      "pb": 4.75,
-      "dividend_yield": 2.92
+      "pe": 15.29,
+      "pb": 4.74,
+      "dividend_yield": 2.93
     },
     "5543": {
-      "pe": 26.53,
-      "pb": 2.48,
+      "pe": 26.49,
+      "pb": 2.47,
       "dividend_yield": 0.0
     },
     "5547": {
-      "pe": 7.89,
-      "pb": 1.2,
-      "dividend_yield": 9.42
+      "pe": 7.84,
+      "pb": 1.19,
+      "dividend_yield": 9.49
     },
     "5548": {
-      "pe": 10.63,
-      "pb": 1.19,
-      "dividend_yield": 8.54
+      "pe": 10.75,
+      "pb": 1.2,
+      "dividend_yield": 8.44
     },
     "5601": {
-      "pe": 85.0,
-      "pb": 1.59,
-      "dividend_yield": 1.12
+      "pe": 83.75,
+      "pb": 1.57,
+      "dividend_yield": 1.13
     },
     "5603": {
-      "pe": 32.89,
+      "pe": 33.03,
       "pb": 0.7,
-      "dividend_yield": 4.0
+      "dividend_yield": 3.98
     },
     "5604": {
-      "pe": 24.28,
-      "pb": 1.65,
-      "dividend_yield": 6.59
+      "pe": 24.36,
+      "pb": 1.66,
+      "dividend_yield": 6.57
     },
     "5609": {
-      "pe": 9.26,
-      "pb": 1.61,
-      "dividend_yield": 7.33
+      "pe": 9.02,
+      "pb": 1.57,
+      "dividend_yield": 7.53
     },
     "5701": {
       "pe": null,
-      "pb": 1.14,
+      "pb": 1.13,
       "dividend_yield": 0.0
     },
     "5703": {
-      "pe": 16.3,
-      "pb": 1.69,
+      "pe": 16.11,
+      "pb": 1.67,
       "dividend_yield": 0.0
     },
     "5704": {
       "pe": null,
-      "pb": 1.3,
+      "pb": 1.31,
       "dividend_yield": 0.0
     },
     "5864": {
-      "pe": 1.79,
-      "pb": 0.78,
-      "dividend_yield": 8.0
+      "pe": 1.77,
+      "pb": 0.77,
+      "dividend_yield": 8.06
     },
     "5878": {
-      "pe": 12.29,
-      "pb": 1.51,
-      "dividend_yield": 7.57
+      "pe": 12.07,
+      "pb": 1.49,
+      "dividend_yield": 7.7
     },
     "5902": {
-      "pe": 14.0,
-      "pb": 2.25,
-      "dividend_yield": 5.33
+      "pe": 14.1,
+      "pb": 2.26,
+      "dividend_yield": 5.3
     },
     "5903": {
-      "pe": 22.88,
-      "pb": 4.47,
-      "dividend_yield": 3.49
+      "pe": 22.94,
+      "pb": 4.49,
+      "dividend_yield": 3.48
     },
     "5904": {
-      "pe": 16.67,
-      "pb": 7.72,
-      "dividend_yield": 4.25
+      "pe": 16.47,
+      "pb": 7.63,
+      "dividend_yield": 4.3
     },
     "5905": {
       "pe": null,
-      "pb": 0.63,
+      "pb": 0.62,
       "dividend_yield": 0.0
     },
     "6015": {
-      "pe": 2.99,
-      "pb": 0.78,
-      "dividend_yield": 4.01
+      "pe": 2.98,
+      "pb": 0.77,
+      "dividend_yield": 4.03
     },
     "6016": {
       "pe": 2.48,
@@ -2393,63 +2398,63 @@
       "dividend_yield": 1.47
     },
     "6021": {
-      "pe": 4.3,
-      "pb": 0.94,
-      "dividend_yield": 5.14
+      "pe": 4.21,
+      "pb": 0.92,
+      "dividend_yield": 5.25
     },
     "6023": {
-      "pe": 11.49,
+      "pe": 11.53,
       "pb": 1.38,
-      "dividend_yield": 6.56
+      "dividend_yield": 6.53
     },
     "6026": {
-      "pe": 3.48,
-      "pb": 0.77,
-      "dividend_yield": 9.89
+      "pe": 3.5,
+      "pb": 0.78,
+      "dividend_yield": 9.81
     },
     "6028": {
-      "pe": 8.6,
+      "pe": 8.59,
       "pb": 2.52,
       "dividend_yield": 6.02
     },
     "6101": {
-      "pe": 23.81,
-      "pb": 3.14,
+      "pe": 23.77,
+      "pb": 3.13,
       "dividend_yield": 0.0
     },
     "6103": {
       "pe": null,
-      "pb": 2.78,
+      "pb": 2.8,
       "dividend_yield": 0.0
     },
     "6104": {
-      "pe": 13.39,
-      "pb": 2.57,
-      "dividend_yield": 7.12
+      "pe": 13.52,
+      "pb": 2.6,
+      "dividend_yield": 7.05
     },
     "6109": {
       "pe": null,
-      "pb": 0.99,
+      "pb": 1.0,
       "dividend_yield": 0.0
     },
     "6111": {
       "pe": null,
-      "pb": 1.42,
+      "pb": 1.43,
       "dividend_yield": 0.0
     },
     "6113": {
-      "pe": 21.63,
+      "pe": 21.69,
       "pb": 1.64,
       "dividend_yield": 0.0
     },
     "6114": {
-      "pe": 8.49,
-      "pb": 0.53,
-      "dividend_yield": 2.54
+      "pe": 8.32,
+      "pb": 0.52,
+      "dividend_yield": 2.59
     },
     "6118": {
-      "pe": 24.67,
-      "pb": 0.89,
+      "pe": 24.57,
+      "pb": 0.88,
       "dividend_yield": 0.0
     },
     "6121": {
@@ -2458,14 +2463,14 @@
       "dividend_yield": 7.17
     },
     "6122": {
-      "pe": 11.55,
-      "pb": 2.24,
-      "dividend_yield": 6.42
+      "pe": 11.76,
+      "pb": 2.28,
+      "dividend_yield": 6.3
     },
     "6123": {
-      "pe": 12.37,
+      "pe": 12.33,
       "pb": 1.53,
-      "dividend_yield": 9.18
+      "dividend_yield": 9.21
     },
     "6124": {
       "pe": 155.36,
@@ -2473,9 +2478,9 @@
       "dividend_yield": 0.0
     },
     "6125": {
-      "pe": 260.71,
-      "pb": 2.02,
-      "dividend_yield": 1.37
+      "pe": 270.71,
+      "pb": 2.1,
+      "dividend_yield": 1.32
     },
     "6126": {
       "pe": 35.15,
@@ -2484,82 +2489,82 @@
     },
     "6127": {
       "pe": null,
-      "pb": 3.51,
+      "pb": 3.44,
       "dividend_yield": 0.0
     },
     "6129": {
       "pe": null,
-      "pb": 1.06,
+      "pb": 1.05,
       "dividend_yield": 0.0
     },
     "6130": {
       "pe": null,
-      "pb": 1.84,
+      "pb": 1.83,
       "dividend_yield": 0.0
     },
     "6134": {
-      "pe": 32.63,
-      "pb": 1.59,
+      "pe": 32.43,
+      "pb": 1.58,
       "dividend_yield": 0.81
     },
     "6138": {
-      "pe": 13.24,
-      "pb": 3.53,
-      "dividend_yield": 5.66
+      "pe": 13.18,
+      "pb": 3.51,
+      "dividend_yield": 5.69
     },
     "6140": {
-      "pe": 144.42,
-      "pb": 3.64,
+      "pe": 134.04,
+      "pb": 3.37,
       "dividend_yield": 0.0
     },
     "6143": {
-      "pe": 8.67,
-      "pb": 1.77,
-      "dividend_yield": 9.62
+      "pe": 8.99,
+      "pb": 1.83,
+      "dividend_yield": 9.27
     },
     "6144": {
       "pe": null,
-      "pb": 1.44,
+      "pb": 1.43,
       "dividend_yield": 0.0
     },
     "6146": {
-      "pe": 16.81,
-      "pb": 4.03,
-      "dividend_yield": 5.97
+      "pe": 17.27,
+      "pb": 4.14,
+      "dividend_yield": 5.81
     },
     "6147": {
-      "pe": 25.0,
-      "pb": 1.7,
-      "dividend_yield": 2.06
+      "pe": 24.63,
+      "pb": 1.67,
+      "dividend_yield": 2.09
     },
     "6148": {
-      "pe": 42.72,
-      "pb": 3.91,
-      "dividend_yield": 2.57
+      "pe": 39.06,
+      "pb": 3.57,
+      "dividend_yield": 2.81
     },
     "6150": {
-      "pe": 17.81,
-      "pb": 2.48,
-      "dividend_yield": 0.66
+      "pe": 16.63,
+      "pb": 2.32,
+      "dividend_yield": 0.71
     },
     "6151": {
-      "pe": 11.84,
-      "pb": 1.62,
-      "dividend_yield": 4.8
+      "pe": 11.78,
+      "pb": 1.61,
+      "dividend_yield": 4.82
     },
     "6154": {
-      "pe": 8.94,
-      "pb": 0.84,
-      "dividend_yield": 3.68
+      "pe": 8.81,
+      "pb": 0.83,
+      "dividend_yield": 3.74
     },
     "6156": {
-      "pe": 35.34,
-      "pb": 0.96,
-      "dividend_yield": 0.96
+      "pe": 34.83,
+      "pb": 0.94,
+      "dividend_yield": 0.97
     },
     "6158": {
       "pe": null,
-      "pb": 0.67,
+      "pb": 0.68,
       "dividend_yield": 0.0
     },
     "6160": {
@@ -2568,14 +2573,14 @@
       "dividend_yield": 0.0
     },
     "6161": {
-      "pe": 10.41,
-      "pb": 1.83,
-      "dividend_yield": 4.78
+      "pe": 11.0,
+      "pb": 1.93,
+      "dividend_yield": 4.53
     },
     "6163": {
-      "pe": 37.11,
-      "pb": 2.13,
-      "dividend_yield": 1.37
+      "pe": 35.7,
+      "pb": 2.05,
+      "dividend_yield": 1.42
     },
     "6167": {
       "pe": null,
@@ -2584,47 +2589,47 @@
     },
     "6169": {
       "pe": null,
-      "pb": 1.24,
+      "pb": 1.25,
       "dividend_yield": 0.0
     },
     "6170": {
-      "pe": 10.83,
-      "pb": 2.24,
-      "dividend_yield": 8.19
+      "pe": 11.09,
+      "pb": 2.29,
+      "dividend_yield": 8.0
     },
     "6171": {
-      "pe": 11.97,
-      "pb": 0.87,
-      "dividend_yield": 9.13
+      "pe": 12.1,
+      "pb": 0.88,
+      "dividend_yield": 9.03
     },
     "6173": {
-      "pe": 22.69,
-      "pb": 2.54,
-      "dividend_yield": 1.15
+      "pe": 21.89,
+      "pb": 2.45,
+      "dividend_yield": 1.19
     },
     "6174": {
-      "pe": 21.53,
-      "pb": 2.43,
-      "dividend_yield": 1.01
+      "pe": 21.15,
+      "pb": 2.39,
+      "dividend_yield": 1.02
     },
     "6175": {
-      "pe": 14.24,
-      "pb": 1.54,
-      "dividend_yield": 6.64
+      "pe": 14.07,
+      "pb": 1.52,
+      "dividend_yield": 6.73
     },
     "6179": {
-      "pe": 16.01,
-      "pb": 1.19,
-      "dividend_yield": 1.92
+      "pe": 15.89,
+      "pb": 1.18,
+      "dividend_yield": 1.93
     },
     "6180": {
       "pe": null,
-      "pb": 1.66,
-      "dividend_yield": 2.6
+      "pb": 1.63,
+      "dividend_yield": 2.65
     },
     "6182": {
-      "pe": 202.67,
-      "pb": 2.21,
+      "pe": 201.33,
+      "pb": 2.19,
       "dividend_yield": 0.0
     },
     "6185": {
@@ -2633,99 +2638,99 @@
       "dividend_yield": 3.69
     },
     "6186": {
-      "pe": 15.0,
-      "pb": 1.22,
-      "dividend_yield": 16.95
+      "pe": 15.08,
+      "pb": 1.23,
+      "dividend_yield": 16.86
     },
     "6187": {
-      "pe": 31.24,
-      "pb": 6.6,
-      "dividend_yield": 1.6
+      "pe": 30.26,
+      "pb": 6.4,
+      "dividend_yield": 1.65
     },
     "6188": {
-      "pe": 21.75,
-      "pb": 1.12,
-      "dividend_yield": 6.29
+      "pe": 22.18,
+      "pb": 1.14,
+      "dividend_yield": 6.17
     },
     "6190": {
-      "pe": 20.3,
-      "pb": 2.65,
-      "dividend_yield": 3.22
+      "pe": 19.83,
+      "pb": 2.58,
+      "dividend_yield": 3.29
     },
     "6194": {
-      "pe": 36.02,
-      "pb": 0.72,
-      "dividend_yield": 5.02
+      "pe": 36.39,
+      "pb": 0.73,
+      "dividend_yield": 4.97
     },
     "6195": {
-      "pe": 13.35,
-      "pb": 0.97,
-      "dividend_yield": 3.86
+      "pe": 13.3,
+      "pb": 0.96,
+      "dividend_yield": 3.88
     },
     "6198": {
       "pe": null,
-      "pb": 0.71,
+      "pb": 0.7,
       "dividend_yield": 0.0
     },
     "6199": {
-      "pe": 16.07,
-      "pb": 6.86,
+      "pe": 16.03,
+      "pb": 6.84,
       "dividend_yield": 0.0
     },
     "6203": {
-      "pe": 9.4,
-      "pb": 1.17,
-      "dividend_yield": 9.43
+      "pe": 9.53,
+      "pb": 1.19,
+      "dividend_yield": 9.3
     },
     "6204": {
-      "pe": 64.72,
-      "pb": 4.21,
-      "dividend_yield": 0.73
+      "pe": 68.4,
+      "pb": 4.45,
+      "dividend_yield": 0.69
     },
     "6207": {
-      "pe": 53.01,
-      "pb": 2.49,
-      "dividend_yield": 0.8
+      "pe": 51.96,
+      "pb": 2.44,
+      "dividend_yield": 0.81
     },
     "6208": {
-      "pe": 12.94,
-      "pb": 1.84,
-      "dividend_yield": 3.07
+      "pe": 12.96,
+      "pb": 1.85,
+      "dividend_yield": 3.06
     },
     "6210": {
       "pe": null,
-      "pb": 1.97,
+      "pb": 2.0,
       "dividend_yield": 0.0
     },
     "6212": {
-      "pe": 14.77,
-      "pb": 0.93,
+      "pe": 15.0,
+      "pb": 0.94,
       "dividend_yield": 0.0
     },
     "6217": {
       "pe": null,
-      "pb": 3.61,
+      "pb": 3.47,
       "dividend_yield": 0.0
     },
     "6218": {
-      "pe": 66.15,
-      "pb": 2.43,
+      "pe": 62.21,
+      "pb": 2.28,
       "dividend_yield": 0.0
     },
     "6219": {
-      "pe": 3.2,
-      "pb": 0.51,
+      "pe": 3.29,
+      "pb": 0.53,
       "dividend_yield": 0.0
     },
     "6220": {
-      "pe": 16.41,
-      "pb": 0.92,
-      "dividend_yield": 3.33
+      "pe": 16.13,
+      "pb": 0.91,
+      "dividend_yield": 3.39
     },
     "6221": {
-      "pe": 23.47,
-      "pb": 2.74,
-      "dividend_yield": 2.37
+      "pe": 21.53,
+      "pb": 2.51,
+      "dividend_yield": 2.58
     },
     "6222": {
       "pe": null,
@@ -2733,29 +2738,29 @@
       "dividend_yield": 0.0
     },
     "6223": {
-      "pe": 73.06,
-      "pb": 22.42,
-      "dividend_yield": 0.53
+      "pe": 65.77,
+      "pb": 20.19,
+      "dividend_yield": 0.59
     },
     "6227": {
-      "pe": 6.88,
-      "pb": 2.09,
-      "dividend_yield": 4.7
+      "pe": 7.16,
+      "pb": 2.17,
+      "dividend_yield": 4.52
     },
     "6228": {
       "pe": null,
-      "pb": 1.88,
+      "pb": 1.85,
       "dividend_yield": 0.0
     },
     "6229": {
-      "pe": 19.46,
+      "pe": 19.41,
       "pb": 1.1,
-      "dividend_yield": 3.05
+      "dividend_yield": 3.06
     },
     "6231": {
-      "pe": 31.12,
-      "pb": 9.3,
-      "dividend_yield": 2.38
+      "pe": 32.55,
+      "pb": 9.73,
+      "dividend_yield": 2.28
     },
     "6233": {
       "pe": 41.83,
@@ -2763,8 +2768,8 @@
       "dividend_yield": 3.45
     },
     "6234": {
-      "pe": 46.29,
-      "pb": 1.4,
+      "pe": 45.65,
+      "pb": 1.38,
       "dividend_yield": 0.64
     },
     "6236": {
@@ -2774,33 +2779,33 @@
     },
     "6237": {
       "pe": null,
-      "pb": 1.23,
+      "pb": 1.22,
       "dividend_yield": 0.46
     },
     "6240": {
       "pe": null,
-      "pb": 1.81,
+      "pb": 1.69,
       "dividend_yield": 0.0
     },
     "6241": {
-      "pe": 29.88,
-      "pb": 2.09,
+      "pe": 32.35,
+      "pb": 2.26,
       "dividend_yield": 0.0
     },
     "6242": {
-      "pe": 14.11,
-      "pb": 1.2,
-      "dividend_yield": 6.16
+      "pe": 13.89,
+      "pb": 1.18,
+      "dividend_yield": 6.26
     },
     "6244": {
-      "pe": 35.31,
-      "pb": 1.45,
-      "dividend_yield": 0.81
+      "pe": 34.59,
+      "pb": 1.42,
+      "dividend_yield": 0.83
     },
     "6245": {
-      "pe": 25.1,
-      "pb": 3.03,
-      "dividend_yield": 2.97
+      "pe": 27.45,
+      "pb": 3.31,
+      "dividend_yield": 2.71
     },
     "6246": {
       "pe": null,
@@ -2808,24 +2813,24 @@
       "dividend_yield": 0.0
     },
     "6248": {
-      "pe": 11.44,
+      "pe": 11.47,
       "pb": 0.75,
-      "dividend_yield": 7.28
+      "dividend_yield": 7.26
     },
     "6259": {
-      "pe": 11.38,
-      "pb": 1.26,
-      "dividend_yield": 1.8
+      "pe": 11.65,
+      "pb": 1.28,
+      "dividend_yield": 1.76
     },
     "6261": {
-      "pe": 11.47,
+      "pe": 11.43,
       "pb": 1.02,
-      "dividend_yield": 4.39
+      "dividend_yield": 4.4
     },
     "6263": {
-      "pe": 18.86,
-      "pb": 6.45,
-      "dividend_yield": 4.43
+      "pe": 19.35,
+      "pb": 6.62,
+      "dividend_yield": 4.32
     },
     "6264": {
       "pe": null,
@@ -2833,59 +2838,59 @@
       "dividend_yield": 0.0
     },
     "6265": {
-      "pe": 2.79,
-      "pb": 1.36,
+      "pe": 2.73,
+      "pb": 1.33,
       "dividend_yield": 0.0
     },
     "6266": {
-      "pe": 10.47,
-      "pb": 1.22,
-      "dividend_yield": 8.86
+      "pe": 10.49,
+      "pb": 1.23,
+      "dividend_yield": 8.83
     },
     "6270": {
-      "pe": 14.59,
+      "pe": 14.66,
       "pb": 0.67,
-      "dividend_yield": 4.28
+      "dividend_yield": 4.26
     },
     "6274": {
-      "pe": 21.98,
-      "pb": 6.68,
-      "dividend_yield": 1.2
+      "pe": 20.2,
+      "pb": 6.13,
+      "dividend_yield": 1.3
     },
     "6275": {
-      "pe": 15.87,
-      "pb": 1.62,
-      "dividend_yield": 5.76
+      "pe": 15.99,
+      "pb": 1.63,
+      "dividend_yield": 5.72
     },
     "6276": {
       "pe": null,
-      "pb": 3.0,
+      "pb": 2.95,
       "dividend_yield": 0.0
     },
     "6279": {
-      "pe": 8.28,
-      "pb": 1.18,
-      "dividend_yield": 5.88
+      "pe": 8.5,
+      "pb": 1.21,
+      "dividend_yield": 5.73
     },
     "6284": {
-      "pe": 19.82,
-      "pb": 0.91,
-      "dividend_yield": 3.44
+      "pe": 19.6,
+      "pb": 0.9,
+      "dividend_yield": 3.48
     },
     "6290": {
-      "pe": 16.19,
-      "pb": 3.5,
-      "dividend_yield": 3.5
+      "pe": 15.69,
+      "pb": 3.39,
+      "dividend_yield": 3.61
     },
     "6291": {
-      "pe": 17.72,
-      "pb": 5.26,
-      "dividend_yield": 2.68
+      "pe": 17.33,
+      "pb": 5.15,
+      "dividend_yield": 2.74
     },
     "6292": {
-      "pe": 9.64,
+      "pe": 9.66,
       "pb": 1.76,
-      "dividend_yield": 3.97
+      "dividend_yield": 3.96
     },
     "6294": {
       "pe": 11.16,
@@ -2893,144 +2898,144 @@
       "dividend_yield": 14.15
     },
     "6411": {
-      "pe": 15.6,
-      "pb": 1.1,
-      "dividend_yield": 3.94
+      "pe": 16.37,
+      "pb": 1.16,
+      "dividend_yield": 3.75
     },
     "6417": {
-      "pe": 12.11,
+      "pe": 12.12,
       "pb": 2.0,
       "dividend_yield": 2.73
     },
     "6418": {
-      "pe": 58.4,
-      "pb": 2.71,
-      "dividend_yield": 0.9
+      "pe": 57.92,
+      "pb": 2.69,
+      "dividend_yield": 0.91
     },
     "6419": {
-      "pe": 3.33,
-      "pb": 1.63,
+      "pe": 3.31,
+      "pb": 1.62,
       "dividend_yield": 0.0
     },
     "6423": {
-      "pe": 84.38,
-      "pb": 5.99,
-      "dividend_yield": 0.93
+      "pe": 83.2,
+      "pb": 5.91,
+      "dividend_yield": 0.94
     },
     "6425": {
-      "pe": 36.15,
-      "pb": 2.91,
-      "dividend_yield": 1.32
+      "pe": 35.63,
+      "pb": 2.87,
+      "dividend_yield": 1.33
     },
     "6432": {
-      "pe": 21.63,
-      "pb": 1.42,
-      "dividend_yield": 3.02
+      "pe": 21.68,
+      "pb": 1.43,
+      "dividend_yield": 3.01
     },
     "6435": {
-      "pe": 12.06,
-      "pb": 2.9,
-      "dividend_yield": 4.26
+      "pe": 11.82,
+      "pb": 2.84,
+      "dividend_yield": 4.35
     },
     "6441": {
       "pe": null,
-      "pb": 1.19,
+      "pb": 1.24,
       "dividend_yield": 0.0
     },
     "6461": {
       "pe": null,
-      "pb": 3.71,
+      "pb": 3.78,
       "dividend_yield": 0.0
     },
     "6462": {
       "pe": null,
-      "pb": 0.98,
+      "pb": 0.99,
       "dividend_yield": 0.0
     },
     "6465": {
-      "pe": 10.5,
-      "pb": 1.92,
-      "dividend_yield": 0.51
+      "pe": 10.41,
+      "pb": 1.9,
+      "dividend_yield": 0.52
     },
     "6469": {
-      "pe": 17.02,
-      "pb": 2.18,
-      "dividend_yield": 7.24
+      "pe": 17.84,
+      "pb": 2.28,
+      "dividend_yield": 6.91
     },
     "6470": {
-      "pe": 12.4,
-      "pb": 1.41,
-      "dividend_yield": 5.76
+      "pe": 12.19,
+      "pb": 1.38,
+      "dividend_yield": 5.86
     },
     "6474": {
-      "pe": 8.84,
+      "pe": 8.86,
       "pb": 1.0,
-      "dividend_yield": 7.44
+      "dividend_yield": 7.43
     },
     "6482": {
-      "pe": 13.37,
-      "pb": 1.42,
-      "dividend_yield": 10.18
+      "pe": 13.61,
+      "pb": 1.45,
+      "dividend_yield": 10.0
     },
     "6485": {
       "pe": null,
-      "pb": 1.25,
-      "dividend_yield": 0.93
+      "pb": 1.2,
+      "dividend_yield": 0.96
     },
     "6486": {
-      "pe": 9.01,
+      "pe": 9.02,
       "pb": 2.02,
-      "dividend_yield": 7.5
+      "dividend_yield": 7.49
     },
     "6488": {
-      "pe": 30.01,
-      "pb": 1.93,
-      "dividend_yield": 1.44
+      "pe": 29.79,
+      "pb": 1.92,
+      "dividend_yield": 1.46
     },
     "6492": {
       "pe": null,
-      "pb": 2.49,
+      "pb": 2.44,
       "dividend_yield": 0.0
     },
     "6494": {
-      "pe": 8.55,
+      "pe": 8.54,
       "pb": 1.05,
       "dividend_yield": 2.82
     },
     "6496": {
       "pe": null,
-      "pb": 1.37,
+      "pb": 1.36,
       "dividend_yield": 0.0
     },
     "6498": {
-      "pe": 6.28,
-      "pb": 1.23,
-      "dividend_yield": 10.74
+      "pe": 6.42,
+      "pb": 1.26,
+      "dividend_yield": 10.51
     },
     "6499": {
       "pe": null,
-      "pb": 5.11,
+      "pb": 5.13,
       "dividend_yield": 0.0
     },
     "6506": {
-      "pe": 12.84,
-      "pb": 1.16,
-      "dividend_yield": 5.52
+      "pe": 12.94,
+      "pb": 1.17,
+      "dividend_yield": 5.48
     },
     "6508": {
-      "pe": 28.13,
-      "pb": 0.91,
-      "dividend_yield": 1.95
+      "pe": 27.97,
+      "pb": 0.9,
+      "dividend_yield": 1.96
     },
     "6509": {
-      "pe": 10.9,
-      "pb": 1.43,
-      "dividend_yield": 3.3
+      "pe": 10.72,
+      "pb": 1.41,
+      "dividend_yield": 3.36
     },
     "6510": {
-      "pe": 42.94,
-      "pb": 6.74,
-      "dividend_yield": 0.7
+      "pe": 39.69,
+      "pb": 6.23,
+      "dividend_yield": 0.76
     },
     "6512": {
       "pe": null,
@@ -3038,103 +3043,103 @@
       "dividend_yield": 0.0
     },
     "6516": {
-      "pe": 21.35,
-      "pb": 2.96,
-      "dividend_yield": 4.49
+      "pe": 21.68,
+      "pb": 3.0,
+      "dividend_yield": 4.42
     },
     "6517": {
-      "pe": 16.53,
-      "pb": 2.11,
-      "dividend_yield": 3.19
+      "pe": 16.3,
+      "pb": 2.08,
+      "dividend_yield": 3.24
     },
     "6523": {
-      "pe": 13.56,
+      "pe": 13.57,
       "pb": 2.89,
-      "dividend_yield": 12.32
+      "dividend_yield": 12.3
     },
     "6527": {
-      "pe": 11.46,
-      "pb": 1.64,
-      "dividend_yield": 4.2
+      "pe": 11.41,
+      "pb": 1.63,
+      "dividend_yield": 4.22
     },
     "6530": {
-      "pe": 24.96,
-      "pb": 4.35,
+      "pe": 24.92,
+      "pb": 4.34,
       "dividend_yield": 3.21
     },
     "6532": {
-      "pe": 8.81,
-      "pb": 2.23,
-      "dividend_yield": 3.87
+      "pe": 8.76,
+      "pb": 2.22,
+      "dividend_yield": 3.89
     },
     "6535": {
       "pe": null,
-      "pb": 9.75,
+      "pb": 10.72,
       "dividend_yield": 0.0
     },
     "6538": {
-      "pe": 49.5,
-      "pb": 3.5,
-      "dividend_yield": 0.78
+      "pe": 46.62,
+      "pb": 3.29,
+      "dividend_yield": 0.82
     },
     "6542": {
-      "pe": 41.67,
-      "pb": 1.47,
+      "pe": 40.83,
+      "pb": 1.44,
       "dividend_yield": 0.08
     },
     "6546": {
-      "pe": 11.35,
+      "pe": 11.34,
       "pb": 1.42,
-      "dividend_yield": 5.37
+      "dividend_yield": 5.38
     },
     "6547": {
       "pe": null,
-      "pb": 3.11,
+      "pb": 3.13,
       "dividend_yield": 0.0
     },
     "6548": {
-      "pe": 23.41,
-      "pb": 3.89,
-      "dividend_yield": 2.34
+      "pe": 23.25,
+      "pb": 3.87,
+      "dividend_yield": 2.36
     },
     "6556": {
-      "pe": 7.86,
+      "pe": 7.84,
       "pb": 1.11,
-      "dividend_yield": 5.4
+      "dividend_yield": 5.42
     },
     "6560": {
-      "pe": 29.04,
-      "pb": 1.33,
+      "pe": 29.1,
+      "pb": 1.34,
       "dividend_yield": 0.0
     },
     "6561": {
-      "pe": 22.5,
-      "pb": 7.62,
-      "dividend_yield": 4.02
+      "pe": 23.64,
+      "pb": 8.0,
+      "dividend_yield": 3.83
     },
     "6568": {
-      "pe": 18.6,
-      "pb": 1.84,
-      "dividend_yield": 2.09
+      "pe": 18.06,
+      "pb": 1.79,
+      "dividend_yield": 2.15
     },
     "6569": {
-      "pe": 17.54,
-      "pb": 1.56,
-      "dividend_yield": 4.33
+      "pe": 17.47,
+      "pb": 1.55,
+      "dividend_yield": 4.35
     },
     "6570": {
-      "pe": 15.44,
-      "pb": 1.98,
-      "dividend_yield": 2.33
+      "pe": 14.98,
+      "pb": 1.92,
+      "dividend_yield": 2.4
     },
     "6574": {
-      "pe": 6.54,
-      "pb": 2.0,
-      "dividend_yield": 3.02
+      "pe": 6.5,
+      "pb": 1.99,
+      "dividend_yield": 3.03
     },
     "6576": {
       "pe": null,
-      "pb": 8.75,
+      "pb": 8.65,
       "dividend_yield": 0.0
     },
     "6577": {
@@ -3145,57 +3150,57 @@
     "6578": {
       "pe": null,
       "pb": 1.07,
-      "dividend_yield": 2.64
+      "dividend_yield": 2.65
     },
     "6584": {
-      "pe": 22.19,
-      "pb": 4.61,
+      "pe": 22.28,
+      "pb": 4.63,
       "dividend_yield": 0.94
     },
     "6588": {
-      "pe": 75.05,
-      "pb": 3.19,
+      "pe": 77.11,
+      "pb": 3.28,
       "dividend_yield": 0.0
     },
     "6590": {
-      "pe": 42.02,
-      "pb": 7.25,
-      "dividend_yield": 0.8
+      "pe": 45.84,
+      "pb": 7.91,
+      "dividend_yield": 0.74
     },
     "6593": {
       "pe": null,
-      "pb": 1.32,
+      "pb": 1.28,
       "dividend_yield": 0.0
     },
     "6596": {
-      "pe": 8.26,
-      "pb": 2.67,
-      "dividend_yield": 20.11
+      "pe": 8.15,
+      "pb": 2.63,
+      "dividend_yield": 20.37
     },
     "6597": {
-      "pe": 688.75,
-      "pb": 2.12,
-      "dividend_yield": 1.81
+      "pe": 741.25,
+      "pb": 2.28,
+      "dividend_yield": 1.69
     },
     "6603": {
-      "pe": 33.82,
-      "pb": 1.15,
-      "dividend_yield": 2.16
+      "pe": 33.55,
+      "pb": 1.14,
+      "dividend_yield": 2.18
     },
     "6604": {
-      "pe": 5.21,
-      "pb": 1.02,
-      "dividend_yield": 5.8
+      "pe": 5.12,
+      "pb": 1.0,
+      "dividend_yield": 5.91
     },
     "6609": {
       "pe": null,
-      "pb": 1.23,
+      "pb": 1.35,
       "dividend_yield": 0.0
     },
     "6612": {
-      "pe": 33.03,
-      "pb": 1.61,
-      "dividend_yield": 2.23
+      "pe": 33.31,
+      "pb": 1.62,
+      "dividend_yield": 2.21
     },
     "6613": {
       "pe": 12.35,
@@ -3214,48 +3219,48 @@
     },
     "6617": {
       "pe": null,
-      "pb": 4.69,
+      "pb": 4.68,
       "dividend_yield": 0.0
     },
     "6620": {
-      "pe": 55.75,
-      "pb": 3.22,
-      "dividend_yield": 2.08
+      "pe": 50.22,
+      "pb": 2.9,
+      "dividend_yield": 2.31
     },
     "6624": {
-      "pe": 141.19,
-      "pb": 1.36,
-      "dividend_yield": 0.97
+      "pe": 145.24,
+      "pb": 1.39,
+      "dividend_yield": 0.94
     },
     "6629": {
-      "pe": 9.02,
-      "pb": 2.13,
-      "dividend_yield": 6.13
+      "pe": 8.93,
+      "pb": 2.11,
+      "dividend_yield": 6.2
     },
     "6637": {
-      "pe": 8.95,
-      "pb": 1.18,
-      "dividend_yield": 9.19
+      "pe": 8.88,
+      "pb": 1.17,
+      "dividend_yield": 9.26
     },
     "6640": {
-      "pe": 29.41,
-      "pb": 3.64,
+      "pe": 29.37,
+      "pb": 3.63,
       "dividend_yield": 2.33
     },
     "6642": {
-      "pe": 10.71,
-      "pb": 1.57,
-      "dividend_yield": 3.75
+      "pe": 10.79,
+      "pb": 1.59,
+      "dividend_yield": 3.72
     },
     "6643": {
-      "pe": 223.63,
-      "pb": 6.67,
+      "pe": 228.08,
+      "pb": 6.81,
       "dividend_yield": 0.36
     },
     "6649": {
-      "pe": 164.47,
-      "pb": 2.03,
-      "dividend_yield": 3.2
+      "pe": 163.68,
+      "pb": 2.02,
+      "dividend_yield": 3.22
     },
     "6651": {
       "pe": 11.25,
@@ -3263,8 +3268,8 @@
       "dividend_yield": 3.42
     },
     "6654": {
-      "pe": 64.89,
-      "pb": 4.49,
+      "pe": 66.22,
+      "pb": 4.58,
       "dividend_yield": 0.0
     },
     "6661": {
@@ -3273,24 +3278,24 @@
       "dividend_yield": 0.0
     },
     "6662": {
-      "pe": 15.69,
-      "pb": 1.6,
-      "dividend_yield": 5.68
+      "pe": 15.98,
+      "pb": 1.63,
+      "dividend_yield": 5.58
     },
     "6664": {
-      "pe": 16.35,
-      "pb": 3.58,
-      "dividend_yield": 3.89
+      "pe": 16.04,
+      "pb": 3.51,
+      "dividend_yield": 3.96
     },
     "6667": {
-      "pe": 14.05,
-      "pb": 3.78,
-      "dividend_yield": 4.56
+      "pe": 13.45,
+      "pb": 3.62,
+      "dividend_yield": 4.77
     },
     "6679": {
-      "pe": 11.42,
+      "pe": 11.46,
       "pb": 1.24,
-      "dividend_yield": 4.61
+      "dividend_yield": 4.59
     },
     "6680": {
       "pe": 58.15,
@@ -3298,59 +3303,59 @@
       "dividend_yield": 0.56
     },
     "6683": {
-      "pe": 32.86,
-      "pb": 6.26,
-      "dividend_yield": 1.18
+      "pe": 31.01,
+      "pb": 5.91,
+      "dividend_yield": 1.25
     },
     "6684": {
       "pe": null,
-      "pb": 1.02,
+      "pb": 1.0,
       "dividend_yield": 0.0
     },
     "6690": {
-      "pe": 30.74,
-      "pb": 3.34,
-      "dividend_yield": 2.59
+      "pe": 29.5,
+      "pb": 3.21,
+      "dividend_yield": 2.7
     },
     "6692": {
       "pe": null,
       "pb": 1.16,
-      "dividend_yield": 1.05
-    },
-    "6693": {
-      "pe": 11.55,
-      "pb": 2.7,
-      "dividend_yield": 0.7
-    },
-    "6697": {
-      "pe": 23.37,
-      "pb": 3.09,
-      "dividend_yield": 3.71
-    },
-    "6703": {
-      "pe": 10.12,
-      "pb": 2.55,
       "dividend_yield": 1.04
     },
+    "6693": {
+      "pe": 11.17,
+      "pb": 2.61,
+      "dividend_yield": 0.72
+    },
+    "6697": {
+      "pe": 22.53,
+      "pb": 2.98,
+      "dividend_yield": 3.85
+    },
+    "6703": {
+      "pe": 10.14,
+      "pb": 2.56,
+      "dividend_yield": 1.03
+    },
     "6708": {
-      "pe": 110.91,
-      "pb": 4.44,
+      "pe": 101.27,
+      "pb": 4.05,
       "dividend_yield": 0.0
     },
     "6712": {
-      "pe": 31.17,
-      "pb": 4.97,
-      "dividend_yield": 2.78
+      "pe": 31.49,
+      "pb": 5.02,
+      "dividend_yield": 2.75
     },
     "6716": {
-      "pe": 8.24,
-      "pb": 2.1,
-      "dividend_yield": 2.51
+      "pe": 8.14,
+      "pb": 2.08,
+      "dividend_yield": 2.54
     },
     "6720": {
-      "pe": 29.1,
-      "pb": 3.05,
-      "dividend_yield": 3.88
+      "pe": 28.45,
+      "pb": 2.99,
+      "dividend_yield": 3.97
     },
     "6721": {
       "pe": 10.22,
@@ -3358,64 +3363,64 @@
       "dividend_yield": 7.17
     },
     "6725": {
-      "pe": 13.65,
-      "pb": 2.51,
-      "dividend_yield": 4.15
+      "pe": 13.78,
+      "pb": 2.53,
+      "dividend_yield": 4.12
     },
     "6727": {
-      "pe": 21.64,
-      "pb": 4.74,
-      "dividend_yield": 1.63
+      "pe": 21.01,
+      "pb": 4.61,
+      "dividend_yield": 1.68
     },
     "6728": {
-      "pe": 9.22,
-      "pb": 1.19,
-      "dividend_yield": 8.13
+      "pe": 9.3,
+      "pb": 1.2,
+      "dividend_yield": 8.05
     },
     "6730": {
-      "pe": 16.06,
-      "pb": 1.44,
-      "dividend_yield": 4.97
+      "pe": 16.73,
+      "pb": 1.5,
+      "dividend_yield": 4.77
     },
     "6732": {
-      "pe": 14.82,
-      "pb": 1.13,
-      "dividend_yield": 5.14
+      "pe": 16.27,
+      "pb": 1.24,
+      "dividend_yield": 4.68
     },
     "6733": {
       "pe": null,
-      "pb": 2.54,
+      "pb": 2.56,
       "dividend_yield": 0.0
     },
     "6735": {
-      "pe": 28.43,
-      "pb": 2.18,
-      "dividend_yield": 1.55
+      "pe": 27.96,
+      "pb": 2.15,
+      "dividend_yield": 1.57
     },
     "6739": {
-      "pe": 23.39,
-      "pb": 12.34,
-      "dividend_yield": 1.99
+      "pe": 22.78,
+      "pb": 12.02,
+      "dividend_yield": 2.04
     },
     "6741": {
-      "pe": 9.46,
-      "pb": 1.55,
-      "dividend_yield": 4.77
+      "pe": 9.1,
+      "pb": 1.49,
+      "dividend_yield": 4.96
     },
     "6751": {
-      "pe": 23.71,
-      "pb": 1.82,
-      "dividend_yield": 3.75
+      "pe": 22.91,
+      "pb": 1.76,
+      "dividend_yield": 3.89
     },
     "6752": {
-      "pe": 18.09,
-      "pb": 3.5,
-      "dividend_yield": 3.71
+      "pe": 17.04,
+      "pb": 3.29,
+      "dividend_yield": 3.93
     },
     "6761": {
-      "pe": 14.19,
-      "pb": 2.03,
-      "dividend_yield": 5.66
+      "pe": 14.26,
+      "pb": 2.04,
+      "dividend_yield": 5.63
     },
     "6762": {
       "pe": 85.07,
@@ -3423,44 +3428,44 @@
       "dividend_yield": 0.82
     },
     "6763": {
-      "pe": 15.62,
-      "pb": 1.96,
-      "dividend_yield": 9.1
+      "pe": 15.59,
+      "pb": 1.95,
+      "dividend_yield": 9.12
     },
     "6767": {
       "pe": null,
-      "pb": 1.35,
+      "pb": 1.42,
       "dividend_yield": 0.0
     },
     "6785": {
       "pe": null,
-      "pb": 2.32,
-      "dividend_yield": 0.12
+      "pb": 2.21,
+      "dividend_yield": 0.13
     },
     "6788": {
-      "pe": 12.08,
-      "pb": 3.43,
-      "dividend_yield": 5.86
+      "pe": 12.0,
+      "pb": 3.41,
+      "dividend_yield": 5.89
     },
     "6791": {
-      "pe": 19.53,
-      "pb": 3.83,
-      "dividend_yield": 3.84
+      "pe": 19.44,
+      "pb": 3.82,
+      "dividend_yield": 3.86
     },
     "6803": {
-      "pe": 13.18,
-      "pb": 2.47,
-      "dividend_yield": 6.44
+      "pe": 13.26,
+      "pb": 2.49,
+      "dividend_yield": 6.4
     },
     "6804": {
       "pe": null,
       "pb": 0.55,
-      "dividend_yield": 3.36
+      "dividend_yield": 3.39
     },
     "6811": {
-      "pe": 15.78,
-      "pb": 4.48,
-      "dividend_yield": 3.85
+      "pe": 15.75,
+      "pb": 4.47,
+      "dividend_yield": 3.86
     },
     "6821": {
       "pe": 31.09,
@@ -3478,9 +3483,9 @@
       "dividend_yield": 12.6
     },
     "6829": {
-      "pe": 28.35,
-      "pb": 4.93,
-      "dividend_yield": 2.1
+      "pe": 28.1,
+      "pb": 4.89,
+      "dividend_yield": 2.11
     },
     "6840": {
       "pe": 36.27,
@@ -3493,109 +3498,109 @@
       "dividend_yield": 2.14
     },
     "6843": {
-      "pe": 23.91,
-      "pb": 1.6,
-      "dividend_yield": 4.92
+      "pe": 23.82,
+      "pb": 1.59,
+      "dividend_yield": 4.94
     },
     "6844": {
-      "pe": 9.29,
+      "pe": 9.28,
       "pb": 0.61,
-      "dividend_yield": 7.59
+      "dividend_yield": 7.6
     },
     "6846": {
-      "pe": 10.77,
-      "pb": 1.23,
-      "dividend_yield": 9.39
+      "pe": 10.41,
+      "pb": 1.19,
+      "dividend_yield": 9.72
     },
     "6855": {
-      "pe": 10.31,
-      "pb": 2.48,
-      "dividend_yield": 5.47
+      "pe": 10.46,
+      "pb": 2.51,
+      "dividend_yield": 5.39
     },
     "6856": {
-      "pe": 13.53,
-      "pb": 1.57,
-      "dividend_yield": 7.32
+      "pe": 13.99,
+      "pb": 1.63,
+      "dividend_yield": 7.08
     },
     "6859": {
-      "pe": 43.97,
-      "pb": 1.81,
-      "dividend_yield": 2.18
+      "pe": 43.11,
+      "pb": 1.78,
+      "dividend_yield": 2.22
     },
     "6865": {
       "pe": null,
-      "pb": 2.21,
-      "dividend_yield": 2.96
+      "pb": 2.32,
+      "dividend_yield": 2.82
     },
     "6872": {
       "pe": null,
-      "pb": 2.6,
+      "pb": 2.57,
       "dividend_yield": 0.0
     },
     "6874": {
-      "pe": 19.62,
-      "pb": 4.22,
-      "dividend_yield": 4.55
+      "pe": 19.08,
+      "pb": 4.1,
+      "dividend_yield": 4.68
     },
     "6875": {
       "pe": null,
-      "pb": 2.89,
+      "pb": 2.96,
       "dividend_yield": 0.0
     },
     "6877": {
-      "pe": 3206.67,
-      "pb": 5.19,
-      "dividend_yield": 0.52
+      "pe": 3173.33,
+      "pb": 5.14,
+      "dividend_yield": 0.53
     },
     "6881": {
-      "pe": 10.98,
-      "pb": 3.92,
-      "dividend_yield": 8.31
+      "pe": 11.27,
+      "pb": 4.03,
+      "dividend_yield": 8.1
     },
     "6884": {
-      "pe": 16.49,
-      "pb": 1.81,
-      "dividend_yield": 4.69
+      "pe": 16.16,
+      "pb": 1.78,
+      "dividend_yield": 4.78
     },
     "6894": {
-      "pe": 15.41,
-      "pb": 3.72,
-      "dividend_yield": 3.01
+      "pe": 15.77,
+      "pb": 3.8,
+      "dividend_yield": 2.95
     },
     "6895": {
-      "pe": 8740.0,
-      "pb": 3.2,
-      "dividend_yield": 3.32
+      "pe": 8420.0,
+      "pb": 3.08,
+      "dividend_yield": 3.44
     },
     "6898": {
-      "pe": 10.97,
-      "pb": 3.0,
-      "dividend_yield": 8.04
+      "pe": 10.82,
+      "pb": 2.96,
+      "dividend_yield": 8.15
     },
     "6899": {
-      "pe": 10.59,
-      "pb": 0.9,
-      "dividend_yield": 6.92
+      "pe": 10.79,
+      "pb": 0.92,
+      "dividend_yield": 6.8
     },
     "6903": {
-      "pe": 8.54,
-      "pb": 3.33,
-      "dividend_yield": 3.86
+      "pe": 8.5,
+      "pb": 3.31,
+      "dividend_yield": 3.88
     },
     "6904": {
-      "pe": 17.4,
-      "pb": 2.24,
-      "dividend_yield": 3.95
+      "pe": 17.61,
+      "pb": 2.26,
+      "dividend_yield": 3.91
     },
     "6907": {
-      "pe": 14.53,
-      "pb": 3.67,
-      "dividend_yield": 0.93
+      "pe": 15.96,
+      "pb": 4.04,
+      "dividend_yield": 0.85
     },
     "6910": {
-      "pe": 18.53,
-      "pb": 1.8,
-      "dividend_yield": 6.47
+      "pe": 18.6,
+      "pb": 1.81,
+      "dividend_yield": 6.45
     },
     "6913": {
       "pe": 14.74,
@@ -3603,14 +3608,14 @@
       "dividend_yield": 2.14
     },
     "6922": {
-      "pe": 19.91,
-      "pb": 5.2,
-      "dividend_yield": 2.06
+      "pe": 21.02,
+      "pb": 5.49,
+      "dividend_yield": 1.96
     },
     "6925": {
-      "pe": 40.52,
-      "pb": 6.06,
-      "dividend_yield": 1.61
+      "pe": 37.42,
+      "pb": 5.6,
+      "dividend_yield": 1.75
     },
     "6929": {
       "pe": null,
@@ -3618,19 +3623,19 @@
       "dividend_yield": 0.0
     },
     "6938": {
-      "pe": 15.42,
-      "pb": 4.48,
-      "dividend_yield": 4.65
+      "pe": 16.21,
+      "pb": 4.7,
+      "dividend_yield": 4.42
     },
     "6945": {
       "pe": null,
-      "pb": 4.93,
+      "pb": 5.29,
       "dividend_yield": 0.0
     },
     "6953": {
-      "pe": 17.04,
-      "pb": 3.11,
-      "dividend_yield": 3.27
+      "pe": 16.48,
+      "pb": 3.01,
+      "dividend_yield": 3.38
     },
     "6961": {
       "pe": 15.2,
@@ -3638,39 +3643,39 @@
       "dividend_yield": 12.9
     },
     "6967": {
-      "pe": 13.9,
-      "pb": 1.56,
-      "dividend_yield": 6.08
+      "pe": 13.95,
+      "pb": 1.57,
+      "dividend_yield": 6.06
     },
     "6968": {
-      "pe": 13.56,
-      "pb": 1.37,
-      "dividend_yield": 4.1
+      "pe": 13.65,
+      "pb": 1.38,
+      "dividend_yield": 4.07
     },
     "6971": {
-      "pe": 10.63,
-      "pb": 0.91,
-      "dividend_yield": 7.16
+      "pe": 10.25,
+      "pb": 0.88,
+      "dividend_yield": 7.43
     },
     "6982": {
       "pe": null,
       "pb": 1.51,
-      "dividend_yield": 5.0
+      "dividend_yield": 4.99
     },
     "6983": {
-      "pe": 115.83,
-      "pb": 4.53,
-      "dividend_yield": 1.3
+      "pe": 113.07,
+      "pb": 4.42,
+      "dividend_yield": 1.33
     },
     "6986": {
-      "pe": 12.01,
-      "pb": 1.55,
-      "dividend_yield": 0.67
+      "pe": 11.57,
+      "pb": 1.49,
+      "dividend_yield": 0.69
     },
     "6996": {
-      "pe": 9.14,
-      "pb": 2.11,
-      "dividend_yield": 6.95
+      "pe": 9.2,
+      "pb": 2.12,
+      "dividend_yield": 6.9
     },
     "6997": {
       "pe": 27.88,
@@ -3679,48 +3684,48 @@
     },
     "7402": {
       "pe": null,
-      "pb": 3.81,
-      "dividend_yield": 0.73
+      "pb": 3.91,
+      "dividend_yield": 0.71
     },
     "7547": {
-      "pe": 20.42,
-      "pb": 1.99,
-      "dividend_yield": 3.02
+      "pe": 19.58,
+      "pb": 1.91,
+      "dividend_yield": 3.15
     },
     "7556": {
-      "pe": 23.05,
-      "pb": 3.24,
-      "dividend_yield": 2.02
+      "pe": 22.63,
+      "pb": 3.18,
+      "dividend_yield": 2.06
     },
     "7584": {
-      "pe": 148.18,
-      "pb": 1.15,
-      "dividend_yield": 1.26
+      "pe": 149.32,
+      "pb": 1.16,
+      "dividend_yield": 1.25
     },
     "7642": {
-      "pe": 20.04,
-      "pb": 1.57,
-      "dividend_yield": 5.94
+      "pe": 19.46,
+      "pb": 1.52,
+      "dividend_yield": 6.12
     },
     "7703": {
-      "pe": 18.15,
-      "pb": 2.27,
-      "dividend_yield": 5.13
+      "pe": 18.28,
+      "pb": 2.28,
+      "dividend_yield": 5.09
     },
     "7704": {
-      "pe": 15.82,
-      "pb": 1.67,
-      "dividend_yield": 3.01
+      "pe": 15.34,
+      "pb": 1.62,
+      "dividend_yield": 3.1
     },
     "7708": {
-      "pe": 11.39,
+      "pe": 11.4,
       "pb": 2.13,
       "dividend_yield": 6.21
     },
     "7709": {
-      "pe": 16.3,
-      "pb": 1.68,
-      "dividend_yield": 2.0
+      "pe": 16.11,
+      "pb": 1.66,
+      "dividend_yield": 2.02
     },
     "7712": {
       "pe": 14.33,
@@ -3728,54 +3733,54 @@
       "dividend_yield": 3.52
     },
     "7713": {
-      "pe": 12.17,
-      "pb": 2.55,
-      "dividend_yield": 5.81
+      "pe": 12.24,
+      "pb": 2.56,
+      "dividend_yield": 5.77
     },
     "7714": {
-      "pe": 23.27,
-      "pb": 7.3,
-      "dividend_yield": 2.4
+      "pe": 23.88,
+      "pb": 7.49,
+      "dividend_yield": 2.34
     },
     "7715": {
-      "pe": 33.17,
-      "pb": 0.78,
-      "dividend_yield": 8.61
+      "pe": 33.49,
+      "pb": 0.79,
+      "dividend_yield": 8.53
     },
     "7716": {
-      "pe": 13.24,
+      "pe": 13.27,
       "pb": 1.01,
-      "dividend_yield": 7.78
+      "dividend_yield": 7.76
     },
     "7717": {
-      "pe": 95.94,
-      "pb": 17.49,
-      "dividend_yield": 0.42
+      "pe": 94.1,
+      "pb": 17.16,
+      "dividend_yield": 0.43
     },
     "7718": {
-      "pe": 8.75,
-      "pb": 1.24,
-      "dividend_yield": 5.69
+      "pe": 8.96,
+      "pb": 1.27,
+      "dividend_yield": 5.56
     },
     "7723": {
       "pe": null,
-      "pb": 1.21,
+      "pb": 1.25,
       "dividend_yield": 0.0
     },
     "7728": {
-      "pe": 60.69,
-      "pb": 8.12,
-      "dividend_yield": 1.18
+      "pe": 59.35,
+      "pb": 7.94,
+      "dividend_yield": 1.21
     },
     "7734": {
-      "pe": 32.27,
-      "pb": 6.65,
-      "dividend_yield": 1.14
+      "pe": 30.6,
+      "pb": 6.31,
+      "dividend_yield": 1.2
     },
     "7738": {
-      "pe": 11.55,
-      "pb": 2.07,
-      "dividend_yield": 6.69
+      "pe": 11.63,
+      "pb": 2.09,
+      "dividend_yield": 6.64
     },
     "7743": {
       "pe": 23.43,
@@ -3783,49 +3788,49 @@
       "dividend_yield": 2.57
     },
     "7744": {
-      "pe": 15.61,
-      "pb": 4.24,
+      "pe": 15.57,
+      "pb": 4.23,
       "dividend_yield": 1.77
     },
     "7747": {
-      "pe": 22.99,
-      "pb": 3.6,
-      "dividend_yield": 3.33
+      "pe": 22.7,
+      "pb": 3.56,
+      "dividend_yield": 3.38
     },
     "7751": {
-      "pe": 31.11,
-      "pb": 9.0,
-      "dividend_yield": 2.1
+      "pe": 30.28,
+      "pb": 8.76,
+      "dividend_yield": 2.15
     },
     "7753": {
-      "pe": 7.24,
-      "pb": 1.34,
-      "dividend_yield": 4.69
+      "pe": 7.39,
+      "pb": 1.36,
+      "dividend_yield": 4.59
     },
     "7757": {
-      "pe": 11.13,
-      "pb": 1.77,
-      "dividend_yield": 10.21
+      "pe": 11.45,
+      "pb": 1.83,
+      "dividend_yield": 9.92
     },
     "7767": {
-      "pe": 21.6,
-      "pb": 3.23,
-      "dividend_yield": 3.0
+      "pe": 20.06,
+      "pb": 3.0,
+      "dividend_yield": 3.23
     },
     "7770": {
-      "pe": 23.1,
-      "pb": 2.14,
-      "dividend_yield": 4.92
+      "pe": 22.93,
+      "pb": 2.12,
+      "dividend_yield": 4.96
     },
     "7772": {
-      "pe": 51.09,
-      "pb": 1.82,
-      "dividend_yield": 2.13
+      "pe": 52.97,
+      "pb": 1.89,
+      "dividend_yield": 2.05
     },
     "7777": {
-      "pe": 61.74,
-      "pb": 2.16,
-      "dividend_yield": 0.88
+      "pe": 66.85,
+      "pb": 2.34,
+      "dividend_yield": 0.81
     },
     "7782": {
       "pe": 10.13,
@@ -3833,29 +3838,34 @@
       "dividend_yield": 9.93
     },
     "7792": {
-      "pe": 17.34,
-      "pb": 2.89,
-      "dividend_yield": 3.72
+      "pe": 18.27,
+      "pb": 3.05,
+      "dividend_yield": 3.53
     },
     "7794": {
-      "pe": 10.3,
-      "pb": 1.48,
-      "dividend_yield": 6.21
+      "pe": 10.28,
+      "pb": 1.47,
+      "dividend_yield": 6.23
+    },
+    "7801": {
+      "pe": 12.11,
+      "pb": 3.11,
+      "dividend_yield": 13.04
     },
     "7805": {
-      "pe": 9.9,
-      "pb": 1.8,
-      "dividend_yield": 10.84
+      "pe": 9.69,
+      "pb": 1.77,
+      "dividend_yield": 11.08
     },
     "7806": {
-      "pe": 19.32,
-      "pb": 1.47,
-      "dividend_yield": 3.79
+      "pe": 19.02,
+      "pb": 1.45,
+      "dividend_yield": 3.85
     },
     "7810": {
-      "pe": 14.25,
-      "pb": 3.2,
-      "dividend_yield": 3.1
+      "pe": 14.17,
+      "pb": 3.18,
+      "dividend_yield": 3.12
     },
     "7811": {
       "pe": 9.64,
@@ -3868,169 +3878,174 @@
       "dividend_yield": 0.0
     },
     "7819": {
-      "pe": 72.37,
-      "pb": 1.78,
-      "dividend_yield": 4.22
+      "pe": 79.56,
+      "pb": 1.96,
+      "dividend_yield": 3.83
     },
     "7820": {
-      "pe": 27.36,
-      "pb": 2.2,
-      "dividend_yield": 2.07
+      "pe": 30.08,
+      "pb": 2.42,
+      "dividend_yield": 1.88
     },
     "7825": {
-      "pe": 31.53,
-      "pb": 1.52,
-      "dividend_yield": 4.0
+      "pe": 34.68,
+      "pb": 1.68,
+      "dividend_yield": 3.64
     },
     "7828": {
-      "pe": 102.12,
-      "pb": 9.85,
-      "dividend_yield": 0.35
+      "pe": 99.37,
+      "pb": 9.58,
+      "dividend_yield": 0.36
     },
     "7839": {
-      "pe": 18.52,
-      "pb": 2.35,
-      "dividend_yield": 5.33
+      "pe": 18.79,
+      "pb": 2.39,
+      "dividend_yield": 5.26
     },
     "7842": {
-      "pe": 14.21,
-      "pb": 1.76,
-      "dividend_yield": 3.9
+      "pe": 13.99,
+      "pb": 1.73,
+      "dividend_yield": 3.97
     },
     "7848": {
-      "pe": 13.14,
-      "pb": 4.42,
-      "dividend_yield": 4.34
+      "pe": 14.45,
+      "pb": 4.86,
+      "dividend_yield": 3.95
     },
     "7856": {
-      "pe": 128.01,
-      "pb": 2.03,
+      "pe": 121.13,
+      "pb": 1.92,
       "dividend_yield": 0.07
     },
     "7869": {
-      "pe": 12.34,
-      "pb": 2.61,
-      "dividend_yield": 4.27
+      "pe": 12.19,
+      "pb": 2.58,
+      "dividend_yield": 4.32
+    },
+    "7872": {
+      "pe": 9.18,
+      "pb": 1.34,
+      "dividend_yield": 5.56
     },
     "7889": {
-      "pe": 7.65,
-      "pb": 1.76,
-      "dividend_yield": 6.7
+      "pe": 7.59,
+      "pb": 1.74,
+      "dividend_yield": 6.75
     },
     "8024": {
       "pe": null,
-      "pb": 1.15,
+      "pb": 1.14,
       "dividend_yield": 0.0
     },
     "8027": {
       "pe": null,
-      "pb": 4.31,
+      "pb": 4.35,
       "dividend_yield": 0.0
     },
     "8032": {
-      "pe": 8.86,
-      "pb": 0.7,
-      "dividend_yield": 4.13
+      "pe": 8.99,
+      "pb": 0.71,
+      "dividend_yield": 4.07
     },
     "8034": {
-      "pe": 16.87,
-      "pb": 1.25,
-      "dividend_yield": 7.82
+      "pe": 16.92,
+      "pb": 1.26,
+      "dividend_yield": 7.79
     },
     "8038": {
       "pe": null,
-      "pb": 2.79,
+      "pb": 2.84,
       "dividend_yield": 0.0
     },
     "8040": {
-      "pe": 125.4,
-      "pb": 2.41,
+      "pe": 123.2,
+      "pb": 2.37,
       "dividend_yield": 0.0
     },
     "8042": {
-      "pe": 20.58,
-      "pb": 2.25,
-      "dividend_yield": 1.53
+      "pe": 20.31,
+      "pb": 2.22,
+      "dividend_yield": 1.55
     },
     "8043": {
-      "pe": 16.64,
-      "pb": 2.02,
-      "dividend_yield": 1.21
+      "pe": 17.49,
+      "pb": 2.12,
+      "dividend_yield": 1.15
     },
     "8044": {
       "pe": null,
-      "pb": 0.61,
+      "pb": 0.67,
       "dividend_yield": 0.0
     },
     "8047": {
       "pe": null,
-      "pb": 3.37,
+      "pb": 3.4,
       "dividend_yield": 0.0
     },
     "8048": {
-      "pe": 14.29,
-      "pb": 2.36,
-      "dividend_yield": 4.83
+      "pe": 14.14,
+      "pb": 2.34,
+      "dividend_yield": 4.88
     },
     "8049": {
-      "pe": 10.4,
+      "pe": 10.38,
       "pb": 0.91,
-      "dividend_yield": 6.76
+      "dividend_yield": 6.78
     },
     "8050": {
-      "pe": 20.1,
-      "pb": 1.56,
-      "dividend_yield": 3.63
+      "pe": 22.07,
+      "pb": 1.72,
+      "dividend_yield": 3.31
     },
     "8054": {
       "pe": null,
-      "pb": 2.37,
+      "pb": 2.3,
       "dividend_yield": 0.0
     },
     "8059": {
       "pe": null,
-      "pb": 1.38,
+      "pb": 1.43,
       "dividend_yield": 0.0
     },
     "8064": {
-      "pe": 38.94,
-      "pb": 3.38,
-      "dividend_yield": 1.27
+      "pe": 39.2,
+      "pb": 3.4,
+      "dividend_yield": 1.26
     },
     "8066": {
       "pe": null,
-      "pb": 0.83,
+      "pb": 0.87,
       "dividend_yield": 0.0
     },
     "8067": {
       "pe": null,
-      "pb": 1.61,
+      "pb": 1.67,
       "dividend_yield": 0.0
     },
     "8068": {
       "pe": null,
-      "pb": 1.01,
+      "pb": 1.02,
       "dividend_yield": 0.0
     },
     "8069": {
-      "pe": 15.1,
-      "pb": 1.89,
-      "dividend_yield": 4.38
+      "pe": 15.43,
+      "pb": 1.93,
+      "dividend_yield": 4.28
     },
     "8071": {
       "pe": null,
-      "pb": 1.29,
+      "pb": 1.37,
       "dividend_yield": 0.0
     },
     "8074": {
-      "pe": 24.04,
-      "pb": 1.73,
-      "dividend_yield": 2.68
+      "pe": 23.13,
+      "pb": 1.66,
+      "dividend_yield": 2.78
     },
     "8076": {
-      "pe": 26.12,
-      "pb": 1.35,
-      "dividend_yield": 4.0
+      "pe": 28.73,
+      "pb": 1.49,
+      "dividend_yield": 3.64
     },
     "8077": {
       "pe": 5.52,
@@ -4039,7 +4054,7 @@
     },
     "8080": {
       "pe": null,
-      "pb": 3.34,
+      "pb": 3.36,
       "dividend_yield": 0.0
     },
     "8083": {
@@ -4049,17 +4064,17 @@
     },
     "8085": {
       "pe": null,
-      "pb": 1.28,
+      "pb": 1.26,
       "dividend_yield": 0.0
     },
     "8086": {
-      "pe": 16.08,
-      "pb": 1.91,
-      "dividend_yield": 2.0
+      "pe": 15.64,
+      "pb": 1.85,
+      "dividend_yield": 2.05
     },
     "8087": {
-      "pe": 106.15,
-      "pb": 0.75,
+      "pe": 110.77,
+      "pb": 0.78,
       "dividend_yield": 0.0
     },
     "8088": {
@@ -4069,16 +4084,16 @@
     },
     "8089": {
       "pe": null,
-      "pb": 1.63,
+      "pb": 1.57,
       "dividend_yield": 0.0
     },
     "8091": {
-      "pe": 14.03,
+      "pe": 13.98,
       "pb": 1.89,
-      "dividend_yield": 2.78
+      "dividend_yield": 2.79
     },
     "8092": {
-      "pe": 38.64,
+      "pe": 38.8,
       "pb": 0.99,
       "dividend_yield": 0.0
     },
@@ -4088,179 +4103,179 @@
       "dividend_yield": 0.0
     },
     "8096": {
-      "pe": 5.88,
-      "pb": 1.92,
-      "dividend_yield": 0.96
+      "pe": 5.69,
+      "pb": 1.85,
+      "dividend_yield": 1.0
     },
     "8097": {
       "pe": null,
-      "pb": 3.13,
+      "pb": 3.12,
       "dividend_yield": 0.0
     },
     "8099": {
-      "pe": 51.27,
-      "pb": 10.46,
-      "dividend_yield": 1.16
+      "pe": 50.57,
+      "pb": 10.32,
+      "dividend_yield": 1.18
     },
     "8102": {
-      "pe": 14.26,
-      "pb": 2.26,
-      "dividend_yield": 2.41
+      "pe": 14.42,
+      "pb": 2.28,
+      "dividend_yield": 2.38
     },
     "8107": {
-      "pe": 7.21,
+      "pe": 7.28,
       "pb": 0.46,
       "dividend_yield": 0.0
     },
     "8109": {
-      "pe": 15.44,
-      "pb": 3.22,
-      "dividend_yield": 3.53
+      "pe": 15.25,
+      "pb": 3.19,
+      "dividend_yield": 3.57
     },
     "8111": {
-      "pe": 65.12,
-      "pb": 4.18,
-      "dividend_yield": 1.12
+      "pe": 62.93,
+      "pb": 4.04,
+      "dividend_yield": 1.16
     },
     "8121": {
       "pe": null,
-      "pb": 1.97,
+      "pb": 1.95,
       "dividend_yield": 0.0
     },
     "8147": {
-      "pe": 19.98,
-      "pb": 2.18,
-      "dividend_yield": 3.6
+      "pe": 20.17,
+      "pb": 2.2,
+      "dividend_yield": 3.57
     },
     "8155": {
-      "pe": 12.57,
-      "pb": 2.18,
-      "dividend_yield": 2.95
+      "pe": 12.03,
+      "pb": 2.08,
+      "dividend_yield": 3.08
     },
     "8171": {
       "pe": null,
-      "pb": 0.95,
+      "pb": 0.94,
       "dividend_yield": 0.0
     },
     "8176": {
-      "pe": 79.33,
-      "pb": 1.17,
+      "pe": 77.0,
+      "pb": 1.14,
       "dividend_yield": 0.0
     },
     "8182": {
-      "pe": 42.86,
-      "pb": 0.81,
-      "dividend_yield": 0.93
+      "pe": 42.06,
+      "pb": 0.79,
+      "dividend_yield": 0.94
     },
     "8227": {
-      "pe": 41.83,
-      "pb": 6.04,
-      "dividend_yield": 0.91
+      "pe": 40.27,
+      "pb": 5.81,
+      "dividend_yield": 0.94
     },
     "8234": {
-      "pe": 111.41,
-      "pb": 3.22,
-      "dividend_yield": 0.56
+      "pe": 122.5,
+      "pb": 3.54,
+      "dividend_yield": 0.51
     },
     "8240": {
-      "pe": 17.66,
+      "pe": 17.73,
       "pb": 0.76,
-      "dividend_yield": 3.56
+      "dividend_yield": 3.54
     },
     "8255": {
-      "pe": 17.45,
-      "pb": 1.13,
-      "dividend_yield": 3.25
+      "pe": 17.61,
+      "pb": 1.14,
+      "dividend_yield": 3.22
     },
     "8272": {
-      "pe": 33.41,
-      "pb": 4.72,
-      "dividend_yield": 1.85
+      "pe": 36.73,
+      "pb": 5.19,
+      "dividend_yield": 1.69
     },
     "8277": {
       "pe": null,
-      "pb": 1.17,
+      "pb": 1.16,
       "dividend_yield": 0.0
     },
     "8279": {
-      "pe": 10.44,
+      "pe": 10.46,
       "pb": 0.89,
-      "dividend_yield": 6.35
+      "dividend_yield": 6.33
     },
     "8284": {
-      "pe": 10.1,
-      "pb": 2.12,
-      "dividend_yield": 6.36
+      "pe": 10.14,
+      "pb": 2.13,
+      "dividend_yield": 6.33
     },
     "8289": {
-      "pe": 25.96,
-      "pb": 1.63,
-      "dividend_yield": 0.37
+      "pe": 24.55,
+      "pb": 1.54,
+      "dividend_yield": 0.39
     },
     "8291": {
       "pe": null,
-      "pb": 5.78,
+      "pb": 6.08,
       "dividend_yield": 0.0
     },
     "8299": {
-      "pe": 4.51,
-      "pb": 2.89,
-      "dividend_yield": 1.49
+      "pe": 4.35,
+      "pb": 2.79,
+      "dividend_yield": 1.54
     },
     "8342": {
-      "pe": 10.11,
-      "pb": 2.49,
-      "dividend_yield": 6.25
+      "pe": 10.32,
+      "pb": 2.54,
+      "dividend_yield": 6.13
     },
     "8349": {
-      "pe": 15.64,
-      "pb": 1.06,
-      "dividend_yield": 4.04
+      "pe": 15.82,
+      "pb": 1.07,
+      "dividend_yield": 3.99
     },
     "8354": {
-      "pe": 6.95,
-      "pb": 0.49,
-      "dividend_yield": 0.8
+      "pe": 7.06,
+      "pb": 0.5,
+      "dividend_yield": 0.79
     },
     "8358": {
-      "pe": 33.87,
-      "pb": 6.91,
-      "dividend_yield": 0.73
+      "pe": 32.08,
+      "pb": 6.55,
+      "dividend_yield": 0.77
     },
     "8383": {
-      "pe": 10.37,
-      "pb": 1.66,
-      "dividend_yield": 4.27
+      "pe": 10.43,
+      "pb": 1.67,
+      "dividend_yield": 4.25
     },
     "8390": {
-      "pe": 7.37,
-      "pb": 1.64,
-      "dividend_yield": 5.54
+      "pe": 7.33,
+      "pb": 1.63,
+      "dividend_yield": 5.57
     },
     "8401": {
-      "pe": 8.49,
-      "pb": 1.25,
-      "dividend_yield": 5.45
+      "pe": 8.44,
+      "pb": 1.24,
+      "dividend_yield": 5.49
     },
     "8403": {
-      "pe": 11.94,
+      "pe": 11.9,
       "pb": 0.72,
-      "dividend_yield": 3.42
+      "dividend_yield": 3.43
     },
     "8409": {
-      "pe": 47.37,
-      "pb": 1.88,
+      "pe": 47.11,
+      "pb": 1.87,
       "dividend_yield": 0.0
     },
     "8410": {
-      "pe": 8.02,
+      "pe": 8.06,
       "pb": 0.42,
-      "dividend_yield": 7.53
+      "dividend_yield": 7.49
     },
     "8415": {
-      "pe": 11.65,
-      "pb": 1.72,
-      "dividend_yield": 2.8
+      "pe": 11.35,
+      "pb": 1.67,
+      "dividend_yield": 2.87
     },
     "8416": {
       "pe": 10.76,
@@ -4268,19 +4283,19 @@
       "dividend_yield": 5.03
     },
     "8421": {
-      "pe": 26.11,
-      "pb": 1.05,
+      "pe": 25.65,
+      "pb": 1.03,
       "dividend_yield": 0.0
     },
     "8423": {
-      "pe": 15.22,
-      "pb": 1.16,
-      "dividend_yield": 4.0
+      "pe": 15.13,
+      "pb": 1.15,
+      "dividend_yield": 4.02
     },
     "8424": {
-      "pe": 9.94,
-      "pb": 1.93,
-      "dividend_yield": 8.08
+      "pe": 10.03,
+      "pb": 1.95,
+      "dividend_yield": 8.0
     },
     "8426": {
       "pe": 14.55,
@@ -4289,103 +4304,103 @@
     },
     "8431": {
       "pe": null,
-      "pb": 2.86,
+      "pb": 2.8,
       "dividend_yield": 0.0
     },
     "8432": {
-      "pe": 11.54,
-      "pb": 1.61,
-      "dividend_yield": 4.14
+      "pe": 11.74,
+      "pb": 1.64,
+      "dividend_yield": 4.07
     },
     "8433": {
-      "pe": 7.31,
-      "pb": 1.04,
-      "dividend_yield": 8.95
+      "pe": 7.24,
+      "pb": 1.03,
+      "dividend_yield": 9.04
     },
     "8435": {
-      "pe": 10.36,
+      "pe": 10.38,
       "pb": 1.85,
-      "dividend_yield": 6.21
+      "dividend_yield": 6.2
     },
     "8436": {
-      "pe": 11.25,
-      "pb": 1.27,
-      "dividend_yield": 6.57
+      "pe": 11.41,
+      "pb": 1.28,
+      "dividend_yield": 6.48
     },
     "8437": {
       "pe": null,
-      "pb": 0.24,
+      "pb": 0.23,
       "dividend_yield": 0.0
     },
     "8440": {
-      "pe": 13.33,
+      "pe": 13.37,
       "pb": 1.35,
       "dividend_yield": 1.11
     },
     "8444": {
       "pe": null,
-      "pb": 18.67,
+      "pb": 18.75,
       "dividend_yield": 0.0
     },
     "8446": {
-      "pe": 9.93,
-      "pb": 1.98,
-      "dividend_yield": 9.96
+      "pe": 9.96,
+      "pb": 1.99,
+      "dividend_yield": 9.93
     },
     "8450": {
       "pe": null,
-      "pb": 1.75,
+      "pb": 1.76,
       "dividend_yield": 0.0
     },
     "8455": {
-      "pe": 30.0,
-      "pb": 1.29,
+      "pe": 30.51,
+      "pb": 1.31,
       "dividend_yield": 0.0
     },
     "8472": {
       "pe": null,
-      "pb": 4.43,
+      "pb": 4.33,
       "dividend_yield": 0.0
     },
     "8477": {
       "pe": null,
-      "pb": 1.62,
+      "pb": 1.58,
       "dividend_yield": 0.0
     },
     "8489": {
-      "pe": 15.26,
-      "pb": 1.29,
+      "pe": 15.37,
+      "pb": 1.3,
       "dividend_yield": 0.0
     },
     "8905": {
-      "pe": 39.52,
-      "pb": 1.53,
-      "dividend_yield": 1.93
+      "pe": 40.97,
+      "pb": 1.58,
+      "dividend_yield": 1.86
     },
     "8906": {
       "pe": null,
-      "pb": 2.08,
+      "pb": 2.19,
       "dividend_yield": 0.0
     },
     "8916": {
-      "pe": 18.01,
-      "pb": 1.13,
-      "dividend_yield": 7.8
+      "pe": 17.57,
+      "pb": 1.1,
+      "dividend_yield": 7.99
     },
     "8917": {
-      "pe": 20.6,
-      "pb": 3.08,
-      "dividend_yield": 4.08
+      "pe": 20.32,
+      "pb": 3.04,
+      "dividend_yield": 4.13
     },
     "8921": {
       "pe": null,
       "pb": 0.49,
-      "dividend_yield": 2.07
+      "dividend_yield": 2.05
     },
     "8923": {
-      "pe": 22.22,
-      "pb": 1.2,
-      "dividend_yield": 5.13
+      "pe": 22.47,
+      "pb": 1.21,
+      "dividend_yield": 5.07
     },
     "8924": {
       "pe": null,
@@ -4398,9 +4413,9 @@
       "dividend_yield": 2.69
     },
     "8928": {
-      "pe": 8.54,
+      "pe": 8.58,
       "pb": 1.0,
-      "dividend_yield": 3.7
+      "dividend_yield": 3.69
     },
     "8929": {
       "pe": null,
@@ -4408,19 +4423,19 @@
       "dividend_yield": 0.0
     },
     "8930": {
-      "pe": 11.98,
-      "pb": 1.62,
-      "dividend_yield": 7.65
+      "pe": 12.0,
+      "pb": 1.63,
+      "dividend_yield": 7.64
     },
     "8931": {
-      "pe": 28.42,
-      "pb": 2.22,
-      "dividend_yield": 4.23
+      "pe": 28.65,
+      "pb": 2.23,
+      "dividend_yield": 4.2
     },
     "8932": {
-      "pe": 16.94,
-      "pb": 2.76,
-      "dividend_yield": 4.04
+      "pe": 15.93,
+      "pb": 2.6,
+      "dividend_yield": 4.29
     },
     "8933": {
       "pe": null,
@@ -4429,56 +4444,56 @@
     },
     "8935": {
       "pe": null,
-      "pb": 2.1,
+      "pb": 2.18,
       "dividend_yield": 0.0
     },
     "8936": {
-      "pe": 9.54,
-      "pb": 1.33,
-      "dividend_yield": 8.34
+      "pe": 9.58,
+      "pb": 1.34,
+      "dividend_yield": 8.31
     },
     "8937": {
       "pe": null,
-      "pb": 4.85,
+      "pb": 4.81,
       "dividend_yield": 0.0
     },
     "8938": {
-      "pe": 10.31,
-      "pb": 0.84,
-      "dividend_yield": 9.49
+      "pe": 10.95,
+      "pb": 0.9,
+      "dividend_yield": 8.93
     },
     "8941": {
-      "pe": 14.91,
+      "pe": 14.88,
       "pb": 1.59,
-      "dividend_yield": 2.35
+      "dividend_yield": 2.36
     },
     "8942": {
-      "pe": 7.21,
-      "pb": 0.67,
-      "dividend_yield": 2.85
+      "pe": 7.08,
+      "pb": 0.66,
+      "dividend_yield": 2.9
     },
     "9949": {
       "pe": null,
-      "pb": 2.19,
-      "dividend_yield": 9.15
+      "pb": 2.18,
+      "dividend_yield": 9.21
     },
     "9950": {
       "pe": null,
-      "pb": 1.11,
+      "pb": 1.12,
       "dividend_yield": 0.0
     },
     "9951": {
-      "pe": 8.69,
-      "pb": 0.78,
-      "dividend_yield": 7.72
+      "pe": 8.77,
+      "pb": 0.79,
+      "dividend_yield": 7.65
     },
     "9960": {
-      "pe": 20.13,
-      "pb": 1.83,
-      "dividend_yield": 4.05
+      "pe": 20.0,
+      "pb": 1.82,
+      "dividend_yield": 4.08
     },
     "9962": {
-      "pe": 19.82,
+      "pe": 19.86,
       "pb": 0.8,
       "dividend_yield": 0.0
     }

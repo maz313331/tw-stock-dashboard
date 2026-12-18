@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 02:08（行情日 2026-12-16）",
+  "updated_at": "2026-12-18 21:39（行情日 2026-12-18）",
   "stocks": [
     {
       "symbol": "00400A",
@@ -69,6 +69,20 @@
       "badge": "中性觀望",
       "excluded": false,
       "exclude_reason": "",
+      "partial_missing": ""
+    },
+    {
+      "symbol": "00418A",
+      "name": "主動復華台灣新星",
+      "close": 8.05,
+      "change_pct": -3.01,
+      "total_score": 2,
+      "fundamental_score": 0,
+      "technical_score": 0,
+      "chip_score": 2,
+      "badge": "資料未齊全（已排除）",
+      "excluded": true,
+      "exclude_reason": "歷史日線不足 60 日",
       "partial_missing": ""
     },
     {
@@ -8138,10 +8152,10 @@
     {
       "symbol": "2890",
       "name": "永豐金",
-      "close": 35.05,
-      "change_pct": -1.41,
-      "total_score": 5,
-      "fundamental_score": 5,
+      "close": 34.5,
+      "change_pct": -3.63,
+      "total_score": 7,
+      "fundamental_score": 7,
       "technical_score": 0,
       "chip_score": 0,
       "badge": "中性觀望",
@@ -11288,11 +11302,11 @@
     {
       "symbol": "3491",
       "name": "昇達科",
-      "close": 1470.0,
-      "change_pct": 2.8,
-      "total_score": 9,
+      "close": 1640.0,
+      "change_pct": 5.47,
+      "total_score": 13,
       "fundamental_score": 7,
-      "technical_score": 2,
+      "technical_score": 6,
       "chip_score": 0,
       "badge": "中性觀望",
       "excluded": false,
