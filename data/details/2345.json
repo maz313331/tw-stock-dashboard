@@ -1,7 +1,7 @@
 {
   "symbol": "2345",
   "name": "智邦",
-  "updated_at": "2026-12-18 02:08（行情日 2026-12-16）",
+  "updated_at": "2026-12-19 01:56（行情日 2026-12-17）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": true,
-        "value": "+10.75%"
+        "value": "+10.57%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -93,33 +93,33 @@
       },
       {
         "label": "KD 黃金交叉",
-        "passed": true,
-        "value": "K:63.4 / D:59.0"
+        "passed": false,
+        "value": "K:72.7 / D:63.6"
       },
       {
         "label": "RSI 多頭趨勢",
-        "passed": false,
-        "value": "RSI14:53.4"
+        "passed": true,
+        "value": "RSI14:60.4"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": true,
-        "value": "DIF:13.91"
+        "value": "DIF:31.12"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:1632.00"
+        "value": "5MA:1661.00"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:1547.83"
+        "value": "20MA:1571.83"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:1547.8/1689.9"
+        "value": "20MA/60MA:1571.8/1689.5"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

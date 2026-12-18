@@ -1,7 +1,7 @@
 {
   "symbol": "5880",
   "name": "合庫金",
-  "updated_at": "2026-12-18 02:08（行情日 2026-12-16）",
+  "updated_at": "2026-12-19 01:56（行情日 2026-12-17）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-2.55%"
+        "value": "-3.55%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:16.9 / D:19.8"
+        "value": "K:13.6 / D:17.7"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:27.5"
+        "value": "RSI14:25.3"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-0.61"
+        "value": "DIF:-0.67"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:25.34"
+        "value": "5MA:24.99"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:26.18"
+        "value": "20MA:26.03"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:26.2/27.1"
+        "value": "20MA/60MA:26.0/27.1"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

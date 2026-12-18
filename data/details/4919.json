@@ -1,17 +1,17 @@
 {
   "symbol": "4919",
   "name": "新唐",
-  "updated_at": "2026-12-18 02:08（行情日 2026-12-16）",
+  "updated_at": "2026-12-19 01:56（行情日 2026-12-17）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
-  "total_score": 7,
+  "total_score": 8,
   "max_score": 30,
   "badge": "中性觀望",
   "trading_note": "資料齊全，請結合進場位置、量價結構、大盤環境與停損紀律綜合判斷。",
   "scores": {
     "fundamental": 3,
-    "technical": 4,
+    "technical": 5,
     "chip": 0
   },
   "metrics_6": {
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": true,
-        "value": "+7.98%"
+        "value": "+8.33%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -93,33 +93,33 @@
       },
       {
         "label": "KD 黃金交叉",
-        "passed": false,
-        "value": "K:38.0 / D:42.8"
+        "passed": true,
+        "value": "K:51.2 / D:45.6"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": true,
-        "value": "RSI14:60.3"
+        "value": "RSI14:64.7"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-2.30"
+        "value": "DIF:-1.64"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:96.82"
+        "value": "5MA:97.62"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:94.18"
+        "value": "20MA:95.11"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:94.2/116.9"
+        "value": "20MA/60MA:95.1/116.5"
       },
       {
         "label": "均線多頭排列 (5>10>20)",
