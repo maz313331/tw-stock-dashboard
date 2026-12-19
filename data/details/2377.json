@@ -1,7 +1,7 @@
 {
   "symbol": "2377",
   "name": "華碩",
-  "updated_at": "2026-12-19 01:56（行情日 2026-12-17）",
+  "updated_at": "2026-12-20 01:24（行情日 2026-12-18）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -78,13 +78,13 @@
     "technical": [
       {
         "label": "收盤價連 3 日漲",
-        "passed": false,
-        "value": "未連3漲"
+        "passed": true,
+        "value": "符合"
       },
       {
         "label": "3 日漲幅大於 5%",
         "passed": true,
-        "value": "+7.30%"
+        "value": "+12.28%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -93,33 +93,33 @@
       },
       {
         "label": "KD 黃金交叉",
-        "passed": true,
-        "value": "K:43.9 / D:39.6"
+        "passed": false,
+        "value": "K:57.1 / D:45.4"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:45.0"
+        "value": "RSI14:46.4"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-5.26"
+        "value": "DIF:-4.48"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:118.90"
+        "value": "5MA:120.70"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:124.90"
+        "value": "20MA:125.50"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:124.9/142.7"
+        "value": "20MA/60MA:125.5/142.3"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

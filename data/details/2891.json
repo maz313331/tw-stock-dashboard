@@ -1,7 +1,7 @@
 {
   "symbol": "2891",
   "name": "中信金",
-  "updated_at": "2026-12-19 01:56（行情日 2026-12-17）",
+  "updated_at": "2026-12-20 01:24（行情日 2026-12-18）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-4.55%"
+        "value": "-4.52%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:18.5 / D:12.6"
+        "value": "K:18.7 / D:14.7"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:2.6"
+        "value": "RSI14:2.4"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-4.34"
+        "value": "DIF:-4.54"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:55.74"
+        "value": "5MA:54.90"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:62.99"
+        "value": "20MA:62.23"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:63.0/69.3"
+        "value": "20MA/60MA:62.2/69.0"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

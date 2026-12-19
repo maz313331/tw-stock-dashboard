@@ -1,17 +1,17 @@
 {
   "symbol": "2379",
   "name": "瑞昱",
-  "updated_at": "2026-12-19 01:56（行情日 2026-12-17）",
+  "updated_at": "2026-12-20 01:24（行情日 2026-12-18）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
-  "total_score": 11,
+  "total_score": 13,
   "max_score": 30,
   "badge": "中性觀望",
   "trading_note": "資料齊全，請結合進場位置、量價結構、大盤環境與停損紀律綜合判斷。",
   "scores": {
     "fundamental": 9,
-    "technical": 2,
+    "technical": 4,
     "chip": 0
   },
   "metrics_6": {
@@ -78,13 +78,13 @@
     "technical": [
       {
         "label": "收盤價連 3 日漲",
-        "passed": false,
-        "value": "未連3漲"
+        "passed": true,
+        "value": "符合"
       },
       {
         "label": "3 日漲幅大於 5%",
-        "passed": false,
-        "value": "+3.50%"
+        "passed": true,
+        "value": "+11.76%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -93,33 +93,33 @@
       },
       {
         "label": "KD 黃金交叉",
-        "passed": true,
-        "value": "K:37.9 / D:32.2"
+        "passed": false,
+        "value": "K:48.5 / D:37.6"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:36.1"
+        "value": "RSI14:44.0"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-19.35"
+        "value": "DIF:-16.22"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:655.60"
+        "value": "5MA:667.60"
       },
       {
         "label": "收盤價大於月線",
-        "passed": false,
-        "value": "20MA:695.55"
+        "passed": true,
+        "value": "20MA:697.30"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:695.5/736.7"
+        "value": "20MA/60MA:697.3/736.1"
       },
       {
         "label": "均線多頭排列 (5>10>20)",
