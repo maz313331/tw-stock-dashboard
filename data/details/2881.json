@@ -1,7 +1,7 @@
 {
   "symbol": "2881",
   "name": "富邦金",
-  "updated_at": "2026-12-20 01:24（行情日 2026-12-18）",
+  "updated_at": "2026-12-23 03:44（行情日 2026-12-21）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": true,
-        "value": "+9.36%"
+        "value": "+5.71%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:56.0 / D:35.1"
+        "value": "K:65.5 / D:45.3"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:35.3"
+        "value": "RSI14:37.2"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-6.32"
+        "value": "DIF:-5.65"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:123.90"
+        "value": "5MA:125.70"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:130.30"
+        "value": "20MA:130.25"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:130.3/146.8"
+        "value": "20MA/60MA:130.2/146.4"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

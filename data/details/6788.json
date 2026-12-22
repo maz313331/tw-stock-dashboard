@@ -1,7 +1,7 @@
 {
   "symbol": "6788",
   "name": "華景電",
-  "updated_at": "2026-12-20 01:24（行情日 2026-12-18）",
+  "updated_at": "2026-12-23 03:44（行情日 2026-12-21）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": true,
-        "value": "+10.17%"
+        "value": "+5.79%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:56.8 / D:39.6"
+        "value": "K:65.9 / D:48.3"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:43.5"
+        "value": "RSI14:40.3"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-12.80"
+        "value": "DIF:-11.36"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:243.10"
+        "value": "5MA:247.90"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:253.32"
+        "value": "20MA:254.03"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:253.3/304.9"
+        "value": "20MA/60MA:254.0/303.5"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

@@ -1,7 +1,7 @@
 {
   "symbol": "2812",
   "name": "台中銀",
-  "updated_at": "2026-12-20 01:24（行情日 2026-12-18）",
+  "updated_at": "2026-12-23 03:44（行情日 2026-12-21）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "+2.37%"
+        "value": "+3.73%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:29.9 / D:20.9"
+        "value": "K:40.9 / D:27.6"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:31.4"
+        "value": "RSI14:37.7"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-0.61"
+        "value": "DIF:-0.57"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:14.88"
+        "value": "5MA:14.92"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:15.67"
+        "value": "20MA:15.65"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:15.7/17.4"
+        "value": "20MA/60MA:15.7/17.3"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

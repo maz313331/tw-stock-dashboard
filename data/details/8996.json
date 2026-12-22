@@ -1,7 +1,7 @@
 {
   "symbol": "8996",
   "name": "高力",
-  "updated_at": "2026-12-20 01:24（行情日 2026-12-18）",
+  "updated_at": "2026-12-23 03:44（行情日 2026-12-21）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,47 +84,47 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": true,
-        "value": "+23.64%"
+        "value": "+22.91%"
       },
       {
         "label": "連 3 日打敗大盤",
-        "passed": true,
-        "value": "符合"
+        "passed": false,
+        "value": "未連3日勝出"
       },
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:69.3 / D:58.2"
+        "value": "K:78.3 / D:64.9"
       },
       {
         "label": "RSI 多頭趨勢",
-        "passed": true,
-        "value": "RSI14:67.0"
+        "passed": false,
+        "value": "RSI14:64.8"
       },
       {
         "label": "MACD 多頭趨勢",
-        "passed": false,
-        "value": "DIF:-1.80"
+        "passed": true,
+        "value": "DIF:13.22"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:1201.00"
+        "value": "5MA:1247.00"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:1132.90"
+        "value": "20MA:1159.75"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:1132.9/1360.3"
+        "value": "20MA/60MA:1159.8/1356.0"
       },
       {
         "label": "均線多頭排列 (5>10>20)",
-        "passed": false,
-        "value": "非多頭排列"
+        "passed": true,
+        "value": "多頭排列"
       }
     ],
     "chip": [

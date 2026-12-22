@@ -1,7 +1,7 @@
 {
   "symbol": "2382",
   "name": "廣達",
-  "updated_at": "2026-12-20 01:24（行情日 2026-12-18）",
+  "updated_at": "2026-12-23 03:44（行情日 2026-12-21）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": true,
-        "value": "+8.70%"
+        "value": "+8.14%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:60.1 / D:42.6"
+        "value": "K:69.3 / D:51.5"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": true,
-        "value": "RSI14:52.5"
+        "value": "RSI14:56.1"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-5.26"
+        "value": "DIF:-3.58"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:267.80"
+        "value": "5MA:271.90"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:270.02"
+        "value": "20MA:271.45"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:270.0/297.8"
+        "value": "20MA/60MA:271.4/296.9"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

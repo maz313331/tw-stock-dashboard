@@ -1,17 +1,17 @@
 {
   "symbol": "2303",
   "name": "聯電",
-  "updated_at": "2026-12-20 01:24（行情日 2026-12-18）",
+  "updated_at": "2026-12-23 03:44（行情日 2026-12-21）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
-  "total_score": 11,
+  "total_score": 12,
   "max_score": 30,
   "badge": "中性觀望",
   "trading_note": "資料齊全，請結合進場位置、量價結構、大盤環境與停損紀律綜合判斷。",
   "scores": {
     "fundamental": 9,
-    "technical": 2,
+    "technical": 3,
     "chip": 0
   },
   "metrics_6": {
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": true,
-        "value": "+7.90%"
+        "value": "+7.26%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:48.8 / D:34.1"
+        "value": "K:62.3 / D:43.5"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:42.0"
+        "value": "RSI14:41.0"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-5.24"
+        "value": "DIF:-4.66"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:83.38"
+        "value": "5MA:84.60"
       },
       {
         "label": "收盤價大於月線",
-        "passed": false,
-        "value": "20MA:88.28"
+        "passed": true,
+        "value": "20MA:88.29"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:88.3/112.3"
+        "value": "20MA/60MA:88.3/111.1"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

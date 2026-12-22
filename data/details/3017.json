@@ -1,7 +1,7 @@
 {
   "symbol": "3017",
   "name": "奇鋐",
-  "updated_at": "2026-12-20 01:24（行情日 2026-12-18）",
+  "updated_at": "2026-12-23 03:44（行情日 2026-12-21）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": true,
-        "value": "+13.61%"
+        "value": "+5.30%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:48.1 / D:34.5"
+        "value": "K:54.4 / D:41.1"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:36.3"
+        "value": "RSI14:38.4"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-111.99"
+        "value": "DIF:-105.71"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:2397.00"
+        "value": "5MA:2427.00"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:2614.75"
+        "value": "20MA:2620.75"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:2614.8/2938.2"
+        "value": "20MA/60MA:2620.8/2923.2"
       },
       {
         "label": "均線多頭排列 (5>10>20)",
