@@ -1971,13 +1971,13 @@
     "last_missing_retry_date": "2026-11-20"
   },
   "2049": {
-    "trade_date": "2026-12-21",
-    "updated_at": "2026-12-23 03:44",
+    "trade_date": "2026-12-23",
+    "updated_at": "2026-12-23 22:40",
     "complete_close_tech": true,
     "complete": false,
     "complete_chips": true,
     "complete_fundamental": true,
-    "last_missing_retry_date": "2026-12-22"
+    "last_missing_retry_date": "2026-12-23"
   },
   "2059": {
     "trade_date": "2026-12-16",
@@ -2124,13 +2124,13 @@
     "last_missing_retry_date": "2026-11-20"
   },
   "2105": {
-    "trade_date": "2026-11-20",
-    "updated_at": "2026-11-24 09:19",
+    "trade_date": "2026-12-23",
+    "updated_at": "2026-12-23 22:40",
     "complete_close_tech": true,
     "complete": false,
     "complete_chips": true,
     "complete_fundamental": true,
-    "last_missing_retry_date": "2026-11-20"
+    "last_missing_retry_date": "2026-12-23"
   },
   "2106": {
     "trade_date": "2026-11-20",
@@ -3138,11 +3138,13 @@
     "complete_chips": true
   },
   "2451": {
-    "trade_date": "2026-11-23",
-    "updated_at": "2026-11-23 10:01",
+    "trade_date": "2026-12-23",
+    "updated_at": "2026-12-23 22:40",
     "complete_close_tech": true,
     "complete": false,
-    "complete_chips": true
+    "complete_chips": true,
+    "complete_fundamental": true,
+    "last_missing_retry_date": "2026-12-23"
   },
   "2453": {
     "trade_date": "2026-11-23",
@@ -3210,13 +3212,13 @@
     "complete_chips": true
   },
   "2464": {
-    "trade_date": "2026-12-21",
-    "updated_at": "2026-12-23 03:44",
+    "trade_date": "2026-12-23",
+    "updated_at": "2026-12-23 22:40",
     "complete_close_tech": true,
     "complete": false,
     "complete_chips": true,
     "complete_fundamental": true,
-    "last_missing_retry_date": "2026-12-22"
+    "last_missing_retry_date": "2026-12-23"
   },
   "2465": {
     "trade_date": "2026-11-23",
@@ -4575,11 +4577,12 @@
     "complete_chips": true
   },
   "3029": {
-    "trade_date": "2026-11-23",
-    "updated_at": "2026-11-23 10:12",
+    "trade_date": "2026-12-23",
+    "updated_at": "2026-12-23 22:40",
     "complete_close_tech": true,
-    "complete": false,
-    "complete_chips": true
+    "complete": true,
+    "complete_chips": true,
+    "complete_fundamental": true
   },
   "3030": {
     "trade_date": "2026-11-23",
@@ -5031,11 +5034,12 @@
     "complete_chips": true
   },
   "3163": {
-    "trade_date": "2026-12-21",
-    "updated_at": "2026-12-23 03:44",
+    "trade_date": "2026-12-23",
+    "updated_at": "2026-12-23 22:40",
     "complete_close_tech": true,
-    "complete": false,
-    "complete_chips": true
+    "complete": true,
+    "complete_chips": true,
+    "complete_fundamental": true
   },
   "3164": {
     "trade_date": "2026-11-23",
@@ -5819,13 +5823,13 @@
     "complete_chips": true
   },
   "3491": {
-    "trade_date": "2026-12-21",
-    "updated_at": "2026-12-23 03:44",
+    "trade_date": "2026-12-23",
+    "updated_at": "2026-12-23 22:40",
     "complete_close_tech": true,
     "complete": false,
     "complete_chips": true,
     "complete_fundamental": true,
-    "last_missing_retry_date": "2026-12-18"
+    "last_missing_retry_date": "2026-12-23"
   },
   "3492": {
     "trade_date": "2026-11-23",
@@ -7436,11 +7440,13 @@
     "complete_chips": true
   },
   "4576": {
-    "trade_date": "2026-12-21",
-    "updated_at": "2026-12-23 03:44",
+    "trade_date": "2026-12-23",
+    "updated_at": "2026-12-23 22:40",
     "complete_close_tech": true,
     "complete": false,
-    "complete_chips": true
+    "complete_chips": true,
+    "complete_fundamental": true,
+    "last_missing_retry_date": "2026-12-23"
   },
   "4577": {
     "trade_date": "2026-11-23",
@@ -8080,11 +8086,12 @@
     "complete_chips": true
   },
   "4979": {
-    "trade_date": "2026-12-21",
-    "updated_at": "2026-12-23 03:44",
+    "trade_date": "2026-12-23",
+    "updated_at": "2026-12-23 22:40",
     "complete_close_tech": true,
-    "complete": false,
-    "complete_chips": true
+    "complete": true,
+    "complete_chips": true,
+    "complete_fundamental": true
   },
   "4989": {
     "trade_date": "2026-11-23",
@@ -10081,11 +10088,13 @@
     "complete_chips": true
   },
   "6245": {
-    "trade_date": "2026-12-21",
-    "updated_at": "2026-12-23 03:44",
+    "trade_date": "2026-12-23",
+    "updated_at": "2026-12-23 22:40",
     "complete_close_tech": true,
     "complete": false,
-    "complete_chips": true
+    "complete_chips": true,
+    "complete_fundamental": true,
+    "last_missing_retry_date": "2026-12-23"
   },
   "6246": {
     "trade_date": "2026-11-23",
@@ -10607,11 +10616,13 @@
     "complete_chips": true
   },
   "6505": {
-    "trade_date": "2026-11-24",
-    "updated_at": "2026-11-26 01:49",
+    "trade_date": "2026-12-23",
+    "updated_at": "2026-12-23 22:40",
     "complete_close_tech": true,
     "complete": false,
-    "complete_chips": true
+    "complete_chips": true,
+    "complete_fundamental": true,
+    "last_missing_retry_date": "2026-12-23"
   },
   "6506": {
     "trade_date": "2026-11-23",
