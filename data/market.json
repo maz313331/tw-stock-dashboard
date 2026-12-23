@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-23 15:19（行情日 2026-12-23）",
+  "updated_at": "2026-12-24 03:24（行情日 2026-12-21）",
   "regime": {
-    "signal": "保守防禦",
-    "suggested_exposure": "30% ~ 45%",
-    "summary": "大盤跌破關鍵均線或波動放大，宜降低持股水位、重防守與嚴設停損。"
+    "signal": "中性偏多",
+    "suggested_exposure": "50% ~ 65%",
+    "summary": "大盤處於多空交錯或短線震盪，建議篩選高分標的並控制單筆追價部位。"
   },
   "tw_index": {
-    "close": 37271.13,
-    "change_pct": -5.69,
-    "ma_status": "均線下方震盪"
+    "close": 39520.69,
+    "change_pct": 2.82,
+    "ma_status": "站上 5MA/20MA"
   },
   "otc_index": {
     "close": 274.35,
@@ -21,8 +21,8 @@
     "total_net": 169.8
   },
   "market_breadth": {
-    "advancing": 1095,
-    "declining": 205,
+    "advancing": 549,
+    "declining": 701,
     "high_score_count": 0,
     "excluded_count": 6
   },
@@ -30,9 +30,9 @@
     {
       "name": "道瓊工業",
       "symbol": "^DJI",
-      "close": 49835.2,
-      "change_pts": 35.37,
-      "change_pct": 0.07,
+      "close": 50014.02,
+      "change_pts": 214.19,
+      "change_pct": 0.43,
       "date": "2026-12-23",
       "source": "yfinance",
       "note": "美股參考"
@@ -40,9 +40,9 @@
     {
       "name": "標普 500",
       "symbol": "^GSPC",
-      "close": 7320.73,
-      "change_pts": -28.43,
-      "change_pct": -0.39,
+      "close": 7356.05,
+      "change_pts": 6.89,
+      "change_pct": 0.09,
       "date": "2026-12-23",
       "source": "yfinance",
       "note": "美股參考"
@@ -50,9 +50,9 @@
     {
       "name": "那斯達克",
       "symbol": "^IXIC",
-      "close": 24793.48,
-      "change_pts": -223.8,
-      "change_pct": -0.89,
+      "close": 24931.8,
+      "change_pts": -85.48,
+      "change_pct": -0.34,
       "date": "2026-12-23",
       "source": "yfinance",
       "note": "科技風向"
@@ -60,15 +60,20 @@
     {
       "name": "費城半導體",
       "symbol": "^SOX",
-      "close": 9625.36,
-      "change_pts": -500.26,
-      "change_pct": -4.94,
+      "close": 9702.5,
+      "change_pts": -423.12,
+      "change_pct": -4.18,
       "date": "2026-12-23",
       "source": "yfinance",
       "note": "2330 連動"
     }
   ],
   "history": [
+    {
+      "date": "2026-06-29",
+      "close": 44999.9,
+      "institutional_net": 0.0
+    },
     {
       "date": "2026-06-30",
       "close": 46125.91,
@@ -662,11 +667,6 @@
     {
       "date": "2026-12-21",
       "close": 39520.69,
-      "institutional_net": 0.0
-    },
-    {
-      "date": "2026-12-23",
-      "close": 37271.13,
       "institutional_net": 0.0
     }
   ]

@@ -1,7 +1,7 @@
 {
   "symbol": "6690",
   "name": "安碁資訊",
-  "updated_at": "2026-12-17 21:59（行情日 2026-12-17）",
+  "updated_at": "2026-12-24 03:24（行情日 2026-12-21）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "籌碼/集保欄位尚未更新或缺漏",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": true,
-        "value": "+5.95%"
+        "value": "+8.07%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:77.3 / D:82.7"
+        "value": "K:82.4 / D:80.9"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": true,
-        "value": "RSI14:77.4"
+        "value": "RSI14:73.9"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": true,
-        "value": "DIF:37.16"
+        "value": "DIF:40.74"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:326.60"
+        "value": "5MA:347.30"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:261.27"
+        "value": "20MA:286.57"
       },
       {
         "label": "月線大於季線",
         "passed": true,
-        "value": "20MA/60MA:261.3/211.0"
+        "value": "20MA/60MA:286.6/219.9"
       },
       {
         "label": "均線多頭排列 (5>10>20)",
