@@ -1,7 +1,7 @@
 {
   "symbol": "2880",
   "name": "華南金",
-  "updated_at": "2026-12-23 03:44（行情日 2026-12-21）",
+  "updated_at": "2026-12-25 03:19（行情日 2026-12-23）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-7.69%"
+        "value": "-4.19%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:11.3 / D:19.4"
+        "value": "K:10.2 / D:14.0"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:24.9"
+        "value": "RSI14:27.1"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-2.45"
+        "value": "DIF:-2.75"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:38.13"
+        "value": "5MA:36.31"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:41.44"
+        "value": "20MA:40.44"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:41.4/46.1"
+        "value": "20MA/60MA:40.4/45.7"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

@@ -1,17 +1,17 @@
 {
   "symbol": "1303",
   "name": "南亞",
-  "updated_at": "2026-12-23 03:44（行情日 2026-12-21）",
+  "updated_at": "2026-12-25 03:19（行情日 2026-12-23）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
-  "total_score": 10,
+  "total_score": 9,
   "max_score": 30,
   "badge": "中性觀望",
   "trading_note": "資料齊全，請結合進場位置、量價結構、大盤環境與停損紀律綜合判斷。",
   "scores": {
     "fundamental": 9,
-    "technical": 1,
+    "technical": 0,
     "chip": 0
   },
   "metrics_6": {
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "+2.55%"
+        "value": "-6.85%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:33.1 / D:28.1"
+        "value": "K:28.7 / D:28.9"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:33.5"
+        "value": "RSI14:25.3"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-17.03"
+        "value": "DIF:-18.81"
       },
       {
         "label": "收盤價大於週線",
-        "passed": true,
-        "value": "5MA:199.20"
+        "passed": false,
+        "value": "5MA:197.60"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:232.72"
+        "value": "20MA:227.68"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:232.7/265.5"
+        "value": "20MA/60MA:227.7/263.9"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

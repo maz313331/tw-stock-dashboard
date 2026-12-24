@@ -1,17 +1,17 @@
 {
   "symbol": "3406",
   "name": "玉晶光",
-  "updated_at": "2026-12-23 03:44（行情日 2026-12-21）",
+  "updated_at": "2026-12-25 03:19（行情日 2026-12-23）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
-  "total_score": 9,
+  "total_score": 7,
   "max_score": 30,
   "badge": "中性觀望",
   "trading_note": "資料齊全，請結合進場位置、量價結構、大盤環境與停損紀律綜合判斷。",
   "scores": {
     "fundamental": 7,
-    "technical": 2,
+    "technical": 0,
     "chip": 0
   },
   "metrics_6": {
@@ -83,8 +83,8 @@
       },
       {
         "label": "3 日漲幅大於 5%",
-        "passed": true,
-        "value": "+9.29%"
+        "passed": false,
+        "value": "-3.11%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:50.5 / D:35.2"
+        "value": "K:59.9 / D:49.3"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:28.0"
+        "value": "RSI14:28.6"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-56.41"
+        "value": "DIF:-49.01"
       },
       {
         "label": "收盤價大於週線",
-        "passed": true,
-        "value": "5MA:657.20"
+        "passed": false,
+        "value": "5MA:681.80"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:713.30"
+        "value": "20MA:709.05"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:713.3/895.2"
+        "value": "20MA/60MA:709.0/887.9"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

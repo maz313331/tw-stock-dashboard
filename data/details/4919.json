@@ -1,7 +1,7 @@
 {
   "symbol": "4919",
   "name": "新唐",
-  "updated_at": "2026-12-23 03:44（行情日 2026-12-21）",
+  "updated_at": "2026-12-25 03:19（行情日 2026-12-23）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": true,
-        "value": "+10.84%"
+        "value": "+14.63%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:72.3 / D:57.3"
+        "value": "K:78.1 / D:69.6"
       },
       {
         "label": "RSI 多頭趨勢",
-        "passed": true,
-        "value": "RSI14:63.7"
+        "passed": false,
+        "value": "RSI14:62.9"
       },
       {
         "label": "MACD 多頭趨勢",
-        "passed": false,
-        "value": "DIF:-0.08"
+        "passed": true,
+        "value": "DIF:2.58"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:102.62"
+        "value": "5MA:112.00"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:97.89"
+        "value": "20MA:101.28"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:97.9/115.8"
+        "value": "20MA/60MA:101.3/115.3"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

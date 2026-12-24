@@ -1,7 +1,7 @@
 {
   "symbol": "2368",
   "name": "金像電",
-  "updated_at": "2026-12-23 03:44（行情日 2026-12-21）",
+  "updated_at": "2026-12-25 03:19（行情日 2026-12-23）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "+1.68%"
+        "value": "-13.68%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:38.0 / D:28.8"
+        "value": "K:29.0 / D:30.8"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:22.9"
+        "value": "RSI14:17.5"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-79.98"
+        "value": "DIF:-83.75"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:667.60"
+        "value": "5MA:659.00"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:805.15"
+        "value": "20MA:778.55"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:805.1/978.0"
+        "value": "20MA/60MA:778.5/961.2"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

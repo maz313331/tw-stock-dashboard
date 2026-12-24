@@ -1,7 +1,7 @@
 {
   "symbol": "6213",
   "name": "聯茂",
-  "updated_at": "2026-12-23 03:44（行情日 2026-12-21）",
+  "updated_at": "2026-12-25 03:19（行情日 2026-12-23）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-2.55%"
+        "value": "-16.77%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:44.1 / D:41.7"
+        "value": "K:27.3 / D:36.3"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:47.6"
+        "value": "RSI14:28.7"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-16.95"
+        "value": "DIF:-24.07"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:469.00"
+        "value": "5MA:454.80"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:478.90"
+        "value": "20MA:479.27"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:478.9/590.1"
+        "value": "20MA/60MA:479.3/585.0"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

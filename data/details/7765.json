@@ -1,7 +1,7 @@
 {
   "symbol": "7765",
   "name": "中華資安",
-  "updated_at": "2026-12-24 03:24（行情日 2026-12-21）",
+  "updated_at": "2026-12-25 03:19（行情日 2026-12-23）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": true,
-        "value": "+21.10%"
+        "value": "+30.81%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:92.8 / D:88.1"
+        "value": "K:95.2 / D:90.4"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": true,
-        "value": "RSI14:85.3"
+        "value": "RSI14:86.3"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": true,
-        "value": "DIF:71.98"
+        "value": "DIF:82.20"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:533.00"
+        "value": "5MA:575.80"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:411.62"
+        "value": "20MA:429.82"
       },
       {
         "label": "月線大於季線",
         "passed": true,
-        "value": "20MA/60MA:411.6/300.5"
+        "value": "20MA/60MA:429.8/307.8"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

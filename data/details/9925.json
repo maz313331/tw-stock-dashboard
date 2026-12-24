@@ -1,7 +1,7 @@
 {
   "symbol": "9925",
   "name": "新保",
-  "updated_at": "2026-12-23 03:44（行情日 2026-12-21）",
+  "updated_at": "2026-12-25 03:19（行情日 2026-12-23）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "+0.00%"
+        "value": "+0.38%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,12 +94,12 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:33.0 / D:34.6"
+        "value": "K:43.9 / D:38.0"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:43.6"
+        "value": "RSI14:47.1"
       },
       {
         "label": "MACD 多頭趨勢",
@@ -109,12 +109,12 @@
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:39.39"
+        "value": "5MA:39.41"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:39.55"
+        "value": "20MA:39.52"
       },
       {
         "label": "月線大於季線",
