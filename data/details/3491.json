@@ -1,17 +1,17 @@
 {
   "symbol": "3491",
   "name": "昇達科",
-  "updated_at": "2026-12-24 03:24（行情日 2026-12-21）",
+  "updated_at": "2026-12-24 22:40（行情日 2026-12-24）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "籌碼/集保欄位尚未更新或缺漏",
-  "total_score": 11,
+  "total_score": 8,
   "max_score": 30,
   "badge": "中性觀望",
   "trading_note": "部分欄位暫缺（三大法人買賣超缺漏或天數不足；融資增減資料缺漏），已依現有資料計分；請結合進場位置、量價結構、大盤環境與停損紀律綜合判斷。",
   "scores": {
     "fundamental": 7,
-    "technical": 4,
+    "technical": 1,
     "chip": 0
   },
   "metrics_6": {
@@ -27,17 +27,17 @@
       {
         "label": "本益比合理",
         "passed": false,
-        "value": "102.14"
+        "value": "103.82"
       },
       {
         "label": "股價淨值比合理",
         "passed": false,
-        "value": "22.37"
+        "value": "22.74"
       },
       {
         "label": "殖利率具吸引力",
         "passed": false,
-        "value": "0.45%"
+        "value": "0.44%"
       },
       {
         "label": "月營收月增",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "+4.18%"
+        "value": "-3.12%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:69.9 / D:58.0"
+        "value": "K:61.9 / D:60.6"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:49.4"
+        "value": "RSI14:46.4"
       },
       {
         "label": "MACD 多頭趨勢",
-        "passed": true,
-        "value": "DIF:41.00"
+        "passed": false,
+        "value": "DIF:34.16"
       },
       {
         "label": "收盤價大於週線",
-        "passed": true,
-        "value": "5MA:1577.00"
+        "passed": false,
+        "value": "5MA:1587.00"
       },
       {
         "label": "收盤價大於月線",
-        "passed": true,
-        "value": "20MA:1540.25"
+        "passed": false,
+        "value": "20MA:1562.25"
       },
       {
         "label": "月線大於季線",
         "passed": true,
-        "value": "20MA/60MA:1540.2/1444.1"
+        "value": "20MA/60MA:1562.2/1444.2"
       },
       {
         "label": "均線多頭排列 (5>10>20)",
@@ -188,9 +188,9 @@
       "財報/ROA/ROE欄位尚未公布或缺漏"
     ],
     "metrics": {
-      "pe": 102.14,
-      "pb": 22.37,
-      "dividend_yield": 0.45,
+      "pe": 103.82,
+      "pb": 22.74,
+      "dividend_yield": 0.44,
       "rev_new_10m": null,
       "rev_mom_pct": 26.5,
       "op_income": 250177333.33,

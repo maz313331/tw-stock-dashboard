@@ -1,17 +1,17 @@
 {
   "symbol": "6526",
   "name": "達發",
-  "updated_at": "2026-12-24 03:24（行情日 2026-12-21）",
+  "updated_at": "2026-12-24 22:40（行情日 2026-12-24）",
   "excluded": false,
   "exclude_reason": "",
-  "partial_missing": "估值資料(PE/PB/殖利率)部分缺漏；月營收資料缺漏或尚未公布；財報/ROA/ROE欄位尚未公布或缺漏；籌碼/集保欄位尚未更新或缺漏",
-  "total_score": 6,
+  "partial_missing": "籌碼/集保欄位尚未更新或缺漏",
+  "total_score": 12,
   "max_score": 30,
   "badge": "中性觀望",
-  "trading_note": "部分欄位暫缺（估值資料(PE/PB/殖利率)部分缺漏；月營收資料缺漏或尚未公布；財報/ROA/ROE欄位尚未公布或缺漏；三大法人買賣超缺漏或天數不足；融資增減資料缺漏），已依現有資料計分；請結合進場位置、量價結構、大盤環境與停損紀律綜合判斷。",
+  "trading_note": "部分欄位暫缺（三大法人買賣超缺漏或天數不足；融資增減資料缺漏），已依現有資料計分；請結合進場位置、量價結構、大盤環境與停損紀律綜合判斷。",
   "scores": {
-    "fundamental": 0,
-    "technical": 6,
+    "fundamental": 7,
+    "technical": 5,
     "chip": 0
   },
   "metrics_6": {
@@ -27,52 +27,52 @@
       {
         "label": "本益比合理",
         "passed": false,
-        "value": "缺漏"
+        "value": "36.03"
       },
       {
         "label": "股價淨值比合理",
         "passed": false,
-        "value": "缺漏"
+        "value": "5.80"
       },
       {
         "label": "殖利率具吸引力",
         "passed": false,
-        "value": "缺漏"
+        "value": "1.95%"
       },
       {
         "label": "月營收月增",
-        "passed": false,
-        "value": "缺漏"
+        "passed": true,
+        "value": "+4.29%"
       },
       {
         "label": "月營收年增",
-        "passed": false,
-        "value": "缺漏"
+        "passed": true,
+        "value": "+58.56%"
       },
       {
         "label": "營業利益為正",
-        "passed": false,
-        "value": "缺漏"
+        "passed": true,
+        "value": "964,364,000"
       },
       {
         "label": "本期淨利為正",
-        "passed": false,
-        "value": "缺漏"
+        "passed": true,
+        "value": "889,944,000"
       },
       {
         "label": "每股盈餘為正",
-        "passed": false,
-        "value": "缺漏"
+        "passed": true,
+        "value": "5.29"
       },
       {
         "label": "ROA 表現穩健",
-        "passed": false,
-        "value": "缺漏"
+        "passed": true,
+        "value": "2.90%"
       },
       {
         "label": "ROE 表現穩健",
-        "passed": false,
-        "value": "缺漏"
+        "passed": true,
+        "value": "3.99%"
       }
     ],
     "technical": [
@@ -83,8 +83,8 @@
       },
       {
         "label": "3 日漲幅大於 5%",
-        "passed": true,
-        "value": "+20.60%"
+        "passed": false,
+        "value": "+3.57%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:82.8 / D:68.0"
+        "value": "K:84.1 / D:77.4"
       },
       {
         "label": "RSI 多頭趨勢",
-        "passed": true,
-        "value": "RSI14:77.1"
+        "passed": false,
+        "value": "RSI14:63.9"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": true,
-        "value": "DIF:35.19"
+        "value": "DIF:45.88"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:811.20"
+        "value": "5MA:861.20"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:728.30"
+        "value": "20MA:753.55"
       },
       {
         "label": "月線大於季線",
-        "passed": false,
-        "value": "20MA/60MA:728.3/740.2"
+        "passed": true,
+        "value": "20MA/60MA:753.5/742.2"
       },
       {
         "label": "均線多頭排列 (5>10>20)",
@@ -181,23 +181,24 @@
     ]
   },
   "fundamental_data": {
-    "complete": false,
+    "complete": true,
     "missing_reasons": [
       "估值資料(PE/PB/殖利率)部分缺漏",
       "月營收資料缺漏或尚未公布",
       "財報/ROA/ROE欄位尚未公布或缺漏"
     ],
     "metrics": {
-      "pe": null,
-      "pb": null,
-      "dividend_yield": null,
+      "pe": 36.03,
+      "pb": 5.8,
+      "dividend_yield": 1.95,
       "rev_new_10m": null,
-      "rev_mom_pct": null,
-      "op_income": null,
-      "net_income": null,
-      "eps": null,
-      "roa_pct": null,
-      "roe_pct": null
+      "rev_mom_pct": 4.29,
+      "op_income": 964364000.0,
+      "net_income": 889944000.0,
+      "eps": 5.29,
+      "roa_pct": 2.9,
+      "roe_pct": 3.99,
+      "rev_yoy_pct": 58.56
     }
   },
   "chip_data": {
@@ -222,9 +223,6 @@
     }
   },
   "missing_reasons": [
-    "估值資料(PE/PB/殖利率)部分缺漏",
-    "月營收資料缺漏或尚未公布",
-    "財報/ROA/ROE欄位尚未公布或缺漏",
     "籌碼/集保欄位尚未更新或缺漏"
   ]
 }

@@ -1,17 +1,17 @@
 {
   "symbol": "3704",
   "name": "合勤控",
-  "updated_at": "2026-12-17 21:59（行情日 2026-12-17）",
+  "updated_at": "2026-12-24 22:40（行情日 2026-12-24）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "籌碼/集保欄位尚未更新或缺漏",
-  "total_score": 15,
+  "total_score": 14,
   "max_score": 30,
   "badge": "中性觀望",
   "trading_note": "部分欄位暫缺（三大法人買賣超缺漏或天數不足；融資增減資料缺漏），已依現有資料計分；請結合進場位置、量價結構、大盤環境與停損紀律綜合判斷。",
   "scores": {
     "fundamental": 8,
-    "technical": 7,
+    "technical": 6,
     "chip": 0
   },
   "metrics_6": {
@@ -84,42 +84,42 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": true,
-        "value": "+10.19%"
+        "value": "+7.68%"
       },
       {
         "label": "連 3 日打敗大盤",
-        "passed": true,
-        "value": "符合"
+        "passed": false,
+        "value": "未連3日勝出"
       },
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:84.1 / D:80.1"
+        "value": "K:87.8 / D:87.0"
       },
       {
         "label": "RSI 多頭趨勢",
-        "passed": true,
-        "value": "RSI14:84.1"
+        "passed": false,
+        "value": "RSI14:80.8"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": true,
-        "value": "DIF:2.27"
+        "value": "DIF:4.57"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:43.75"
+        "value": "5MA:52.69"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:37.95"
+        "value": "20MA:42.96"
       },
       {
         "label": "月線大於季線",
-        "passed": false,
-        "value": "20MA/60MA:38.0/38.3"
+        "passed": true,
+        "value": "20MA/60MA:43.0/39.3"
       },
       {
         "label": "均線多頭排列 (5>10>20)",
