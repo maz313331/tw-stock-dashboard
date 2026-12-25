@@ -1,7 +1,7 @@
 {
   "symbol": "3008",
   "name": "大立光",
-  "updated_at": "2026-12-25 03:19（行情日 2026-12-23）",
+  "updated_at": "2026-12-26 03:07（行情日 2026-12-24）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-4.59%"
+        "value": "-8.40%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:43.6 / D:43.7"
+        "value": "K:38.2 / D:41.8"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:33.3"
+        "value": "RSI14:37.5"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-207.32"
+        "value": "DIF:-211.26"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:4107.00"
+        "value": "5MA:4025.00"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:4232.75"
+        "value": "20MA:4205.00"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:4232.8/5135.3"
+        "value": "20MA/60MA:4205.0/5099.5"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

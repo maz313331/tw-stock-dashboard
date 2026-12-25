@@ -1,7 +1,7 @@
 {
   "symbol": "2886",
   "name": "兆豐金",
-  "updated_at": "2026-12-25 03:19（行情日 2026-12-23）",
+  "updated_at": "2026-12-26 03:07（行情日 2026-12-24）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-4.58%"
+        "value": "-3.72%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:19.8 / D:27.0"
+        "value": "K:20.3 / D:24.8"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:22.1"
+        "value": "RSI14:23.5"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-1.98"
+        "value": "DIF:-2.05"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:44.04"
+        "value": "5MA:43.34"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:46.47"
+        "value": "20MA:46.19"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:46.5/50.5"
+        "value": "20MA/60MA:46.2/50.4"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

@@ -1,7 +1,7 @@
 {
   "symbol": "2646",
   "name": "寶成",
-  "updated_at": "2026-12-25 03:19（行情日 2026-12-23）",
+  "updated_at": "2026-12-26 03:07（行情日 2026-12-24）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-2.29%"
+        "value": "-3.11%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,27 +94,27 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:15.7 / D:23.3"
+        "value": "K:12.8 / D:19.8"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:32.2"
+        "value": "RSI14:31.4"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-0.50"
+        "value": "DIF:-0.51"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:17.48"
+        "value": "5MA:17.35"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:18.05"
+        "value": "20MA:17.96"
       },
       {
         "label": "月線大於季線",

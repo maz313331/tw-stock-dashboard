@@ -1,7 +1,7 @@
 {
   "symbol": "2395",
   "name": "研華",
-  "updated_at": "2026-12-25 03:19（行情日 2026-12-23）",
+  "updated_at": "2026-12-26 03:07（行情日 2026-12-24）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "+4.77%"
+        "value": "-5.39%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:85.4 / D:83.8"
+        "value": "K:83.2 / D:83.6"
       },
       {
         "label": "RSI 多頭趨勢",
-        "passed": false,
-        "value": "RSI14:71.7"
+        "passed": true,
+        "value": "RSI14:74.7"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": true,
-        "value": "DIF:49.19"
+        "value": "DIF:51.29"
       },
       {
         "label": "收盤價大於週線",
-        "passed": true,
-        "value": "5MA:793.20"
+        "passed": false,
+        "value": "5MA:813.40"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:676.75"
+        "value": "20MA:687.65"
       },
       {
         "label": "月線大於季線",
         "passed": true,
-        "value": "20MA/60MA:676.8/659.3"
+        "value": "20MA/60MA:687.6/660.6"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

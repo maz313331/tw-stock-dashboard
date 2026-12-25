@@ -1,17 +1,17 @@
 {
   "symbol": "5274",
   "name": "信驊",
-  "updated_at": "2026-12-25 03:19（行情日 2026-12-23）",
+  "updated_at": "2026-12-26 03:07（行情日 2026-12-24）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
-  "total_score": 8,
+  "total_score": 7,
   "max_score": 30,
   "badge": "中性觀望",
   "trading_note": "資料齊全，請結合進場位置、量價結構、大盤環境與停損紀律綜合判斷。",
   "scores": {
     "fundamental": 7,
-    "technical": 1,
+    "technical": 0,
     "chip": 0
   },
   "metrics_6": {
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-14.63%"
+        "value": "-18.81%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,37 +94,37 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:44.3 / D:52.5"
+        "value": "K:30.2 / D:45.1"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:45.0"
+        "value": "RSI14:36.9"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-98.78"
+        "value": "DIF:-235.42"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:11914.00"
+        "value": "5MA:11279.00"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:11232.75"
+        "value": "20MA:11246.25"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:11232.8/13463.7"
+        "value": "20MA/60MA:11246.2/13301.2"
       },
       {
         "label": "均線多頭排列 (5>10>20)",
-        "passed": true,
-        "value": "多頭排列"
+        "passed": false,
+        "value": "非多頭排列"
       }
     ],
     "chip": [

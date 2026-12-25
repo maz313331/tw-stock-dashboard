@@ -1,7 +1,7 @@
 {
   "symbol": "2618",
   "name": "長榮航",
-  "updated_at": "2026-12-25 03:19（行情日 2026-12-23）",
+  "updated_at": "2026-12-26 03:07（行情日 2026-12-24）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,22 +84,22 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "+1.44%"
+        "value": "-4.30%"
       },
       {
         "label": "連 3 日打敗大盤",
-        "passed": true,
-        "value": "符合"
+        "passed": false,
+        "value": "未連3日勝出"
       },
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:60.6 / D:55.9"
+        "value": "K:57.3 / D:56.3"
       },
       {
         "label": "RSI 多頭趨勢",
-        "passed": false,
-        "value": "RSI14:46.8"
+        "passed": true,
+        "value": "RSI14:52.6"
       },
       {
         "label": "MACD 多頭趨勢",
@@ -114,7 +114,7 @@
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:45.50"
+        "value": "20MA:45.48"
       },
       {
         "label": "月線大於季線",

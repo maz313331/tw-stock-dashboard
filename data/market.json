@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 15:18（行情日 2026-12-24）",
+  "updated_at": "2026-12-26 03:07（行情日 2026-12-24）",
   "regime": {
     "signal": "保守防禦",
     "suggested_exposure": "30% ~ 45%",
@@ -21,8 +21,8 @@
     "total_net": 169.8
   },
   "market_breadth": {
-    "advancing": 244,
-    "declining": 1051,
+    "advancing": 876,
+    "declining": 362,
     "high_score_count": 0,
     "excluded_count": 6
   },

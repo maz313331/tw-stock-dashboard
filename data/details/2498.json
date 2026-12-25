@@ -1,7 +1,7 @@
 {
   "symbol": "2498",
   "name": "宏達電",
-  "updated_at": "2026-12-25 03:19（行情日 2026-12-23）",
+  "updated_at": "2026-12-26 03:07（行情日 2026-12-24）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,42 +84,42 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "+2.69%"
+        "value": "-1.35%"
       },
       {
         "label": "連 3 日打敗大盤",
-        "passed": true,
-        "value": "符合"
+        "passed": false,
+        "value": "未連3日勝出"
       },
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:66.7 / D:51.8"
+        "value": "K:72.6 / D:58.7"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:38.4"
+        "value": "RSI14:41.8"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-0.76"
+        "value": "DIF:-0.66"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:32.32"
+        "value": "5MA:32.62"
       },
       {
         "label": "收盤價大於月線",
-        "passed": false,
-        "value": "20MA:32.65"
+        "passed": true,
+        "value": "20MA:32.69"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:32.6/36.4"
+        "value": "20MA/60MA:32.7/36.2"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

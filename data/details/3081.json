@@ -1,7 +1,7 @@
 {
   "symbol": "3081",
   "name": "聯亞",
-  "updated_at": "2026-12-25 03:19（行情日 2026-12-23）",
+  "updated_at": "2026-12-26 03:07（行情日 2026-12-24）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-10.03%"
+        "value": "-18.67%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:39.1 / D:40.4"
+        "value": "K:30.4 / D:37.0"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:33.0"
+        "value": "RSI14:35.5"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-117.10"
+        "value": "DIF:-126.10"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:1494.00"
+        "value": "5MA:1439.00"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:1553.00"
+        "value": "20MA:1540.00"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:1553.0/2059.8"
+        "value": "20MA/60MA:1540.0/2037.0"
       },
       {
         "label": "均線多頭排列 (5>10>20)",
