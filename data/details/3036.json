@@ -1,7 +1,7 @@
 {
   "symbol": "3036",
   "name": "文曄",
-  "updated_at": "2026-12-26 03:07（行情日 2026-12-24）",
+  "updated_at": "2026-12-30 00:04（行情日 2026-12-28）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": true,
-        "value": "+13.79%"
+        "value": "+16.97%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:88.8 / D:77.3"
+        "value": "K:92.6 / D:82.4"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": true,
-        "value": "RSI14:74.6"
+        "value": "RSI14:82.2"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": true,
-        "value": "DIF:4.90"
+        "value": "DIF:7.50"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:197.30"
+        "value": "5MA:203.30"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:176.47"
+        "value": "20MA:179.03"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:176.5/190.7"
+        "value": "20MA/60MA:179.0/191.0"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

@@ -1,7 +1,7 @@
 {
   "symbol": "5876",
   "name": "上海商銀",
-  "updated_at": "2026-12-26 03:07（行情日 2026-12-24）",
+  "updated_at": "2026-12-30 00:04（行情日 2026-12-28）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-2.46%"
+        "value": "-1.70%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,27 +94,27 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:34.3 / D:37.9"
+        "value": "K:30.7 / D:35.5"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:39.9"
+        "value": "RSI14:40.8"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-0.43"
+        "value": "DIF:-0.48"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:50.14"
+        "value": "5MA:49.93"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:50.68"
+        "value": "20MA:50.65"
       },
       {
         "label": "月線大於季線",

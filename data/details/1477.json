@@ -1,7 +1,7 @@
 {
   "symbol": "1477",
   "name": "儒鴻",
-  "updated_at": "2026-12-26 03:07（行情日 2026-12-24）",
+  "updated_at": "2026-12-30 00:04（行情日 2026-12-28）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "+0.00%"
+        "value": "-3.02%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:83.0 / D:83.5"
+        "value": "K:79.8 / D:82.3"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": true,
-        "value": "RSI14:68.9"
+        "value": "RSI14:70.7"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": true,
-        "value": "DIF:17.62"
+        "value": "DIF:16.85"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:294.50"
+        "value": "5MA:292.30"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:269.85"
+        "value": "20MA:272.55"
       },
       {
         "label": "月線大於季線",
         "passed": true,
-        "value": "20MA/60MA:269.9/230.6"
+        "value": "20MA/60MA:272.6/232.2"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

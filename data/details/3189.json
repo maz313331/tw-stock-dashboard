@@ -1,7 +1,7 @@
 {
   "symbol": "3189",
   "name": "景碩",
-  "updated_at": "2026-12-26 03:07（行情日 2026-12-24）",
+  "updated_at": "2026-12-30 00:04（行情日 2026-12-28）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-17.05%"
+        "value": "-9.53%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:19.3 / D:24.5"
+        "value": "K:19.0 / D:22.6"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:21.2"
+        "value": "RSI14:24.8"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-73.60"
+        "value": "DIF:-73.33"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:389.50"
+        "value": "5MA:378.50"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:475.18"
+        "value": "20MA:466.57"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:475.2/716.2"
+        "value": "20MA/60MA:466.6/706.0"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

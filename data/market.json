@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-29 15:38（行情日 2026-12-29）",
+  "updated_at": "2026-12-30 00:04（行情日 2026-12-28）",
   "regime": {
-    "signal": "中性偏多",
-    "suggested_exposure": "50% ~ 65%",
-    "summary": "大盤處於多空交錯或短線震盪，建議篩選高分標的並控制單筆追價部位。"
+    "signal": "保守防禦",
+    "suggested_exposure": "30% ~ 45%",
+    "summary": "大盤跌破關鍵均線或波動放大，宜降低持股水位、重防守與嚴設停損。"
   },
   "tw_index": {
-    "close": 38774.44,
-    "change_pct": 2.39,
-    "ma_status": "站上 5MA/20MA"
+    "close": 37870.34,
+    "change_pct": -0.45,
+    "ma_status": "均線下方震盪"
   },
   "otc_index": {
     "close": 274.35,
@@ -30,9 +30,9 @@
     {
       "name": "道瓊工業",
       "symbol": "^DJI",
-      "close": 50450.04,
-      "change_pts": -31.88,
-      "change_pct": -0.06,
+      "close": 50398.99,
+      "change_pts": -82.93,
+      "change_pct": -0.16,
       "date": "2026-12-29",
       "source": "yfinance",
       "note": "美股參考"
@@ -40,9 +40,9 @@
     {
       "name": "標普 500",
       "symbol": "^GSPC",
-      "close": 7405.35,
-      "change_pts": -13.62,
-      "change_pct": -0.18,
+      "close": 7396.9,
+      "change_pts": -22.07,
+      "change_pct": -0.3,
       "date": "2026-12-29",
       "source": "yfinance",
       "note": "美股參考"
@@ -50,9 +50,9 @@
     {
       "name": "那斯達克",
       "symbol": "^IXIC",
-      "close": 25071.13,
-      "change_pts": -19.5,
-      "change_pct": -0.08,
+      "close": 25032.86,
+      "change_pts": -57.77,
+      "change_pct": -0.23,
       "date": "2026-12-29",
       "source": "yfinance",
       "note": "科技風向"
@@ -60,15 +60,20 @@
     {
       "name": "費城半導體",
       "symbol": "^SOX",
-      "close": 9734.39,
-      "change_pts": -90.68,
-      "change_pct": -0.92,
+      "close": 9719.41,
+      "change_pts": -105.66,
+      "change_pct": -1.08,
       "date": "2026-12-29",
       "source": "yfinance",
       "note": "2330 連動"
     }
   ],
   "history": [
+    {
+      "date": "2026-07-03",
+      "close": 46780.62,
+      "institutional_net": 0.0
+    },
     {
       "date": "2026-07-06",
       "close": 46556.39,
@@ -662,11 +667,6 @@
     {
       "date": "2026-12-28",
       "close": 37870.34,
-      "institutional_net": 0.0
-    },
-    {
-      "date": "2026-12-29",
-      "close": 38774.44,
       "institutional_net": 0.0
     }
   ]

@@ -1,7 +1,7 @@
 {
   "symbol": "5388",
   "name": "中磊",
-  "updated_at": "2026-12-26 03:07（行情日 2026-12-24）",
+  "updated_at": "2026-12-30 00:04（行情日 2026-12-28）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": true,
-        "value": "+29.13%"
+        "value": "+20.71%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:96.5 / D:91.0"
+        "value": "K:96.2 / D:92.7"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": true,
-        "value": "RSI14:90.9"
+        "value": "RSI14:94.7"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": true,
-        "value": "DIF:7.09"
+        "value": "DIF:8.72"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:93.32"
+        "value": "5MA:100.40"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:76.11"
+        "value": "20MA:78.33"
       },
       {
         "label": "月線大於季線",
         "passed": true,
-        "value": "20MA/60MA:76.1/72.9"
+        "value": "20MA/60MA:78.3/73.5"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

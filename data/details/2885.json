@@ -1,7 +1,7 @@
 {
   "symbol": "2885",
   "name": "元大金",
-  "updated_at": "2026-12-26 03:07（行情日 2026-12-24）",
+  "updated_at": "2026-12-30 00:04（行情日 2026-12-28）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-3.33%"
+        "value": "-2.55%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:62.7 / D:52.8"
+        "value": "K:63.5 / D:56.4"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:35.7"
+        "value": "RSI14:39.1"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-2.16"
+        "value": "DIF:-2.13"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:58.62"
+        "value": "5MA:58.42"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:60.62"
+        "value": "20MA:60.33"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:60.6/66.2"
+        "value": "20MA/60MA:60.3/66.0"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

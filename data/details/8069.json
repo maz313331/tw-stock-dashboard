@@ -1,7 +1,7 @@
 {
   "symbol": "8069",
   "name": "元太",
-  "updated_at": "2026-12-26 03:07（行情日 2026-12-24）",
+  "updated_at": "2026-12-30 00:04（行情日 2026-12-28）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-0.68%"
+        "value": "-0.34%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:75.4 / D:74.7"
+        "value": "K:77.8 / D:75.7"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": true,
-        "value": "RSI14:64.5"
+        "value": "RSI14:75.2"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": true,
-        "value": "DIF:2.26"
+        "value": "DIF:2.79"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:143.90"
+        "value": "5MA:145.90"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:132.93"
+        "value": "20MA:134.07"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:132.9/140.4"
+        "value": "20MA/60MA:134.1/140.5"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

@@ -1,7 +1,7 @@
 {
   "symbol": "1326",
   "name": "台化",
-  "updated_at": "2026-12-26 03:07（行情日 2026-12-24）",
+  "updated_at": "2026-12-30 00:04（行情日 2026-12-28）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "+0.67%"
+        "value": "+2.23%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:67.8 / D:53.5"
+        "value": "K:71.8 / D:59.6"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:39.6"
+        "value": "RSI14:44.4"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-2.07"
+        "value": "DIF:-1.90"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:59.04"
+        "value": "5MA:59.42"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:60.75"
+        "value": "20MA:60.62"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:60.8/67.6"
+        "value": "20MA/60MA:60.6/67.5"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

@@ -1,7 +1,7 @@
 {
   "symbol": "2834",
   "name": "臺企銀",
-  "updated_at": "2026-12-26 03:07（行情日 2026-12-24）",
+  "updated_at": "2026-12-30 00:04（行情日 2026-12-28）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-1.27%"
+        "value": "-1.59%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,12 +94,12 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:46.5 / D:39.1"
+        "value": "K:46.5 / D:41.6"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:28.6"
+        "value": "RSI14:30.8"
       },
       {
         "label": "MACD 多頭趨勢",
@@ -109,17 +109,17 @@
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:15.66"
+        "value": "5MA:15.62"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:16.00"
+        "value": "20MA:15.95"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:16.0/17.0"
+        "value": "20MA/60MA:16.0/16.9"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

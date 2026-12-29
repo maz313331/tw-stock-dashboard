@@ -1,7 +1,7 @@
 {
   "symbol": "3037",
   "name": "欣興",
-  "updated_at": "2026-12-26 03:07（行情日 2026-12-24）",
+  "updated_at": "2026-12-30 00:04（行情日 2026-12-28）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-13.82%"
+        "value": "-5.63%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:32.8 / D:36.9"
+        "value": "K:29.7 / D:34.5"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:27.7"
+        "value": "RSI14:32.1"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-53.93"
+        "value": "DIF:-54.71"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:592.60"
+        "value": "5MA:576.60"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:661.35"
+        "value": "20MA:656.70"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:661.4/857.1"
+        "value": "20MA/60MA:656.7/846.8"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

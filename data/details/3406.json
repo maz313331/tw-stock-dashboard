@@ -1,7 +1,7 @@
 {
   "symbol": "3406",
   "name": "玉晶光",
-  "updated_at": "2026-12-26 03:07（行情日 2026-12-24）",
+  "updated_at": "2026-12-30 00:04（行情日 2026-12-28）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-4.69%"
+        "value": "-6.76%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:57.7 / D:52.1"
+        "value": "K:58.6 / D:54.3"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:31.7"
+        "value": "RSI14:43.1"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-47.98"
+        "value": "DIF:-45.67"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:674.60"
+        "value": "5MA:671.80"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:703.20"
+        "value": "20MA:700.90"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:703.2/884.0"
+        "value": "20MA/60MA:700.9/880.2"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

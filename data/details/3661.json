@@ -1,17 +1,17 @@
 {
   "symbol": "3661",
   "name": "世芯-KY",
-  "updated_at": "2026-12-26 03:07（行情日 2026-12-24）",
+  "updated_at": "2026-12-30 00:04（行情日 2026-12-28）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
-  "total_score": 9,
+  "total_score": 8,
   "max_score": 30,
   "badge": "中性觀望",
   "trading_note": "資料齊全，請結合進場位置、量價結構、大盤環境與停損紀律綜合判斷。",
   "scores": {
     "fundamental": 7,
-    "technical": 2,
+    "technical": 1,
     "chip": 0
   },
   "metrics_6": {
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-12.14%"
+        "value": "-18.33%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,37 +94,37 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:54.3 / D:62.7"
+        "value": "K:38.3 / D:54.6"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:48.0"
+        "value": "RSI14:44.5"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:172.11"
+        "value": "DIF:121.23"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:4454.00"
+        "value": "5MA:4299.00"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:4185.50"
+        "value": "20MA:4196.25"
       },
       {
         "label": "月線大於季線",
         "passed": true,
-        "value": "20MA/60MA:4185.5/3836.1"
+        "value": "20MA/60MA:4196.2/3837.2"
       },
       {
         "label": "均線多頭排列 (5>10>20)",
-        "passed": true,
-        "value": "多頭排列"
+        "passed": false,
+        "value": "非多頭排列"
       }
     ],
     "chip": [

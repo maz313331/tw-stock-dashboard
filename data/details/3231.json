@@ -1,17 +1,17 @@
 {
   "symbol": "3231",
   "name": "緯創",
-  "updated_at": "2026-12-26 03:07（行情日 2026-12-24）",
+  "updated_at": "2026-12-30 00:04（行情日 2026-12-28）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
-  "total_score": 10,
+  "total_score": 11,
   "max_score": 30,
   "badge": "中性觀望",
   "trading_note": "資料齊全，請結合進場位置、量價結構、大盤環境與停損紀律綜合判斷。",
   "scores": {
     "fundamental": 10,
-    "technical": 0,
+    "technical": 1,
     "chip": 0
   },
   "metrics_6": {
@@ -84,42 +84,42 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-3.61%"
+        "value": "-1.01%"
       },
       {
         "label": "連 3 日打敗大盤",
-        "passed": false,
-        "value": "未連3日勝出"
+        "passed": true,
+        "value": "符合"
       },
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:59.6 / D:49.8"
+        "value": "K:62.9 / D:54.2"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:34.0"
+        "value": "RSI14:38.7"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-5.53"
+        "value": "DIF:-5.33"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:147.90"
+        "value": "5MA:147.50"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:154.15"
+        "value": "20MA:153.38"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:154.2/169.2"
+        "value": "20MA/60MA:153.4/168.5"
       },
       {
         "label": "均線多頭排列 (5>10>20)",
