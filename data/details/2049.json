@@ -1,7 +1,7 @@
 {
   "symbol": "2049",
   "name": "上銀",
-  "updated_at": "2026-12-30 00:04（行情日 2026-12-28）",
+  "updated_at": "2026-12-30 22:53（行情日 2026-12-30）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "籌碼/集保欄位尚未更新或缺漏",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-6.45%"
+        "value": "-2.15%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:79.7 / D:75.5"
+        "value": "K:78.6 / D:78.0"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:65.5"
+        "value": "RSI14:64.2"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": true,
-        "value": "DIF:23.88"
+        "value": "DIF:25.87"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:390.30"
+        "value": "5MA:388.40"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:325.73"
+        "value": "20MA:334.55"
       },
       {
         "label": "月線大於季線",
         "passed": true,
-        "value": "20MA/60MA:325.7/312.1"
+        "value": "20MA/60MA:334.6/314.0"
       },
       {
         "label": "均線多頭排列 (5>10>20)",
