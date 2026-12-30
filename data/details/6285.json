@@ -1,7 +1,7 @@
 {
   "symbol": "6285",
   "name": "啟碁",
-  "updated_at": "2026-12-30 00:04（行情日 2026-12-28）",
+  "updated_at": "2026-12-31 03:59（行情日 2026-12-29）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-6.26%"
+        "value": "-6.03%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:75.2 / D:78.1"
+        "value": "K:71.8 / D:76.0"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:71.9"
+        "value": "RSI14:71.7"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": true,
-        "value": "DIF:18.83"
+        "value": "DIF:18.52"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:275.80"
+        "value": "5MA:273.40"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:230.35"
+        "value": "20MA:232.80"
       },
       {
         "label": "月線大於季線",
         "passed": true,
-        "value": "20MA/60MA:230.3/220.9"
+        "value": "20MA/60MA:232.8/221.4"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

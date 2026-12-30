@@ -1,7 +1,7 @@
 {
   "symbol": "3661",
   "name": "世芯-KY",
-  "updated_at": "2026-12-30 00:04（行情日 2026-12-28）",
+  "updated_at": "2026-12-31 03:59（行情日 2026-12-29）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-18.33%"
+        "value": "-8.21%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:38.3 / D:54.6"
+        "value": "K:29.1 / D:46.1"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:44.5"
+        "value": "RSI14:44.1"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:121.23"
+        "value": "DIF:83.56"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:4299.00"
+        "value": "5MA:4131.00"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:4196.25"
+        "value": "20MA:4191.50"
       },
       {
         "label": "月線大於季線",
         "passed": true,
-        "value": "20MA/60MA:4196.2/3837.2"
+        "value": "20MA/60MA:4191.5/3838.8"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

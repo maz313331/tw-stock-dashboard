@@ -2,7 +2,7 @@
   "symbol": "00929",
   "name": "復華台灣科技優息",
   "asset_type": "ETF",
-  "updated_at": "2026-12-30 00:04（行情日 2026-12-28）",
+  "updated_at": "2026-12-31 03:59（行情日 2026-12-29）",
   "excluded": false,
   "exclude_reason": "ETF 獨立追蹤模式（不適用個股財報與估值評分）",
   "notice": "ETF 獨立追蹤模式：目前技術架構為「均線糾結震盪」，RSI(14)=60.9，近 20 日報酬 -8.01%。ETF 不適用個股財報(EPS/ROE)與本益比評分。",
@@ -103,7 +103,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-1.50%"
+        "value": "+2.45%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -113,22 +113,22 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:72.8 / D:66.6"
+        "value": "K:79.7 / D:71.0"
       },
       {
         "label": "RSI 多頭趨勢",
-        "passed": true,
-        "value": "RSI14:54.3"
+        "passed": false,
+        "value": "RSI14:54.0"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-0.41"
+        "value": "DIF:-0.33"
       },
       {
         "label": "收盤價大於週線",
-        "passed": false,
-        "value": "5MA:23.09"
+        "passed": true,
+        "value": "5MA:23.13"
       },
       {
         "label": "收盤價大於月線",
@@ -138,7 +138,7 @@
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:22.9/25.6"
+        "value": "20MA/60MA:22.9/25.5"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

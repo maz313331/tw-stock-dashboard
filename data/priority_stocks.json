@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T04:32:52.273544+08:00",
-  "as_of_date": "2026-12-30",
+  "generated_at": "2026-12-31T03:59:05.290336+08:00",
+  "as_of_date": "2026-12-31",
   "market_stats_source": "twse_tpex_openapi",
   "rules": {
     "top_amount_n": 60,
@@ -9,10 +9,10 @@
     "max_total": 150
   },
   "fixed_core_count": 65,
-  "dynamic_amount_added": 41,
-  "dynamic_volume_added": 14,
-  "dynamic_added_count": 55,
-  "total_count": 120,
+  "dynamic_amount_added": 39,
+  "dynamic_volume_added": 15,
+  "dynamic_added_count": 54,
+  "total_count": 119,
   "trimmed_by_max_total": false,
   "items": [
     {
@@ -26,8 +26,8 @@
         "top_amount",
         "top_volume"
       ],
-      "trade_amount": 8022107184.0,
-      "trade_volume_lots": 90452.18
+      "trade_amount": 7432397257.0,
+      "trade_volume_lots": 82152.06
     },
     {
       "symbol": "0056",
@@ -36,11 +36,10 @@
       "name": "元大高股息",
       "category": "ETF",
       "tags": [
-        "core",
-        "top_volume"
+        "core"
       ],
-      "trade_amount": 1367084166.0,
-      "trade_volume_lots": 30760.57
+      "trade_amount": 1000199185.0,
+      "trade_volume_lots": 22062.15
     },
     {
       "symbol": "00878",
@@ -49,11 +48,10 @@
       "name": "國泰永續高股息",
       "category": "ETF",
       "tags": [
-        "core",
-        "top_volume"
+        "core"
       ],
-      "trade_amount": 1014553962.0,
-      "trade_volume_lots": 36822.2
+      "trade_amount": 716577812.0,
+      "trade_volume_lots": 25524.67
     },
     {
       "symbol": "00919",
@@ -65,8 +63,8 @@
         "core",
         "top_volume"
       ],
-      "trade_amount": 1282337562.0,
-      "trade_volume_lots": 49267.12
+      "trade_amount": 1138911997.0,
+      "trade_volume_lots": 43380.44
     },
     {
       "symbol": "006208",
@@ -77,8 +75,8 @@
       "tags": [
         "core"
       ],
-      "trade_amount": 677995091.0,
-      "trade_volume_lots": 3396.06
+      "trade_amount": 542881825.0,
+      "trade_volume_lots": 2665.36
     },
     {
       "symbol": "00713",
@@ -89,8 +87,8 @@
       "tags": [
         "core"
       ],
-      "trade_amount": 277612780.0,
-      "trade_volume_lots": 4822.94
+      "trade_amount": 156517634.0,
+      "trade_volume_lots": 2709.51
     },
     {
       "symbol": "00929",
@@ -99,11 +97,10 @@
       "name": "復華台灣科技優息",
       "category": "ETF",
       "tags": [
-        "core",
-        "top_volume"
+        "core"
       ],
-      "trade_amount": 657576154.0,
-      "trade_volume_lots": 28917.75
+      "trade_amount": 443287820.0,
+      "trade_volume_lots": 19084.13
     },
     {
       "symbol": "00631L",
@@ -116,8 +113,8 @@
         "top_amount",
         "top_volume"
       ],
-      "trade_amount": 7631193335.0,
-      "trade_volume_lots": 330388.04
+      "trade_amount": 7666379345.0,
+      "trade_volume_lots": 317896.24
     },
     {
       "symbol": "00981A",
@@ -127,10 +124,11 @@
       "category": "ETF",
       "tags": [
         "core",
+        "top_amount",
         "top_volume"
       ],
-      "trade_amount": 2512702254.0,
-      "trade_volume_lots": 130339.07
+      "trade_amount": 3266838575.0,
+      "trade_volume_lots": 161859.2
     },
     {
       "symbol": "00406A",
@@ -143,8 +141,8 @@
         "top_amount",
         "top_volume"
       ],
-      "trade_amount": 4083494018.0,
-      "trade_volume_lots": 686259.24
+      "trade_amount": 3285855763.0,
+      "trade_volume_lots": 531256.95
     },
     {
       "symbol": "1216",
@@ -155,8 +153,8 @@
       "tags": [
         "core"
       ],
-      "trade_amount": 468228151.0,
-      "trade_volume_lots": 6091.0
+      "trade_amount": 445869586.0,
+      "trade_volume_lots": 5796.47
     },
     {
       "symbol": "1229",
@@ -167,8 +165,8 @@
       "tags": [
         "core"
       ],
-      "trade_amount": 195674277.0,
-      "trade_volume_lots": 4629.67
+      "trade_amount": 129164934.0,
+      "trade_volume_lots": 3013.76
     },
     {
       "symbol": "1477",
@@ -179,8 +177,8 @@
       "tags": [
         "core"
       ],
-      "trade_amount": 254685974.0,
-      "trade_volume_lots": 882.81
+      "trade_amount": 306456830.0,
+      "trade_volume_lots": 1088.7
     },
     {
       "symbol": "1711",
@@ -191,8 +189,8 @@
       "tags": [
         "core"
       ],
-      "trade_amount": 50946081.0,
-      "trade_volume_lots": 1731.31
+      "trade_amount": 45401963.0,
+      "trade_volume_lots": 1518.63
     },
     {
       "symbol": "2312",
@@ -203,8 +201,8 @@
       "tags": [
         "core"
       ],
-      "trade_amount": 102668939.0,
-      "trade_volume_lots": 4236.8
+      "trade_amount": 486102719.0,
+      "trade_volume_lots": 19142.8
     },
     {
       "symbol": "2337",
@@ -215,8 +213,8 @@
       "tags": [
         "core"
       ],
-      "trade_amount": 671194633.0,
-      "trade_volume_lots": 11503.06
+      "trade_amount": 943459399.0,
+      "trade_volume_lots": 15717.68
     },
     {
       "symbol": "2377",
@@ -227,8 +225,8 @@
       "tags": [
         "core"
       ],
-      "trade_amount": 1181373430.0,
-      "trade_volume_lots": 9551.18
+      "trade_amount": 1121075472.0,
+      "trade_volume_lots": 8946.75
     },
     {
       "symbol": "2379",
@@ -240,8 +238,8 @@
         "core",
         "top_amount"
       ],
-      "trade_amount": 10554805456.0,
-      "trade_volume_lots": 12018.64
+      "trade_amount": 8298707665.0,
+      "trade_volume_lots": 9240.19
     },
     {
       "symbol": "2395",
@@ -250,10 +248,11 @@
       "name": "研華",
       "category": "TECH_AI",
       "tags": [
-        "core"
+        "core",
+        "top_amount"
       ],
-      "trade_amount": 2680494721.0,
-      "trade_volume_lots": 3327.21
+      "trade_amount": 3344779477.0,
+      "trade_volume_lots": 4023.78
     },
     {
       "symbol": "2492",
@@ -262,10 +261,11 @@
       "name": "華新科",
       "category": "ALL_USERS_CORE",
       "tags": [
-        "core"
+        "core",
+        "top_amount"
       ],
-      "trade_amount": 1692704428.0,
-      "trade_volume_lots": 8171.38
+      "trade_amount": 3041818284.0,
+      "trade_volume_lots": 13612.18
     },
     {
       "symbol": "2539",
@@ -276,8 +276,8 @@
       "tags": [
         "core"
       ],
-      "trade_amount": 7630798.0,
-      "trade_volume_lots": 267.25
+      "trade_amount": 13861444.0,
+      "trade_volume_lots": 479.25
     },
     {
       "symbol": "2618",
@@ -286,11 +286,10 @@
       "name": "長榮航",
       "category": "ALL_USERS_CORE",
       "tags": [
-        "core",
-        "top_volume"
+        "core"
       ],
-      "trade_amount": 1289971062.0,
-      "trade_volume_lots": 28164.83
+      "trade_amount": 549387458.0,
+      "trade_volume_lots": 11966.52
     },
     {
       "symbol": "2646",
@@ -301,8 +300,8 @@
       "tags": [
         "core"
       ],
-      "trade_amount": 47706881.0,
-      "trade_volume_lots": 2821.95
+      "trade_amount": 34142704.0,
+      "trade_volume_lots": 2028.9
     },
     {
       "symbol": "2885",
@@ -313,8 +312,8 @@
       "tags": [
         "core"
       ],
-      "trade_amount": 519791740.0,
-      "trade_volume_lots": 9003.22
+      "trade_amount": 593877215.0,
+      "trade_volume_lots": 10097.24
     },
     {
       "symbol": "2887",
@@ -326,8 +325,8 @@
         "core",
         "top_volume"
       ],
-      "trade_amount": 1606794238.0,
-      "trade_volume_lots": 51277.12
+      "trade_amount": 859056958.0,
+      "trade_volume_lots": 27221.11
     },
     {
       "symbol": "3380",
@@ -338,8 +337,8 @@
       "tags": [
         "core"
       ],
-      "trade_amount": 186597026.0,
-      "trade_volume_lots": 5985.83
+      "trade_amount": 102282246.0,
+      "trade_volume_lots": 3315.58
     },
     {
       "symbol": "4906",
@@ -350,8 +349,8 @@
       "tags": [
         "core"
       ],
-      "trade_amount": 333465621.0,
-      "trade_volume_lots": 9453.03
+      "trade_amount": 215964846.0,
+      "trade_volume_lots": 6079.19
     },
     {
       "symbol": "4919",
@@ -362,8 +361,8 @@
       "tags": [
         "core"
       ],
-      "trade_amount": 1326018027.0,
-      "trade_volume_lots": 11628.51
+      "trade_amount": 1298447186.0,
+      "trade_volume_lots": 11000.49
     },
     {
       "symbol": "7769",
@@ -374,8 +373,8 @@
       "tags": [
         "core"
       ],
-      "trade_amount": 1591501945.0,
-      "trade_volume_lots": 667.75
+      "trade_amount": 1710504770.0,
+      "trade_volume_lots": 674.24
     },
     {
       "symbol": "8046",
@@ -387,8 +386,8 @@
         "core",
         "top_amount"
       ],
-      "trade_amount": 4626497203.0,
-      "trade_volume_lots": 10279.66
+      "trade_amount": 6111909872.0,
+      "trade_volume_lots": 12522.41
     },
     {
       "symbol": "2330",
@@ -400,8 +399,8 @@
         "core",
         "top_amount"
       ],
-      "trade_amount": 40952143831.0,
-      "trade_volume_lots": 19343.79
+      "trade_amount": 38658130412.0,
+      "trade_volume_lots": 18055.41
     },
     {
       "symbol": "2303",
@@ -414,8 +413,8 @@
         "top_amount",
         "top_volume"
       ],
-      "trade_amount": 4779567597.0,
-      "trade_volume_lots": 58732.21
+      "trade_amount": 4623405616.0,
+      "trade_volume_lots": 54820.28
     },
     {
       "symbol": "6285",
@@ -427,8 +426,8 @@
         "core",
         "top_amount"
       ],
-      "trade_amount": 6801527023.0,
-      "trade_volume_lots": 25736.5
+      "trade_amount": 6053863731.0,
+      "trade_volume_lots": 22789.4
     },
     {
       "symbol": "2317",
@@ -437,10 +436,12 @@
       "name": "鴻海",
       "category": "TECH_AI",
       "tags": [
-        "core"
+        "core",
+        "top_amount",
+        "top_volume"
       ],
-      "trade_amount": 2812006807.0,
-      "trade_volume_lots": 12610.28
+      "trade_amount": 6376592141.0,
+      "trade_volume_lots": 28058.39
     },
     {
       "symbol": "2454",
@@ -452,8 +453,8 @@
         "core",
         "top_amount"
       ],
-      "trade_amount": 20181221634.0,
-      "trade_volume_lots": 5777.48
+      "trade_amount": 20382947660.0,
+      "trade_volume_lots": 5608.94
     },
     {
       "symbol": "2383",
@@ -465,8 +466,8 @@
         "core",
         "top_amount"
       ],
-      "trade_amount": 10438032075.0,
-      "trade_volume_lots": 3316.88
+      "trade_amount": 9761351825.0,
+      "trade_volume_lots": 2841.58
     },
     {
       "symbol": "2382",
@@ -475,11 +476,10 @@
       "name": "廣達",
       "category": "TECH_AI",
       "tags": [
-        "core",
-        "top_amount"
+        "core"
       ],
-      "trade_amount": 3868137626.0,
-      "trade_volume_lots": 13367.94
+      "trade_amount": 2545648058.0,
+      "trade_volume_lots": 8789.0
     },
     {
       "symbol": "3231",
@@ -490,8 +490,8 @@
       "tags": [
         "core"
       ],
-      "trade_amount": 2612299771.0,
-      "trade_volume_lots": 17926.42
+      "trade_amount": 2872886117.0,
+      "trade_volume_lots": 19332.66
     },
     {
       "symbol": "6669",
@@ -503,8 +503,8 @@
         "core",
         "top_amount"
       ],
-      "trade_amount": 4548079685.0,
-      "trade_volume_lots": 2862.67
+      "trade_amount": 3825663695.0,
+      "trade_volume_lots": 2348.88
     },
     {
       "symbol": "2353",
@@ -513,10 +513,11 @@
       "name": "宏碁",
       "category": "TECH_AI",
       "tags": [
-        "core"
+        "core",
+        "top_volume"
       ],
-      "trade_amount": 318840268.0,
-      "trade_volume_lots": 10897.65
+      "trade_amount": 1184926055.0,
+      "trade_volume_lots": 38454.76
     },
     {
       "symbol": "2356",
@@ -527,8 +528,8 @@
       "tags": [
         "core"
       ],
-      "trade_amount": 617402241.0,
-      "trade_volume_lots": 15019.37
+      "trade_amount": 360321455.0,
+      "trade_volume_lots": 8657.15
     },
     {
       "symbol": "3017",
@@ -540,8 +541,8 @@
         "core",
         "top_amount"
       ],
-      "trade_amount": 10265793195.0,
-      "trade_volume_lots": 4309.56
+      "trade_amount": 8298623625.0,
+      "trade_volume_lots": 3311.19
     },
     {
       "symbol": "2368",
@@ -553,8 +554,8 @@
         "core",
         "top_amount"
       ],
-      "trade_amount": 4961045168.0,
-      "trade_volume_lots": 8322.18
+      "trade_amount": 4815292481.0,
+      "trade_volume_lots": 7578.65
     },
     {
       "symbol": "2327",
@@ -566,8 +567,8 @@
         "core",
         "top_amount"
       ],
-      "trade_amount": 5649565047.0,
-      "trade_volume_lots": 17568.43
+      "trade_amount": 6894301405.0,
+      "trade_volume_lots": 20228.38
     },
     {
       "symbol": "6415",
@@ -578,8 +579,8 @@
       "tags": [
         "core"
       ],
-      "trade_amount": 396391419.0,
-      "trade_volume_lots": 1271.71
+      "trade_amount": 326184561.0,
+      "trade_volume_lots": 1019.05
     },
     {
       "symbol": "8069",
@@ -590,8 +591,8 @@
       "tags": [
         "core"
       ],
-      "trade_amount": 1121660500.0,
-      "trade_volume_lots": 7423.0
+      "trade_amount": 979287000.0,
+      "trade_volume_lots": 6596.0
     },
     {
       "symbol": "8096",
@@ -602,8 +603,8 @@
       "tags": [
         "core"
       ],
-      "trade_amount": 31388600.0,
-      "trade_volume_lots": 627.0
+      "trade_amount": 19814600.0,
+      "trade_volume_lots": 394.0
     },
     {
       "symbol": "3406",
@@ -614,8 +615,8 @@
       "tags": [
         "core"
       ],
-      "trade_amount": 2085397419.0,
-      "trade_volume_lots": 3175.79
+      "trade_amount": 2073999009.0,
+      "trade_volume_lots": 2946.46
     },
     {
       "symbol": "2881",
@@ -624,11 +625,10 @@
       "name": "富邦金",
       "category": "FINANCE",
       "tags": [
-        "core",
-        "top_amount"
+        "core"
       ],
-      "trade_amount": 2917912611.0,
-      "trade_volume_lots": 23921.48
+      "trade_amount": 980831713.0,
+      "trade_volume_lots": 7813.2
     },
     {
       "symbol": "2882",
@@ -639,8 +639,8 @@
       "tags": [
         "core"
       ],
-      "trade_amount": 1901077788.0,
-      "trade_volume_lots": 20208.66
+      "trade_amount": 760307848.0,
+      "trade_volume_lots": 8061.06
     },
     {
       "symbol": "2886",
@@ -652,8 +652,8 @@
         "core",
         "top_volume"
       ],
-      "trade_amount": 1864054524.0,
-      "trade_volume_lots": 44282.65
+      "trade_amount": 1819230345.0,
+      "trade_volume_lots": 42910.25
     },
     {
       "symbol": "2891",
@@ -666,8 +666,8 @@
         "top_amount",
         "top_volume"
       ],
-      "trade_amount": 7831160271.0,
-      "trade_volume_lots": 140520.24
+      "trade_amount": 3339803454.0,
+      "trade_volume_lots": 58193.46
     },
     {
       "symbol": "2883",
@@ -678,8 +678,8 @@
       "tags": [
         "core"
       ],
-      "trade_amount": 644877274.0,
-      "trade_volume_lots": 22572.79
+      "trade_amount": 627531663.0,
+      "trade_volume_lots": 21727.03
     },
     {
       "symbol": "2834",
@@ -690,8 +690,8 @@
       "tags": [
         "core"
       ],
-      "trade_amount": 188688226.0,
-      "trade_volume_lots": 12168.79
+      "trade_amount": 166934244.0,
+      "trade_volume_lots": 10774.44
     },
     {
       "symbol": "2812",
@@ -702,8 +702,8 @@
       "tags": [
         "core"
       ],
-      "trade_amount": 70516620.0,
-      "trade_volume_lots": 4678.94
+      "trade_amount": 65146142.0,
+      "trade_volume_lots": 4321.87
     },
     {
       "symbol": "2851",
@@ -714,8 +714,8 @@
       "tags": [
         "core"
       ],
-      "trade_amount": 468900681.0,
-      "trade_volume_lots": 9651.75
+      "trade_amount": 199850662.0,
+      "trade_volume_lots": 4089.59
     },
     {
       "symbol": "5880",
@@ -726,8 +726,8 @@
       "tags": [
         "core"
       ],
-      "trade_amount": 182201329.0,
-      "trade_volume_lots": 7480.48
+      "trade_amount": 187277760.0,
+      "trade_volume_lots": 7694.9
     },
     {
       "symbol": "5876",
@@ -738,8 +738,8 @@
       "tags": [
         "core"
       ],
-      "trade_amount": 187266516.0,
-      "trade_volume_lots": 3813.58
+      "trade_amount": 157958092.0,
+      "trade_volume_lots": 3175.12
     },
     {
       "symbol": "1301",
@@ -750,8 +750,8 @@
       "tags": [
         "core"
       ],
-      "trade_amount": 442025944.0,
-      "trade_volume_lots": 7516.09
+      "trade_amount": 817770601.0,
+      "trade_volume_lots": 13649.49
     },
     {
       "symbol": "1303",
@@ -764,8 +764,8 @@
         "top_amount",
         "top_volume"
       ],
-      "trade_amount": 8891532913.0,
-      "trade_volume_lots": 49438.85
+      "trade_amount": 12107933996.0,
+      "trade_volume_lots": 64491.06
     },
     {
       "symbol": "1326",
@@ -776,8 +776,8 @@
       "tags": [
         "core"
       ],
-      "trade_amount": 410071823.0,
-      "trade_volume_lots": 6846.52
+      "trade_amount": 1241254129.0,
+      "trade_volume_lots": 19768.98
     },
     {
       "symbol": "9925",
@@ -788,8 +788,8 @@
       "tags": [
         "core"
       ],
-      "trade_amount": 15221039.0,
-      "trade_volume_lots": 387.01
+      "trade_amount": 9363325.0,
+      "trade_volume_lots": 238.09
     },
     {
       "symbol": "3711",
@@ -801,8 +801,8 @@
         "core",
         "top_amount"
       ],
-      "trade_amount": 7080404891.0,
-      "trade_volume_lots": 14234.24
+      "trade_amount": 5158638023.0,
+      "trade_volume_lots": 9963.14
     },
     {
       "symbol": "2498",
@@ -813,8 +813,8 @@
       "tags": [
         "core"
       ],
-      "trade_amount": 77376952.0,
-      "trade_volume_lots": 2392.25
+      "trade_amount": 39270158.0,
+      "trade_volume_lots": 1213.27
     },
     {
       "symbol": "6788",
@@ -825,8 +825,8 @@
       "tags": [
         "core"
       ],
-      "trade_amount": 46874500.0,
-      "trade_volume_lots": 180.0
+      "trade_amount": 33915000.0,
+      "trade_volume_lots": 130.0
     },
     {
       "symbol": "3105",
@@ -838,8 +838,33 @@
         "top_amount",
         "top_volume"
       ],
-      "trade_amount": 17287618000.0,
-      "trade_volume_lots": 30646.0
+      "trade_amount": 15355548000.0,
+      "trade_volume_lots": 27406.0
+    },
+    {
+      "symbol": "6488",
+      "ticker": "6488.TWO",
+      "market": "TPEx",
+      "name": "環球晶",
+      "category": "DYNAMIC_AMOUNT",
+      "tags": [
+        "top_amount"
+      ],
+      "trade_amount": 13473965000.0,
+      "trade_volume_lots": 22790.0
+    },
+    {
+      "symbol": "3189",
+      "ticker": "3189.TW",
+      "market": "TWSE",
+      "name": "景碩",
+      "category": "DYNAMIC_AMOUNT",
+      "tags": [
+        "top_amount",
+        "top_volume"
+      ],
+      "trade_amount": 10919373841.0,
+      "trade_volume_lots": 28450.22
     },
     {
       "symbol": "2464",
@@ -851,153 +876,8 @@
         "top_amount",
         "top_volume"
       ],
-      "trade_amount": 14824383744.0,
-      "trade_volume_lots": 75136.58
-    },
-    {
-      "symbol": "3661",
-      "ticker": "3661.TW",
-      "market": "TWSE",
-      "name": "世芯-KY",
-      "category": "DYNAMIC_AMOUNT",
-      "tags": [
-        "top_amount"
-      ],
-      "trade_amount": 13383160520.0,
-      "trade_volume_lots": 3438.0
-    },
-    {
-      "symbol": "3037",
-      "ticker": "3037.TW",
-      "market": "TWSE",
-      "name": "欣興",
-      "category": "DYNAMIC_AMOUNT",
-      "tags": [
-        "top_amount"
-      ],
-      "trade_amount": 12921466597.0,
-      "trade_volume_lots": 23393.33
-    },
-    {
-      "symbol": "3443",
-      "ticker": "3443.TW",
-      "market": "TWSE",
-      "name": "創意",
-      "category": "DYNAMIC_AMOUNT",
-      "tags": [
-        "top_amount"
-      ],
-      "trade_amount": 10781724735.0,
-      "trade_volume_lots": 1742.68
-    },
-    {
-      "symbol": "2308",
-      "ticker": "2308.TW",
-      "market": "TWSE",
-      "name": "台達電",
-      "category": "DYNAMIC_AMOUNT",
-      "tags": [
-        "top_amount"
-      ],
-      "trade_amount": 9580476635.0,
-      "trade_volume_lots": 9218.31
-    },
-    {
-      "symbol": "3653",
-      "ticker": "3653.TW",
-      "market": "TWSE",
-      "name": "健策",
-      "category": "DYNAMIC_AMOUNT",
-      "tags": [
-        "top_amount"
-      ],
-      "trade_amount": 9284920210.0,
-      "trade_volume_lots": 1840.07
-    },
-    {
-      "symbol": "7765",
-      "ticker": "7765.TW",
-      "market": "TWSE",
-      "name": "中華資安",
-      "category": "DYNAMIC_AMOUNT",
-      "tags": [
-        "top_amount"
-      ],
-      "trade_amount": 9210432955.0,
-      "trade_volume_lots": 13874.84
-    },
-    {
-      "symbol": "8299",
-      "ticker": "8299.TWO",
-      "market": "TPEx",
-      "name": "群聯",
-      "category": "DYNAMIC_AMOUNT",
-      "tags": [
-        "top_amount"
-      ],
-      "trade_amount": 7958280000.0,
-      "trade_volume_lots": 4530.0
-    },
-    {
-      "symbol": "3529",
-      "ticker": "3529.TWO",
-      "market": "TPEx",
-      "name": "力旺",
-      "category": "DYNAMIC_AMOUNT",
-      "tags": [
-        "top_amount"
-      ],
-      "trade_amount": 7763110000.0,
-      "trade_volume_lots": 1988.0
-    },
-    {
-      "symbol": "3081",
-      "ticker": "3081.TWO",
-      "market": "TPEx",
-      "name": "聯亞",
-      "category": "DYNAMIC_AMOUNT",
-      "tags": [
-        "top_amount"
-      ],
-      "trade_amount": 7474140000.0,
-      "trade_volume_lots": 5538.0
-    },
-    {
-      "symbol": "5388",
-      "ticker": "5388.TW",
-      "market": "TWSE",
-      "name": "中磊",
-      "category": "DYNAMIC_AMOUNT",
-      "tags": [
-        "top_amount",
-        "top_volume"
-      ],
-      "trade_amount": 7459057664.0,
-      "trade_volume_lots": 67527.11
-    },
-    {
-      "symbol": "2345",
-      "ticker": "2345.TW",
-      "market": "TWSE",
-      "name": "智邦",
-      "category": "DYNAMIC_AMOUNT",
-      "tags": [
-        "top_amount"
-      ],
-      "trade_amount": 6937540080.0,
-      "trade_volume_lots": 4315.39
-    },
-    {
-      "symbol": "3008",
-      "ticker": "3008.TW",
-      "market": "TWSE",
-      "name": "大立光",
-      "category": "DYNAMIC_AMOUNT",
-      "tags": [
-        "top_amount"
-      ],
-      "trade_amount": 6638980415.0,
-      "trade_volume_lots": 1664.64
+      "trade_amount": 10603367960.0,
+      "trade_volume_lots": 53907.38
     },
     {
       "symbol": "6213",
@@ -1008,82 +888,56 @@
       "tags": [
         "top_amount"
       ],
-      "trade_amount": 6450076826.0,
-      "trade_volume_lots": 15938.52
+      "trade_amount": 10382599204.0,
+      "trade_volume_lots": 24435.22
     },
     {
-      "symbol": "2408",
-      "ticker": "2408.TW",
+      "symbol": "3037",
+      "ticker": "3037.TW",
       "market": "TWSE",
-      "name": "南亞科",
+      "name": "欣興",
       "category": "DYNAMIC_AMOUNT",
       "tags": [
         "top_amount"
       ],
-      "trade_amount": 6267418922.0,
-      "trade_volume_lots": 23457.68
+      "trade_amount": 10161398979.0,
+      "trade_volume_lots": 16866.6
     },
     {
-      "symbol": "3036",
-      "ticker": "3036.TW",
+      "symbol": "2308",
+      "ticker": "2308.TW",
       "market": "TWSE",
-      "name": "文曄",
-      "category": "DYNAMIC_AMOUNT",
-      "tags": [
-        "top_amount",
-        "top_volume"
-      ],
-      "trade_amount": 6184600482.0,
-      "trade_volume_lots": 28326.89
-    },
-    {
-      "symbol": "2049",
-      "ticker": "2049.TW",
-      "market": "TWSE",
-      "name": "上銀",
+      "name": "台達電",
       "category": "DYNAMIC_AMOUNT",
       "tags": [
         "top_amount"
       ],
-      "trade_amount": 6108327181.0,
-      "trade_volume_lots": 15908.2
+      "trade_amount": 10013744820.0,
+      "trade_volume_lots": 9169.88
     },
     {
-      "symbol": "2359",
-      "ticker": "2359.TW",
+      "symbol": "7765",
+      "ticker": "7765.TW",
       "market": "TWSE",
-      "name": "所羅門",
-      "category": "DYNAMIC_AMOUNT",
-      "tags": [
-        "top_amount",
-        "top_volume"
-      ],
-      "trade_amount": 6072253975.0,
-      "trade_volume_lots": 48070.82
-    },
-    {
-      "symbol": "3189",
-      "ticker": "3189.TW",
-      "market": "TWSE",
-      "name": "景碩",
+      "name": "中華資安",
       "category": "DYNAMIC_AMOUNT",
       "tags": [
         "top_amount"
       ],
-      "trade_amount": 5689493568.0,
-      "trade_volume_lots": 16249.22
+      "trade_amount": 9642957958.0,
+      "trade_volume_lots": 14649.4
     },
     {
-      "symbol": "6446",
-      "ticker": "6446.TW",
+      "symbol": "3443",
+      "ticker": "3443.TW",
       "market": "TWSE",
-      "name": "藥華藥",
+      "name": "創意",
       "category": "DYNAMIC_AMOUNT",
       "tags": [
         "top_amount"
       ],
-      "trade_amount": 5203943400.0,
-      "trade_volume_lots": 3632.34
+      "trade_amount": 9632999370.0,
+      "trade_volume_lots": 1485.43
     },
     {
       "symbol": "2313",
@@ -1095,33 +949,143 @@
         "top_amount",
         "top_volume"
       ],
-      "trade_amount": 5041695672.0,
-      "trade_volume_lots": 29078.97
+      "trade_amount": 9568522203.0,
+      "trade_volume_lots": 51242.42
     },
     {
-      "symbol": "3702",
-      "ticker": "3702.TW",
+      "symbol": "3661",
+      "ticker": "3661.TW",
       "market": "TWSE",
-      "name": "大聯大",
+      "name": "世芯-KY",
+      "category": "DYNAMIC_AMOUNT",
+      "tags": [
+        "top_amount"
+      ],
+      "trade_amount": 9553738760.0,
+      "trade_volume_lots": 2464.3
+    },
+    {
+      "symbol": "3529",
+      "ticker": "3529.TWO",
+      "market": "TPEx",
+      "name": "力旺",
+      "category": "DYNAMIC_AMOUNT",
+      "tags": [
+        "top_amount"
+      ],
+      "trade_amount": 8662100000.0,
+      "trade_volume_lots": 2174.0
+    },
+    {
+      "symbol": "2408",
+      "ticker": "2408.TW",
+      "market": "TWSE",
+      "name": "南亞科",
       "category": "DYNAMIC_AMOUNT",
       "tags": [
         "top_amount",
         "top_volume"
       ],
-      "trade_amount": 5002329946.0,
-      "trade_volume_lots": 51956.31
+      "trade_amount": 8559614765.0,
+      "trade_volume_lots": 30264.12
     },
     {
-      "symbol": "3324",
-      "ticker": "3324.TWO",
-      "market": "TPEx",
-      "name": "雙鴻",
+      "symbol": "4958",
+      "ticker": "4958.TW",
+      "market": "TWSE",
+      "name": "臻鼎-KY",
+      "category": "DYNAMIC_AMOUNT",
+      "tags": [
+        "top_amount",
+        "top_volume"
+      ],
+      "trade_amount": 8119942904.0,
+      "trade_volume_lots": 30302.51
+    },
+    {
+      "symbol": "3653",
+      "ticker": "3653.TW",
+      "market": "TWSE",
+      "name": "健策",
       "category": "DYNAMIC_AMOUNT",
       "tags": [
         "top_amount"
       ],
-      "trade_amount": 4924980000.0,
-      "trade_volume_lots": 5703.0
+      "trade_amount": 7922360000.0,
+      "trade_volume_lots": 1452.94
+    },
+    {
+      "symbol": "3008",
+      "ticker": "3008.TW",
+      "market": "TWSE",
+      "name": "大立光",
+      "category": "DYNAMIC_AMOUNT",
+      "tags": [
+        "top_amount"
+      ],
+      "trade_amount": 7504172270.0,
+      "trade_volume_lots": 1748.99
+    },
+    {
+      "symbol": "2345",
+      "ticker": "2345.TW",
+      "market": "TWSE",
+      "name": "智邦",
+      "category": "DYNAMIC_AMOUNT",
+      "tags": [
+        "top_amount"
+      ],
+      "trade_amount": 7041472405.0,
+      "trade_volume_lots": 4207.21
+    },
+    {
+      "symbol": "8299",
+      "ticker": "8299.TWO",
+      "market": "TPEx",
+      "name": "群聯",
+      "category": "DYNAMIC_AMOUNT",
+      "tags": [
+        "top_amount"
+      ],
+      "trade_amount": 6989570000.0,
+      "trade_volume_lots": 3869.0
+    },
+    {
+      "symbol": "2049",
+      "ticker": "2049.TW",
+      "market": "TWSE",
+      "name": "上銀",
+      "category": "DYNAMIC_AMOUNT",
+      "tags": [
+        "top_amount"
+      ],
+      "trade_amount": 6682830043.0,
+      "trade_volume_lots": 16724.25
+    },
+    {
+      "symbol": "4979",
+      "ticker": "4979.TWO",
+      "market": "TPEx",
+      "name": "華星光",
+      "category": "DYNAMIC_AMOUNT",
+      "tags": [
+        "top_amount"
+      ],
+      "trade_amount": 6566417000.0,
+      "trade_volume_lots": 20888.0
+    },
+    {
+      "symbol": "6245",
+      "ticker": "6245.TWO",
+      "market": "TPEx",
+      "name": "立端",
+      "category": "DYNAMIC_AMOUNT",
+      "tags": [
+        "top_amount",
+        "top_volume"
+      ],
+      "trade_amount": 5985198000.0,
+      "trade_volume_lots": 35598.0
     },
     {
       "symbol": "1802",
@@ -1133,20 +1097,20 @@
         "top_amount",
         "top_volume"
       ],
-      "trade_amount": 4442611501.0,
-      "trade_volume_lots": 90404.16
+      "trade_amount": 5097407606.0,
+      "trade_volume_lots": 98913.65
     },
     {
-      "symbol": "6245",
-      "ticker": "6245.TWO",
+      "symbol": "3081",
+      "ticker": "3081.TWO",
       "market": "TPEx",
-      "name": "立端",
+      "name": "聯亞",
       "category": "DYNAMIC_AMOUNT",
       "tags": [
         "top_amount"
       ],
-      "trade_amount": 4382627000.0,
-      "trade_volume_lots": 27107.0
+      "trade_amount": 4903600000.0,
+      "trade_volume_lots": 3583.0
     },
     {
       "symbol": "2344",
@@ -1158,20 +1122,45 @@
         "top_amount",
         "top_volume"
       ],
-      "trade_amount": 4367942149.0,
-      "trade_volume_lots": 44778.7
+      "trade_amount": 4824309664.0,
+      "trade_volume_lots": 48246.25
     },
     {
-      "symbol": "6274",
-      "ticker": "6274.TWO",
-      "market": "TPEx",
-      "name": "台燿",
+      "symbol": "5388",
+      "ticker": "5388.TW",
+      "market": "TWSE",
+      "name": "中磊",
+      "category": "DYNAMIC_AMOUNT",
+      "tags": [
+        "top_amount",
+        "top_volume"
+      ],
+      "trade_amount": 4527539482.0,
+      "trade_volume_lots": 40983.98
+    },
+    {
+      "symbol": "2301",
+      "ticker": "2301.TW",
+      "market": "TWSE",
+      "name": "光寶科",
       "category": "DYNAMIC_AMOUNT",
       "tags": [
         "top_amount"
       ],
-      "trade_amount": 4037100000.0,
-      "trade_volume_lots": 7396.0
+      "trade_amount": 4441449271.0,
+      "trade_volume_lots": 19322.07
+    },
+    {
+      "symbol": "6416",
+      "ticker": "6416.TW",
+      "market": "TWSE",
+      "name": "瑞祺電通",
+      "category": "DYNAMIC_AMOUNT",
+      "tags": [
+        "top_amount"
+      ],
+      "trade_amount": 4159559405.0,
+      "trade_volume_lots": 20994.82
     },
     {
       "symbol": "00632R",
@@ -1183,105 +1172,105 @@
         "top_amount",
         "top_volume"
       ],
-      "trade_amount": 3657160308.0,
-      "trade_volume_lots": 318046.57
+      "trade_amount": 4103813097.0,
+      "trade_volume_lots": 366465.17
     },
     {
-      "symbol": "5274",
-      "ticker": "5274.TWO",
-      "market": "TPEx",
-      "name": "信驊",
+      "symbol": "3026",
+      "ticker": "3026.TW",
+      "market": "TWSE",
+      "name": "禾伸堂",
       "category": "DYNAMIC_AMOUNT",
       "tags": [
         "top_amount"
       ],
-      "trade_amount": 3603020000.0,
-      "trade_volume_lots": 364.0
+      "trade_amount": 3787987521.0,
+      "trade_volume_lots": 11520.25
     },
     {
-      "symbol": "1815",
-      "ticker": "1815.TWO",
+      "symbol": "5483",
+      "ticker": "5483.TWO",
       "market": "TPEx",
-      "name": "富喬",
+      "name": "中美晶",
+      "category": "DYNAMIC_AMOUNT",
+      "tags": [
+        "top_amount"
+      ],
+      "trade_amount": 3742685000.0,
+      "trade_volume_lots": 22245.0
+    },
+    {
+      "symbol": "6182",
+      "ticker": "6182.TWO",
+      "market": "TPEx",
+      "name": "合晶",
       "category": "DYNAMIC_AMOUNT",
       "tags": [
         "top_amount",
         "top_volume"
       ],
-      "trade_amount": 3602164200.0,
-      "trade_volume_lots": 41216.0
+      "trade_amount": 3609288100.0,
+      "trade_volume_lots": 57525.0
     },
     {
-      "symbol": "2059",
-      "ticker": "2059.TW",
+      "symbol": "4576",
+      "ticker": "4576.TW",
       "market": "TWSE",
-      "name": "川湖",
+      "name": "大銀微系統",
       "category": "DYNAMIC_AMOUNT",
       "tags": [
         "top_amount"
       ],
-      "trade_amount": 3601710140.0,
-      "trade_volume_lots": 624.58
+      "trade_amount": 3547665395.0,
+      "trade_volume_lots": 11898.93
     },
     {
-      "symbol": "6416",
-      "ticker": "6416.TW",
-      "market": "TWSE",
-      "name": "瑞祺電通",
-      "category": "DYNAMIC_AMOUNT",
-      "tags": [
-        "top_amount"
-      ],
-      "trade_amount": 3581597040.0,
-      "trade_volume_lots": 18931.07
-    },
-    {
-      "symbol": "2451",
-      "ticker": "2451.TW",
-      "market": "TWSE",
-      "name": "創見",
-      "category": "DYNAMIC_AMOUNT",
-      "tags": [
-        "top_amount"
-      ],
-      "trade_amount": 3469734114.0,
-      "trade_volume_lots": 11541.91
-    },
-    {
-      "symbol": "2301",
-      "ticker": "2301.TW",
-      "market": "TWSE",
-      "name": "光寶科",
-      "category": "DYNAMIC_AMOUNT",
-      "tags": [
-        "top_amount"
-      ],
-      "trade_amount": 3386472456.0,
-      "trade_volume_lots": 15606.85
-    },
-    {
-      "symbol": "6223",
-      "ticker": "6223.TWO",
+      "symbol": "3374",
+      "ticker": "3374.TWO",
       "market": "TPEx",
-      "name": "旺矽",
+      "name": "精材",
       "category": "DYNAMIC_AMOUNT",
       "tags": [
         "top_amount"
       ],
-      "trade_amount": 3311070000.0,
-      "trade_volume_lots": 1061.0
+      "trade_amount": 3494983500.0,
+      "trade_volume_lots": 12867.0
     },
     {
-      "symbol": "2376",
-      "ticker": "2376.TW",
+      "symbol": "3665",
+      "ticker": "3665.TW",
       "market": "TWSE",
-      "name": "技嘉",
+      "name": "貿聯-KY",
       "category": "DYNAMIC_AMOUNT",
       "tags": [
         "top_amount"
       ],
-      "trade_amount": 3254051902.0,
-      "trade_volume_lots": 13050.12
+      "trade_amount": 3305115330.0,
+      "trade_volume_lots": 2764.41
+    },
+    {
+      "symbol": "3324",
+      "ticker": "3324.TWO",
+      "market": "TPEx",
+      "name": "雙鴻",
+      "category": "DYNAMIC_AMOUNT",
+      "tags": [
+        "top_amount"
+      ],
+      "trade_amount": 3303820000.0,
+      "trade_volume_lots": 4026.0
+    },
+    {
+      "symbol": "3036",
+      "ticker": "3036.TW",
+      "market": "TWSE",
+      "name": "文曄",
+      "category": "DYNAMIC_AMOUNT",
+      "tags": [
+        "top_amount"
+      ],
+      "trade_amount": 3217421109.0,
+      "trade_volume_lots": 14506.07
     },
     {
       "symbol": "4540",
@@ -1293,44 +1282,32 @@
         "top_amount",
         "top_volume"
       ],
-      "trade_amount": 2977219414.0,
-      "trade_volume_lots": 41624.72
+      "trade_amount": 3159118275.0,
+      "trade_volume_lots": 41606.04
     },
     {
-      "symbol": "4958",
-      "ticker": "4958.TW",
-      "market": "TWSE",
-      "name": "臻鼎-KY",
-      "category": "DYNAMIC_AMOUNT",
-      "tags": [
-        "top_amount"
-      ],
-      "trade_amount": 2952104309.0,
-      "trade_volume_lots": 11490.33
-    },
-    {
-      "symbol": "4979",
-      "ticker": "4979.TWO",
+      "symbol": "6274",
+      "ticker": "6274.TWO",
       "market": "TPEx",
-      "name": "華星光",
+      "name": "台燿",
       "category": "DYNAMIC_AMOUNT",
       "tags": [
         "top_amount"
       ],
-      "trade_amount": 2853214000.0,
-      "trade_volume_lots": 9820.0
+      "trade_amount": 3122303000.0,
+      "trade_volume_lots": 5810.0
     },
     {
-      "symbol": "8996",
-      "ticker": "8996.TW",
+      "symbol": "1519",
+      "ticker": "1519.TW",
       "market": "TWSE",
-      "name": "高力",
+      "name": "華城",
       "category": "DYNAMIC_AMOUNT",
       "tags": [
         "top_amount"
       ],
-      "trade_amount": 2848757565.0,
-      "trade_volume_lots": 2473.2
+      "trade_amount": 2980956241.0,
+      "trade_volume_lots": 4545.03
     },
     {
       "symbol": "00685L",
@@ -1341,8 +1318,8 @@
       "tags": [
         "top_volume"
       ],
-      "trade_amount": 2470529650.0,
-      "trade_volume_lots": 333678.08
+      "trade_amount": 2680074345.0,
+      "trade_volume_lots": 344476.67
     },
     {
       "symbol": "009816",
@@ -1353,8 +1330,8 @@
       "tags": [
         "top_volume"
       ],
-      "trade_amount": 930755677.0,
-      "trade_volume_lots": 71836.94
+      "trade_amount": 1052217157.0,
+      "trade_volume_lots": 79466.53
     },
     {
       "symbol": "00403A",
@@ -1365,92 +1342,8 @@
       "tags": [
         "top_volume"
       ],
-      "trade_amount": 516412255.0,
-      "trade_volume_lots": 70826.7
-    },
-    {
-      "symbol": "2409",
-      "ticker": "2409.TW",
-      "market": "TWSE",
-      "name": "友達",
-      "category": "DYNAMIC_VOLUME",
-      "tags": [
-        "top_volume"
-      ],
-      "trade_amount": 1012143496.0,
-      "trade_volume_lots": 48615.02
-    },
-    {
-      "symbol": "3481",
-      "ticker": "3481.TW",
-      "market": "TWSE",
-      "name": "群創",
-      "category": "DYNAMIC_VOLUME",
-      "tags": [
-        "top_volume"
-      ],
-      "trade_amount": 1368120043.0,
-      "trade_volume_lots": 45635.15
-    },
-    {
-      "symbol": "2880",
-      "ticker": "2880.TW",
-      "market": "TWSE",
-      "name": "華南金",
-      "category": "DYNAMIC_VOLUME",
-      "tags": [
-        "top_volume"
-      ],
-      "trade_amount": 1603278713.0,
-      "trade_volume_lots": 44964.63
-    },
-    {
-      "symbol": "00937B",
-      "ticker": "00937B.TWO",
-      "market": "TPEx",
-      "name": "群益ESG投等債20+",
-      "category": "DYNAMIC_VOLUME",
-      "tags": [
-        "top_volume"
-      ],
-      "trade_amount": 575136100.0,
-      "trade_volume_lots": 40462.0
-    },
-    {
-      "symbol": "00992A",
-      "ticker": "00992A.TW",
-      "market": "TWSE",
-      "name": "主動群益科技創新",
-      "category": "DYNAMIC_VOLUME",
-      "tags": [
-        "top_volume"
-      ],
-      "trade_amount": 406334515.0,
-      "trade_volume_lots": 37188.26
-    },
-    {
-      "symbol": "2374",
-      "ticker": "2374.TW",
-      "market": "TWSE",
-      "name": "佳能",
-      "category": "DYNAMIC_VOLUME",
-      "tags": [
-        "top_volume"
-      ],
-      "trade_amount": 2304832175.0,
-      "trade_volume_lots": 36561.67
-    },
-    {
-      "symbol": "6770",
-      "ticker": "6770.TW",
-      "market": "TWSE",
-      "name": "力積電",
-      "category": "DYNAMIC_VOLUME",
-      "tags": [
-        "top_volume"
-      ],
-      "trade_amount": 1578834017.0,
-      "trade_volume_lots": 34327.41
+      "trade_amount": 478576152.0,
+      "trade_volume_lots": 63384.38
     },
     {
       "symbol": "00991A",
@@ -1461,20 +1354,80 @@
       "tags": [
         "top_volume"
       ],
-      "trade_amount": 353923801.0,
-      "trade_volume_lots": 33089.55
+      "trade_amount": 703462676.0,
+      "trade_volume_lots": 62132.04
     },
     {
-      "symbol": "1402",
-      "ticker": "1402.TW",
+      "symbol": "2409",
+      "ticker": "2409.TW",
       "market": "TWSE",
-      "name": "遠東新",
+      "name": "友達",
       "category": "DYNAMIC_VOLUME",
       "tags": [
         "top_volume"
       ],
-      "trade_amount": 853195691.0,
-      "trade_volume_lots": 32290.7
+      "trade_amount": 1148732319.0,
+      "trade_volume_lots": 54025.68
+    },
+    {
+      "symbol": "00992A",
+      "ticker": "00992A.TW",
+      "market": "TWSE",
+      "name": "主動群益科技創新",
+      "category": "DYNAMIC_VOLUME",
+      "tags": [
+        "top_volume"
+      ],
+      "trade_amount": 573578979.0,
+      "trade_volume_lots": 49830.9
+    },
+    {
+      "symbol": "3481",
+      "ticker": "3481.TW",
+      "market": "TWSE",
+      "name": "群創",
+      "category": "DYNAMIC_VOLUME",
+      "tags": [
+        "top_volume"
+      ],
+      "trade_amount": 1488673056.0,
+      "trade_volume_lots": 48313.66
+    },
+    {
+      "symbol": "6770",
+      "ticker": "6770.TW",
+      "market": "TWSE",
+      "name": "力積電",
+      "category": "DYNAMIC_VOLUME",
+      "tags": [
+        "top_volume"
+      ],
+      "trade_amount": 2051487569.0,
+      "trade_volume_lots": 43064.87
+    },
+    {
+      "symbol": "2880",
+      "ticker": "2880.TW",
+      "market": "TWSE",
+      "name": "華南金",
+      "category": "DYNAMIC_VOLUME",
+      "tags": [
+        "top_volume"
+      ],
+      "trade_amount": 1529606456.0,
+      "trade_volume_lots": 42713.05
+    },
+    {
+      "symbol": "009828",
+      "ticker": "009828.TW",
+      "market": "TWSE",
+      "name": "中信台日韓PCB",
+      "category": "DYNAMIC_VOLUME",
+      "tags": [
+        "top_volume"
+      ],
+      "trade_amount": 261765933.0,
+      "trade_volume_lots": 42058.79
     },
     {
       "symbol": "00664R",
@@ -1485,20 +1438,56 @@
       "tags": [
         "top_volume"
       ],
-      "trade_amount": 56523767.0,
-      "trade_volume_lots": 30584.28
+      "trade_amount": 75406917.0,
+      "trade_volume_lots": 41856.4
     },
     {
-      "symbol": "2105",
-      "ticker": "2105.TW",
+      "symbol": "2374",
+      "ticker": "2374.TW",
       "market": "TWSE",
-      "name": "正新",
+      "name": "佳能",
       "category": "DYNAMIC_VOLUME",
       "tags": [
         "top_volume"
       ],
-      "trade_amount": 797685909.0,
-      "trade_volume_lots": 28422.86
+      "trade_amount": 2392262360.0,
+      "trade_volume_lots": 37247.18
+    },
+    {
+      "symbol": "5490",
+      "ticker": "5490.TWO",
+      "market": "TPEx",
+      "name": "同亨",
+      "category": "DYNAMIC_VOLUME",
+      "tags": [
+        "top_volume"
+      ],
+      "trade_amount": 1971466900.0,
+      "trade_volume_lots": 35672.0
+    },
+    {
+      "symbol": "3704",
+      "ticker": "3704.TW",
+      "market": "TWSE",
+      "name": "合勤控",
+      "category": "DYNAMIC_VOLUME",
+      "tags": [
+        "top_volume"
+      ],
+      "trade_amount": 1949159438.0,
+      "trade_volume_lots": 35446.69
+    },
+    {
+      "symbol": "00418A",
+      "ticker": "00418A.TW",
+      "market": "TWSE",
+      "name": "主動復華台灣新星",
+      "category": "DYNAMIC_VOLUME",
+      "tags": [
+        "top_volume"
+      ],
+      "trade_amount": 255661734.0,
+      "trade_volume_lots": 32968.02
     }
   ]
 }
