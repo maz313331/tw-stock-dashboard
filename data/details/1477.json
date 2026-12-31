@@ -1,7 +1,7 @@
 {
   "symbol": "1477",
   "name": "儒鴻",
-  "updated_at": "2026-12-31 03:59（行情日 2026-12-29）",
+  "updated_at": "2027-01-01 04:19（行情日 2026-12-30）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-2.58%"
+        "value": "-3.25%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,37 +94,37 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:71.4 / D:78.6"
+        "value": "K:58.1 / D:71.8"
       },
       {
         "label": "RSI 多頭趨勢",
-        "passed": false,
-        "value": "RSI14:55.8"
+        "passed": true,
+        "value": "RSI14:58.5"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:15.58"
+        "value": "DIF:14.37"
       },
       {
         "label": "收盤價大於週線",
         "passed": false,
-        "value": "5MA:290.50"
+        "value": "5MA:287.40"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:274.88"
+        "value": "20MA:276.82"
       },
       {
         "label": "月線大於季線",
         "passed": true,
-        "value": "20MA/60MA:274.9/233.7"
+        "value": "20MA/60MA:276.8/235.2"
       },
       {
         "label": "均線多頭排列 (5>10>20)",
-        "passed": true,
-        "value": "多頭排列"
+        "passed": false,
+        "value": "非多頭排列"
       }
     ],
     "chip": [

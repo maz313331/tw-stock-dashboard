@@ -1,7 +1,7 @@
 {
   "symbol": "2317",
   "name": "鴻海",
-  "updated_at": "2026-12-31 03:59（行情日 2026-12-29）",
+  "updated_at": "2027-01-01 04:19（行情日 2026-12-30）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "+4.33%"
+        "value": "+0.22%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,17 +94,17 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:87.0 / D:78.1"
+        "value": "K:83.8 / D:80.0"
       },
       {
         "label": "RSI 多頭趨勢",
-        "passed": true,
-        "value": "RSI14:59.8"
+        "passed": false,
+        "value": "RSI14:57.9"
       },
       {
         "label": "MACD 多頭趨勢",
-        "passed": false,
-        "value": "DIF:-0.23"
+        "passed": true,
+        "value": "DIF:0.09"
       },
       {
         "label": "收盤價大於週線",
@@ -114,12 +114,12 @@
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:219.12"
+        "value": "20MA:219.07"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:219.1/231.0"
+        "value": "20MA/60MA:219.1/230.6"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

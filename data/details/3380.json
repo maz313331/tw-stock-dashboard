@@ -1,7 +1,7 @@
 {
   "symbol": "3380",
   "name": "明泰",
-  "updated_at": "2026-12-31 03:59（行情日 2026-12-29）",
+  "updated_at": "2027-01-01 04:19（行情日 2026-12-30）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "+2.65%"
+        "value": "-0.65%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:78.7 / D:71.5"
+        "value": "K:76.2 / D:73.1"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:63.7"
+        "value": "RSI14:62.5"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": true,
-        "value": "DIF:0.66"
+        "value": "DIF:0.71"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:30.70"
+        "value": "5MA:30.75"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:28.69"
+        "value": "20MA:28.79"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:28.7/29.2"
+        "value": "20MA/60MA:28.8/29.2"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

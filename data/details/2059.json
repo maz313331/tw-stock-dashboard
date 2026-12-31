@@ -1,7 +1,7 @@
 {
   "symbol": "2059",
   "name": "川湖",
-  "updated_at": "2026-12-30 00:04（行情日 2026-12-28）",
+  "updated_at": "2027-01-01 04:19（行情日 2026-12-30）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": true,
-        "value": "+7.31%"
+        "value": "+13.12%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -93,33 +93,33 @@
       },
       {
         "label": "KD 黃金交叉",
-        "passed": true,
-        "value": "K:37.3 / D:29.8"
+        "passed": false,
+        "value": "K:64.1 / D:47.5"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:39.1"
+        "value": "RSI14:48.1"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-562.54"
+        "value": "DIF:-413.78"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:5587.00"
+        "value": "5MA:5864.00"
       },
       {
         "label": "收盤價大於月線",
-        "passed": false,
-        "value": "20MA:6310.50"
+        "passed": true,
+        "value": "20MA:6173.25"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:6310.5/8111.1"
+        "value": "20MA/60MA:6173.2/7923.2"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

@@ -1,7 +1,7 @@
 {
   "symbol": "2356",
   "name": "英業達",
-  "updated_at": "2026-12-31 03:59（行情日 2026-12-29）",
+  "updated_at": "2027-01-01 04:19（行情日 2026-12-30）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -78,13 +78,13 @@
     "technical": [
       {
         "label": "收盤價連 3 日漲",
-        "passed": true,
-        "value": "符合"
+        "passed": false,
+        "value": "未連3漲"
       },
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "+4.27%"
+        "value": "+2.62%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:69.8 / D:62.8"
+        "value": "K:63.9 / D:63.2"
       },
       {
         "label": "RSI 多頭趨勢",
-        "passed": false,
-        "value": "RSI14:51.9"
+        "passed": true,
+        "value": "RSI14:53.4"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-1.44"
+        "value": "DIF:-1.31"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:40.54"
+        "value": "5MA:40.60"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:40.75"
+        "value": "20MA:40.69"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:40.8/48.9"
+        "value": "20MA/60MA:40.7/48.6"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

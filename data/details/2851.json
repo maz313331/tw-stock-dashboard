@@ -1,7 +1,7 @@
 {
   "symbol": "2851",
   "name": "中再保",
-  "updated_at": "2026-12-31 03:59（行情日 2026-12-29）",
+  "updated_at": "2027-01-01 04:19（行情日 2026-12-30）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": true,
-        "value": "+12.50%"
+        "value": "+5.64%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:77.0 / D:62.7"
+        "value": "K:77.1 / D:67.5"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:72.5"
+        "value": "RSI14:67.5"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": true,
-        "value": "DIF:0.82"
+        "value": "DIF:1.03"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:46.55"
+        "value": "5MA:47.80"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:43.62"
+        "value": "20MA:43.95"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:43.6/45.8"
+        "value": "20MA/60MA:43.9/45.9"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

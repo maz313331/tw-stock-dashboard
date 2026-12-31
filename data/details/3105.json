@@ -1,7 +1,7 @@
 {
   "symbol": "3105",
   "name": "穩懋",
-  "updated_at": "2026-12-31 03:59（行情日 2026-12-29）",
+  "updated_at": "2027-01-01 04:19（行情日 2026-12-30）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": true,
-        "value": "+11.39%"
+        "value": "+5.40%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -93,33 +93,33 @@
       },
       {
         "label": "KD 黃金交叉",
-        "passed": true,
-        "value": "K:54.7 / D:53.7"
+        "passed": false,
+        "value": "K:52.8 / D:53.4"
       },
       {
         "label": "RSI 多頭趨勢",
-        "passed": false,
-        "value": "RSI14:49.8"
+        "passed": true,
+        "value": "RSI14:50.8"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:13.03"
+        "value": "DIF:13.53"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:546.40"
+        "value": "5MA:544.60"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:552.85"
+        "value": "20MA:554.30"
       },
       {
         "label": "月線大於季線",
         "passed": true,
-        "value": "20MA/60MA:552.9/521.4"
+        "value": "20MA/60MA:554.3/521.0"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

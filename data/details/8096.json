@@ -1,17 +1,17 @@
 {
   "symbol": "8096",
   "name": "擎亞",
-  "updated_at": "2026-12-31 03:59（行情日 2026-12-29）",
+  "updated_at": "2027-01-01 04:19（行情日 2026-12-30）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
-  "total_score": 11,
+  "total_score": 9,
   "max_score": 30,
   "badge": "中性觀望",
   "trading_note": "資料齊全，請結合進場位置、量價結構、大盤環境與停損紀律綜合判斷。",
   "scores": {
     "fundamental": 8,
-    "technical": 3,
+    "technical": 1,
     "chip": 0
   },
   "metrics_6": {
@@ -78,13 +78,13 @@
     "technical": [
       {
         "label": "收盤價連 3 日漲",
-        "passed": true,
-        "value": "符合"
+        "passed": false,
+        "value": "未連3漲"
       },
       {
         "label": "3 日漲幅大於 5%",
-        "passed": true,
-        "value": "+5.00%"
+        "passed": false,
+        "value": "+3.93%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:51.0 / D:43.9"
+        "value": "K:51.6 / D:46.5"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:36.6"
+        "value": "RSI14:40.3"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-4.31"
+        "value": "DIF:-4.04"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:49.24"
+        "value": "5MA:49.16"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:53.61"
+        "value": "20MA:52.89"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:53.6/67.9"
+        "value": "20MA/60MA:52.9/67.3"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

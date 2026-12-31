@@ -1,7 +1,7 @@
 {
   "symbol": "1711",
   "name": "永光",
-  "updated_at": "2026-12-31 03:59（行情日 2026-12-29）",
+  "updated_at": "2027-01-01 04:19（行情日 2026-12-30）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "+0.67%"
+        "value": "-0.17%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:39.6 / D:42.9"
+        "value": "K:33.9 / D:39.9"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:37.4"
+        "value": "RSI14:39.5"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-0.95"
+        "value": "DIF:-0.94"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:30.13"
+        "value": "5MA:29.81"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:31.72"
+        "value": "20MA:31.52"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:31.7/35.9"
+        "value": "20MA/60MA:31.5/35.7"
       },
       {
         "label": "均線多頭排列 (5>10>20)",
