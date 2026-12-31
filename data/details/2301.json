@@ -1,7 +1,7 @@
 {
   "symbol": "2301",
   "name": "光寶科",
-  "updated_at": "2026-12-31 03:59（行情日 2026-12-29）",
+  "updated_at": "2026-12-31 23:05（行情日 2026-12-31）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "籌碼/集保欄位尚未更新或缺漏",
@@ -78,53 +78,53 @@
     "technical": [
       {
         "label": "收盤價連 3 日漲",
-        "passed": true,
-        "value": "符合"
+        "passed": false,
+        "value": "未連3漲"
       },
       {
         "label": "3 日漲幅大於 5%",
         "passed": true,
-        "value": "+14.43%"
+        "value": "+6.50%"
       },
       {
         "label": "連 3 日打敗大盤",
-        "passed": true,
-        "value": "符合"
+        "passed": false,
+        "value": "未連3日勝出"
       },
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:80.1 / D:71.2"
+        "value": "K:78.0 / D:74.7"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": true,
-        "value": "RSI14:59.3"
+        "value": "RSI14:58.4"
       },
       {
         "label": "MACD 多頭趨勢",
-        "passed": false,
-        "value": "DIF:-0.10"
+        "passed": true,
+        "value": "DIF:2.18"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:214.50"
+        "value": "5MA:223.20"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:209.55"
+        "value": "20MA:211.10"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:209.6/229.8"
+        "value": "20MA/60MA:211.1/227.8"
       },
       {
         "label": "均線多頭排列 (5>10>20)",
-        "passed": false,
-        "value": "非多頭排列"
+        "passed": true,
+        "value": "多頭排列"
       }
     ],
     "chip": [
