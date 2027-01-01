@@ -2,7 +2,7 @@
   "symbol": "00919",
   "name": "群益台灣精選高息",
   "asset_type": "ETF",
-  "updated_at": "2027-01-01 04:19（行情日 2026-12-30）",
+  "updated_at": "2027-01-02 00:12（行情日 2026-12-31）",
   "excluded": false,
   "exclude_reason": "ETF 獨立追蹤模式（不適用個股財報與估值評分）",
   "notice": "ETF 獨立追蹤模式：目前技術架構為「空頭排列」，RSI(14)=48.9，近 20 日報酬 -11.76%。ETF 不適用個股財報(EPS/ROE)與本益比評分。",
@@ -103,7 +103,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "+0.80%"
+        "value": "+0.89%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -113,32 +113,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:84.4 / D:71.4"
+        "value": "K:80.3 / D:74.3"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:43.0"
+        "value": "RSI14:39.8"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-0.83"
+        "value": "DIF:-0.78"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:26.13"
+        "value": "5MA:26.20"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:26.62"
+        "value": "20MA:26.50"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:26.6/29.6"
+        "value": "20MA/60MA:26.5/29.5"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

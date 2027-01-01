@@ -1,7 +1,7 @@
 {
   "symbol": "3443",
   "name": "創意",
-  "updated_at": "2027-01-01 04:19（行情日 2026-12-30）",
+  "updated_at": "2027-01-02 00:12（行情日 2026-12-31）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": true,
-        "value": "+6.36%"
+        "value": "+13.03%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -93,33 +93,33 @@
       },
       {
         "label": "KD 黃金交叉",
-        "passed": true,
-        "value": "K:60.1 / D:56.9"
+        "passed": false,
+        "value": "K:63.7 / D:59.1"
       },
       {
         "label": "RSI 多頭趨勢",
-        "passed": false,
-        "value": "RSI14:51.8"
+        "passed": true,
+        "value": "RSI14:52.8"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": true,
-        "value": "DIF:7.86"
+        "value": "DIF:33.28"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:6396.00"
+        "value": "5MA:6552.00"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:6474.50"
+        "value": "20MA:6496.00"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:6474.5/6922.8"
+        "value": "20MA/60MA:6496.0/6892.9"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

@@ -1,7 +1,7 @@
 {
   "symbol": "2492",
   "name": "華新科",
-  "updated_at": "2027-01-01 04:19（行情日 2026-12-30）",
+  "updated_at": "2027-01-02 00:12（行情日 2026-12-31）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "+4.98%"
+        "value": "+4.31%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:45.3 / D:43.7"
+        "value": "K:43.6 / D:43.7"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:47.6"
+        "value": "RSI14:43.4"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-10.73"
+        "value": "DIF:-10.17"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:214.30"
+        "value": "5MA:216.80"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:227.62"
+        "value": "20MA:226.22"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:227.6/286.7"
+        "value": "20MA/60MA:226.2/284.2"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

@@ -1,7 +1,7 @@
 {
   "symbol": "2330",
   "name": "台積電",
-  "updated_at": "2027-01-01 04:19（行情日 2026-12-30）",
+  "updated_at": "2027-01-02 00:12（行情日 2026-12-31）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "+2.59%"
+        "value": "+1.42%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,37 +94,37 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:72.2 / D:64.7"
+        "value": "K:69.5 / D:66.3"
       },
       {
         "label": "RSI 多頭趨勢",
-        "passed": true,
-        "value": "RSI14:54.3"
+        "passed": false,
+        "value": "RSI14:53.1"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-22.44"
+        "value": "DIF:-19.01"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:2124.00"
+        "value": "5MA:2141.00"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:2132.00"
+        "value": "20MA:2124.00"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:2132.0/2262.7"
+        "value": "20MA/60MA:2124.0/2255.6"
       },
       {
         "label": "均線多頭排列 (5>10>20)",
-        "passed": false,
-        "value": "非多頭排列"
+        "passed": true,
+        "value": "多頭排列"
       }
     ],
     "chip": [

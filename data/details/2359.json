@@ -1,7 +1,7 @@
 {
   "symbol": "2359",
   "name": "所羅門",
-  "updated_at": "2026-12-30 00:04（行情日 2026-12-28）",
+  "updated_at": "2027-01-02 00:12（行情日 2026-12-31）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-0.41%"
+        "value": "+1.63%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:84.2 / D:83.2"
+        "value": "K:78.6 / D:81.4"
       },
       {
         "label": "RSI 多頭趨勢",
-        "passed": true,
-        "value": "RSI14:72.1"
+        "passed": false,
+        "value": "RSI14:69.3"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": true,
-        "value": "DIF:6.89"
+        "value": "DIF:7.95"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:119.70"
+        "value": "5MA:123.40"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:102.04"
+        "value": "20MA:107.59"
       },
       {
         "label": "月線大於季線",
-        "passed": false,
-        "value": "20MA/60MA:102.0/104.7"
+        "passed": true,
+        "value": "20MA/60MA:107.6/104.5"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

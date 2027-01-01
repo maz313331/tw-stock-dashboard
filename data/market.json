@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 15:37（行情日 2026-12-31）",
+  "updated_at": "2027-01-02 00:12（行情日 2026-12-31）",
   "regime": {
     "signal": "中性偏多",
     "suggested_exposure": "50% ~ 65%",
@@ -21,8 +21,8 @@
     "total_net": 169.8
   },
   "market_breadth": {
-    "advancing": 661,
-    "declining": 566,
+    "advancing": 655,
+    "declining": 581,
     "high_score_count": 0,
     "excluded_count": 6
   },

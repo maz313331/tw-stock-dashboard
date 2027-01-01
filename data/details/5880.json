@@ -1,17 +1,17 @@
 {
   "symbol": "5880",
   "name": "合庫金",
-  "updated_at": "2027-01-01 04:19（行情日 2026-12-30）",
+  "updated_at": "2027-01-02 00:12（行情日 2026-12-31）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
-  "total_score": 8,
+  "total_score": 6,
   "max_score": 30,
   "badge": "中性觀望",
   "trading_note": "資料齊全，請結合進場位置、量價結構、大盤環境與停損紀律綜合判斷。",
   "scores": {
     "fundamental": 6,
-    "technical": 2,
+    "technical": 0,
     "chip": 0
   },
   "metrics_6": {
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "-0.20%"
+        "value": "-0.41%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -93,13 +93,13 @@
       },
       {
         "label": "KD 黃金交叉",
-        "passed": true,
-        "value": "K:17.6 / D:16.5"
+        "passed": false,
+        "value": "K:17.9 / D:17.0"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:27.8"
+        "value": "RSI14:22.7"
       },
       {
         "label": "MACD 多頭趨勢",
@@ -108,18 +108,18 @@
       },
       {
         "label": "收盤價大於週線",
-        "passed": true,
-        "value": "5MA:24.40"
+        "passed": false,
+        "value": "5MA:24.33"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:25.26"
+        "value": "20MA:25.15"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:25.3/26.8"
+        "value": "20MA/60MA:25.1/26.8"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

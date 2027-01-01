@@ -1,7 +1,7 @@
 {
   "symbol": "7769",
   "name": "鴻勁",
-  "updated_at": "2027-01-01 04:19（行情日 2026-12-30）",
+  "updated_at": "2027-01-02 00:12（行情日 2026-12-31）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": false,
-        "value": "+1.63%"
+        "value": "+4.37%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:27.1 / D:28.4"
+        "value": "K:27.8 / D:28.2"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:34.3"
+        "value": "RSI14:32.4"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-319.93"
+        "value": "DIF:-307.14"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:2469.00"
+        "value": "5MA:2482.00"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:2835.00"
+        "value": "20MA:2791.50"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:2835.0/3960.8"
+        "value": "20MA/60MA:2791.5/3905.8"
       },
       {
         "label": "均線多頭排列 (5>10>20)",
