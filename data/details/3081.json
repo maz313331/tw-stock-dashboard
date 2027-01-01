@@ -1,17 +1,17 @@
 {
   "symbol": "3081",
   "name": "聯亞",
-  "updated_at": "2027-01-01 04:19（行情日 2026-12-30）",
+  "updated_at": "2027-01-02 04:37（行情日 2026-12-31）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
-  "total_score": 11,
+  "total_score": 8,
   "max_score": 30,
   "badge": "中性觀望",
   "trading_note": "資料齊全，請結合進場位置、量價結構、大盤環境與停損紀律綜合判斷。",
   "scores": {
     "fundamental": 7,
-    "technical": 4,
+    "technical": 1,
     "chip": 0
   },
   "metrics_6": {
@@ -78,13 +78,13 @@
     "technical": [
       {
         "label": "收盤價連 3 日漲",
-        "passed": true,
-        "value": "符合"
+        "passed": false,
+        "value": "未連3漲"
       },
       {
         "label": "3 日漲幅大於 5%",
-        "passed": true,
-        "value": "+8.95%"
+        "passed": false,
+        "value": "+3.79%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -93,33 +93,33 @@
       },
       {
         "label": "KD 黃金交叉",
-        "passed": true,
-        "value": "K:35.9 / D:34.4"
+        "passed": false,
+        "value": "K:35.9 / D:34.9"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:36.4"
+        "value": "RSI14:35.6"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-118.05"
+        "value": "DIF:-114.38"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:1348.00"
+        "value": "5MA:1353.00"
       },
       {
         "label": "收盤價大於月線",
         "passed": false,
-        "value": "20MA:1515.25"
+        "value": "20MA:1500.50"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:1515.2/1967.5"
+        "value": "20MA/60MA:1500.5/1940.3"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

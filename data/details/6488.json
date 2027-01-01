@@ -1,7 +1,7 @@
 {
   "symbol": "6488",
   "name": "環球晶",
-  "updated_at": "2027-01-01 04:19（行情日 2026-12-30）",
+  "updated_at": "2027-01-02 04:37（行情日 2026-12-31）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": true,
-        "value": "+8.97%"
+        "value": "+13.53%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -94,32 +94,32 @@
       {
         "label": "KD 黃金交叉",
         "passed": false,
-        "value": "K:68.5 / D:66.8"
+        "value": "K:72.0 / D:68.6"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": true,
-        "value": "RSI14:56.4"
+        "value": "RSI14:58.2"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": false,
-        "value": "DIF:-12.78"
+        "value": "DIF:-7.01"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:544.20"
+        "value": "5MA:561.80"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:539.05"
+        "value": "20MA:541.00"
       },
       {
         "label": "月線大於季線",
         "passed": false,
-        "value": "20MA/60MA:539.0/673.8"
+        "value": "20MA/60MA:541.0/664.2"
       },
       {
         "label": "均線多頭排列 (5>10>20)",

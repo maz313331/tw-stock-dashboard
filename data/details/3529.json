@@ -1,17 +1,17 @@
 {
   "symbol": "3529",
   "name": "力旺",
-  "updated_at": "2027-01-01 04:19（行情日 2026-12-30）",
+  "updated_at": "2027-01-02 04:37（行情日 2026-12-31）",
   "excluded": false,
   "exclude_reason": "",
   "partial_missing": "",
-  "total_score": 12,
+  "total_score": 13,
   "max_score": 30,
   "badge": "中性觀望",
   "trading_note": "資料齊全，請結合進場位置、量價結構、大盤環境與停損紀律綜合判斷。",
   "scores": {
     "fundamental": 6,
-    "technical": 6,
+    "technical": 7,
     "chip": 0
   },
   "metrics_6": {
@@ -84,7 +84,7 @@
       {
         "label": "3 日漲幅大於 5%",
         "passed": true,
-        "value": "+8.45%"
+        "value": "+5.49%"
       },
       {
         "label": "連 3 日打敗大盤",
@@ -93,33 +93,33 @@
       },
       {
         "label": "KD 黃金交叉",
-        "passed": false,
-        "value": "K:77.7 / D:78.3"
+        "passed": true,
+        "value": "K:79.7 / D:78.8"
       },
       {
         "label": "RSI 多頭趨勢",
         "passed": false,
-        "value": "RSI14:65.3"
+        "value": "RSI14:64.7"
       },
       {
         "label": "MACD 多頭趨勢",
         "passed": true,
-        "value": "DIF:402.11"
+        "value": "DIF:404.53"
       },
       {
         "label": "收盤價大於週線",
         "passed": true,
-        "value": "5MA:3849.00"
+        "value": "5MA:3899.00"
       },
       {
         "label": "收盤價大於月線",
         "passed": true,
-        "value": "20MA:3312.75"
+        "value": "20MA:3406.00"
       },
       {
         "label": "月線大於季線",
         "passed": true,
-        "value": "20MA/60MA:3312.8/2690.2"
+        "value": "20MA/60MA:3406.0/2704.8"
       },
       {
         "label": "均線多頭排列 (5>10>20)",
