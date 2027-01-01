@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T09:51:57",
+  "updated_at": "2027-01-01T15:39:09",
   "stocks": {
     "2330": {
       "date": "20261113",
@@ -32587,17 +32587,22 @@
       ]
     },
     "00953B": {
-      "date": "20261120",
-      "prev_date": null,
-      "major_ratio": 78.56,
-      "retail_ratio": 8.88,
-      "major_change_1w": null,
-      "retail_change_1w": null,
+      "date": "2026-12-31",
+      "prev_date": "2026-11-20",
+      "major_ratio": 79.15,
+      "retail_ratio": 8.63,
+      "major_change_1w": 0.59,
+      "retail_change_1w": -0.25,
       "history": [
         {
-          "date": "20261120",
+          "date": "2026-11-20",
           "major_ratio": 78.56,
           "retail_ratio": 8.88
+        },
+        {
+          "date": "2026-12-31",
+          "major_ratio": 79.15,
+          "retail_ratio": 8.63
         }
       ]
     },

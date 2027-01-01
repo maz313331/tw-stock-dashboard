@@ -1,13 +1,13 @@
 {
-  "updated_at": "2027-01-01 04:19（行情日 2026-12-30）",
+  "updated_at": "2027-01-01 15:37（行情日 2026-12-31）",
   "regime": {
     "signal": "中性偏多",
     "suggested_exposure": "50% ~ 65%",
     "summary": "大盤處於多空交錯或短線震盪，建議篩選高分標的並控制單筆追價部位。"
   },
   "tw_index": {
-    "close": 39075.91,
-    "change_pct": 0.78,
+    "close": 38835.27,
+    "change_pct": -0.62,
     "ma_status": "站上 5MA/20MA"
   },
   "otc_index": {
@@ -30,9 +30,9 @@
     {
       "name": "道瓊工業",
       "symbol": "^DJI",
-      "close": 49499.66,
-      "change_pts": -462.85,
-      "change_pct": -0.93,
+      "close": 49520.78,
+      "change_pts": -441.73,
+      "change_pct": -0.88,
       "date": "2026-12-31",
       "source": "yfinance",
       "note": "美股參考"
@@ -40,9 +40,9 @@
     {
       "name": "標普 500",
       "symbol": "^GSPC",
-      "close": 7264.39,
-      "change_pts": -67.05,
-      "change_pct": -0.91,
+      "close": 7265.61,
+      "change_pts": -65.83,
+      "change_pct": -0.9,
       "date": "2026-12-31",
       "source": "yfinance",
       "note": "美股參考"
@@ -50,8 +50,8 @@
     {
       "name": "那斯達克",
       "symbol": "^IXIC",
-      "close": 24492.42,
-      "change_pts": -237.4,
+      "close": 24493.17,
+      "change_pts": -236.65,
       "change_pct": -0.96,
       "date": "2026-12-31",
       "source": "yfinance",
@@ -60,20 +60,15 @@
     {
       "name": "費城半導體",
       "symbol": "^SOX",
-      "close": 9345.03,
-      "change_pts": -146.32,
-      "change_pct": -1.54,
+      "close": 9339.92,
+      "change_pts": -151.43,
+      "change_pct": -1.6,
       "date": "2026-12-31",
       "source": "yfinance",
       "note": "2330 連動"
     }
   ],
   "history": [
-    {
-      "date": "2026-07-07",
-      "close": 45479.11,
-      "institutional_net": 0.0
-    },
     {
       "date": "2026-07-08",
       "close": 45734.41,
@@ -667,6 +662,11 @@
     {
       "date": "2026-12-30",
       "close": 39075.91,
+      "institutional_net": 0.0
+    },
+    {
+      "date": "2026-12-31",
+      "close": 38835.27,
       "institutional_net": 0.0
     }
   ]
